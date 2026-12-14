@@ -1,2 +1,7 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /data/
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
+Sitemap: https://nav.openaa.com/sitemap.xml

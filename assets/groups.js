@@ -19,7 +19,7 @@ const rules={
 const general=[['常用APP',r=>r.type==='APP'],['纽约地址',r=>Boolean(r.address)||r.type==='景点'],['DMV官网',r=>Boolean(r.state)],['购物导航',r=>has(r,'购物')],['AI工具',r=>has(r,'AI')],['银行金融',r=>has(r,'银行金融')],['政府办事',r=>has(r,'政府办事')||r.type==='机构'],['生活商家',r=>r.type==='商家'],['实用工具',r=>r.type==='工具'],['通讯网络',r=>has(r,'通讯')],['视频娱乐',r=>has(r,'视频')],['社交媒体',r=>has(r,'社交')],['生活服务',r=>has(r,'生活服务')],['热门',r=>has(r,'热门')]];
 function key(mode,type,category){if(mode==='dmv')return 'DMV';if(mode==='address')return '地址';if(type==='APP')return 'APP';if(type==='商家')return '商家';if(type==='工具')return '工具';return rules[category]?category:'全部'}
 function classify(r,k){return (rules[k]||general).find(x=>x[1](r))?.[0]||'其它'}
-function groups(rows,k){const buckets=new Map();for(const r of rows){const label=classify(r,k);if(!buckets.has(label))buckets.set(label,[]);buckets.get(label).push(r)}const order=[...(rules[k]||general).map(x=>x[0]),'其它'];return order.filter(x=>buckets.has(x)).map(x=>({name:x,rows:buckets.get(x)}))}
+function groups(rows,k){const buckets=new Map();for(const r of rows){const label=classify(r,k);if(!buckets.has(label))buckets.set(label,[]);buckets.get(label).push(r)}const order=[...(rules[k]||general).map(x=>x[0]),'其它'];return [...new Set(order)].filter(x=>buckets.has(x)).map(x=>({name:x,rows:buckets.get(x)}))}
 function filter(rows,k,sub){if(!sub||sub==='全部')return rows;return rows.filter(r=>classify(r,k)===sub||has(r,sub))}
 return {key,classify,groups,filter};
 });

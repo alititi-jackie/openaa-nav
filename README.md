@@ -1,7 +1,8 @@
 # OpenAA Nav
 
-公开开发预览（Phase 0），依据 [ID003](https://dev.openaa.com/id/id003.html)。静态站点，GitHub Pages 从 main 根目录发布。已接入本地固定快照的 OpenAA UI 0.20.1 样式；完整公共页首组件及 Logo 本地化仍需后续核查。现有页面是原型的公开预览版本，数据、链接和手机端交互尚未完成验收；暂不允许搜索引擎索引。
+公开开发预览，依据 https://dev.openaa.com/openaa/nav.openaa.com/ 。GitHub Pages 从 main 根目录发布；域名 nav.openaa.com。
 
-数据在 data/resources.json，公开资源在 api/；静态页面及搜索脚本直接发布。后续完善自动构建与 CI、资料核实、隐私及纠错功能。
+Nav 是新版 OpenAA UI Kit 首个试点。openaa-ui-kit/ 是固定版本原样副本，禁止本站修改。site.config.json、src/、data/、assets/ 为本站配置及业务代码。公共页首、页脚、图标、主题、分享、悬浮导航和 404 统一由 Kit 生成。原 openaa-ui 不改动。
 
-域名 nav.openaa.com；Pages 设置 main / (root)，自定义域名需在 GitHub Settings → Pages 和 DNS 配置。
+升级：修改 ui-kit.lock.json 为批准的新版本及提交，npm run sync 整体替换包，npm run build 生成页面，npm run check:kit 和 npm run check 验证，提交生成文件并发布。不能在本站覆盖公共样式。当前预览不启用安装入口、不更改原家族名单；真实移动端及主题更换、部署验收待核查。导航资源未全部核实，保留 noindex。
+

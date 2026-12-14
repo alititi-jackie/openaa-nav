@@ -1,0 +1,11 @@
+{
+  "name": "openaa-nav",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node --check assets/nav.js && node --test openaa-ui-kit/tests/kit.test.mjs",
+    "sync": "node scripts/sync-openaa-ui.mjs",
+    "check:kit": "node scripts/sync-openaa-ui.mjs --check"
+  }
+}

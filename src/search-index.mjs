@@ -1,4 +1,4 @@
-import OpenCC from 'opencc-js';
+import * as OpenCC from 'opencc-js';
 import {pinyin} from 'pinyin-pro';
 import Search from '../assets/search.js';
 const s2t=OpenCC.Converter({from:'cn',to:'tw'}),t2s=OpenCC.Converter({from:'tw',to:'cn'});

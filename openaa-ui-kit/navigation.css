@@ -24,3 +24,5 @@
 .oa-close{position:absolute;top:8px;right:8px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:#5f6368;cursor:pointer;display:grid;place-items:center}
 .oa-close:hover{background:#f1f5f9;color:#111827}
 .oa-close::before{content:"";display:block;width:20px;height:20px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") center/contain no-repeat}
+
+@media(min-width:768px){.oa-chips-scroll,.oa-chips-bar,.oa-sitenav-in{flex-wrap:wrap;overflow-x:visible;overflow-y:visible}.oa-sitenav-in{box-sizing:border-box}}

@@ -21,3 +21,5 @@
 .oa-jump::-webkit-scrollbar{display:none}
 .oa-jump a{flex:0 0 auto;padding:7px 11px;border:1px solid var(--oa-border,#d5dce6);border-radius:999px;background:var(--oa-surface,#fff);color:#475569;font-size:12px;line-height:1.4;white-space:nowrap;text-decoration:none}
 .oa-jump a:hover{border-color:#bfdbfe;background:#eff6ff;color:#1765cc}
+
+@media(min-width:768px){.oa-subnav-in,.oa-jump{flex-wrap:wrap;overflow-x:visible;overflow-y:visible}}

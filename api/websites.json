@@ -211,7 +211,8 @@
       "aliases": [
         "Walmart"
       ],
-      "description": "沃尔玛"
+      "description": "沃尔玛",
+      "brand_id": "walmart"
     },
     {
       "id": "target",
@@ -268,7 +269,8 @@
       "aliases": [
         "Costco"
       ],
-      "description": "仓储会员店"
+      "description": "仓储会员店",
+      "brand_id": "costco"
     },
     {
       "id": "hmart",
@@ -1269,7 +1271,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/shop.html"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Samsung",
@@ -1293,7 +1296,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/shop.html"
-      ]
+      ],
+      "brand_id": "samsung"
     },
     {
       "name": "Newegg",
@@ -5658,7 +5662,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://openaa.com/navigation"
-      ]
+      ],
+      "brand_id": "wechat"
     },
     {
       "name": "微博",

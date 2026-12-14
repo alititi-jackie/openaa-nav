@@ -37,7 +37,8 @@
         "微信聊天"
       ],
       "description": "中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。",
-      "official_url": "https://www.wechat.com/"
+      "official_url": "https://www.wechat.com/",
+      "brand_id": "wechat"
     },
     {
       "id": "maps",
@@ -97,7 +98,8 @@
       ],
       "sources": [
         "https://apps.apple.com/us/app/apple-support/id1130498044"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "WhatsApp",
@@ -626,7 +628,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/apps.html"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Waze",
@@ -990,7 +993,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/apps.html"
-      ]
+      ],
+      "brand_id": "walmart"
     },
     {
       "name": "Target",
@@ -1054,7 +1058,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/apps.html"
-      ]
+      ],
+      "brand_id": "costco"
     },
     {
       "name": "Temu",

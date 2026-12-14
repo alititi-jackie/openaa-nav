@@ -211,7 +211,8 @@
       "aliases": [
         "Walmart"
       ],
-      "description": "沃尔玛"
+      "description": "沃尔玛",
+      "brand_id": "walmart"
     },
     {
       "id": "target",
@@ -268,7 +269,8 @@
       "aliases": [
         "Costco"
       ],
-      "description": "仓储会员店"
+      "description": "仓储会员店",
+      "brand_id": "costco"
     },
     {
       "id": "hmart",
@@ -705,7 +707,8 @@
         "36街 Costco 好市多"
       ],
       "description": "布鲁克林 36 街附近 Costco 大型会员制超市。",
-      "address": "976 3rd Ave Brooklyn, NY 11232"
+      "address": "976 3rd Ave Brooklyn, NY 11232",
+      "brand_id": "costco"
     },
     {
       "id": "wechat",
@@ -742,7 +745,8 @@
         "微信聊天"
       ],
       "description": "中国应用；美国区商店可用性可能变化，下载前确认开发者为腾讯。",
-      "official_url": "https://www.wechat.com/"
+      "official_url": "https://www.wechat.com/",
+      "brand_id": "wechat"
     },
     {
       "id": "maps",
@@ -802,7 +806,8 @@
       ],
       "sources": [
         "https://apps.apple.com/us/app/apple-support/id1130498044"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "WhatsApp",
@@ -1331,7 +1336,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/apps.html"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Waze",
@@ -1695,7 +1701,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/apps.html"
-      ]
+      ],
+      "brand_id": "walmart"
     },
     {
       "name": "Target",
@@ -1759,7 +1766,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/apps.html"
-      ]
+      ],
+      "brand_id": "costco"
     },
     {
       "name": "Temu",
@@ -3249,7 +3257,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/shop.html"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Samsung",
@@ -3273,7 +3282,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://go.openaa.com/nav/shop.html"
-      ]
+      ],
+      "brand_id": "samsung"
     },
     {
       "name": "Newegg",
@@ -7182,7 +7192,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple Grand Central 苹果中央车站店",
@@ -7215,7 +7226,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple SoHo 苹果苏活区店",
@@ -7248,7 +7260,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple World Trade Center 苹果世贸中心店",
@@ -7283,7 +7296,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple West 14th Street 苹果西14街店",
@@ -7316,7 +7330,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple Upper West Side 苹果上西区店",
@@ -7349,7 +7364,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple Upper East Side 苹果上东区店",
@@ -7382,7 +7398,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple Downtown Brooklyn 苹果布鲁克林市中心店",
@@ -7415,7 +7432,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple Williamsburg 苹果威廉斯堡店",
@@ -7448,7 +7466,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Apple Roosevelt Field 苹果罗斯福购物中心店",
@@ -7483,7 +7502,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "apple"
     },
     {
       "name": "Samsung Experience Store Queens Center 三星皇后中心体验店",
@@ -7518,7 +7538,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "samsung"
     },
     {
       "name": "Samsung Experience Store Roosevelt Field 三星罗斯福购物中心体验店",
@@ -7553,7 +7574,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "brand_id": "samsung"
     },
     {
       "name": "Bloomingdale's 布鲁明戴尔百货",
@@ -9613,7 +9635,8 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://openaa.com/navigation"
-      ]
+      ],
+      "brand_id": "wechat"
     },
     {
       "name": "微博",

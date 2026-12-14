@@ -15,3 +15,7 @@
 .nav-search-hit{background:#fff0a6;color:inherit;border-radius:2px;padding:0}.nav-search-section{margin:18px 0}.nav-search-other{border-top:1px solid var(--oa-border,#e5e7eb);padding-top:20px}.nav-search-section>.nav-grid{margin-top:10px}
 
 .nav-brand-result{grid-column:1/-1}.nav-brand-places{margin-top:12px}.nav-brand-places summary{cursor:pointer;color:var(--oa-brand);font-size:14px}.nav-brand-places .nav-grid{margin-bottom:0}.nav-brand-result .nav-place-actions>*{white-space:normal;max-width:100%}
+
+/* Shared sticky stack prevents gaps and overlap when either navigation row wraps. */
+.nav-website-stack{position:sticky;top:var(--nav-header-height,57px);z-index:90;background:var(--oa-surface,#fff)}.nav-website-stack>.oa-sitenav{position:static;top:auto}.nav-website-stack>.oa-subnav{box-sizing:border-box;width:100%;max-width:none;margin:0;border:0;border-bottom:1px solid var(--oa-border,#e5e7eb);border-radius:0;background:var(--oa-surface,#fff)}.nav-website-stack .oa-subnav-in{max-width:var(--oa-content);margin:auto;padding:5px var(--oa-gutter);gap:4px}.nav-website-stack .oa-subnav a[aria-current="page"]{background:var(--oa-brand,#1a73e8);color:white;box-shadow:none}.nav-main #sub-categories{position:static;top:auto}.oa-sitenav{top:var(--nav-header-height,57px)}
+@media(max-width:767px){.nav-website-stack .oa-subnav-in{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden}.nav-website-stack .oa-subnav a{padding:7px 10px;font-size:13px}}

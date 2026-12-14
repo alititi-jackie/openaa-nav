@@ -1,0 +1,530 @@
+{
+  "concepts": [
+    [
+      "银行",
+      "銀行",
+      "bank",
+      "banks",
+      "banco",
+      "bancos",
+      "yinhang",
+      "yh"
+    ],
+    [
+      "信用卡",
+      "credit card",
+      "tarjeta de crédito",
+      "xinyongka",
+      "xyk"
+    ],
+    [
+      "支付",
+      "付款",
+      "payment",
+      "pago",
+      "pagar",
+      "zhifu",
+      "zf"
+    ],
+    [
+      "汇款",
+      "匯款",
+      "money transfer",
+      "remittance",
+      "remesa",
+      "transferencia de dinero",
+      "huikuan",
+      "hk"
+    ],
+    [
+      "投资",
+      "投資",
+      "investment",
+      "inversión",
+      "touzi",
+      "tz"
+    ],
+    [
+      "驾照",
+      "駕照",
+      "驾驶证",
+      "駕駛證",
+      "driver license",
+      "driver's license",
+      "driving license",
+      "licencia de conducir",
+      "dmv",
+      "jiazhao",
+      "jz"
+    ],
+    [
+      "路考",
+      "road test",
+      "examen de manejo",
+      "lukao"
+    ],
+    [
+      "移民",
+      "immigration",
+      "inmigración",
+      "yimin",
+      "ym"
+    ],
+    [
+      "绿卡",
+      "綠卡",
+      "green card",
+      "tarjeta verde",
+      "lvka"
+    ],
+    [
+      "税务",
+      "稅務",
+      "报税",
+      "報稅",
+      "tax",
+      "taxes",
+      "impuestos",
+      "baoshui",
+      "shuiwu"
+    ],
+    [
+      "社保",
+      "social security",
+      "seguro social",
+      "shebao"
+    ],
+    [
+      "购物",
+      "購物",
+      "shopping",
+      "compras",
+      "gouwu",
+      "gw"
+    ],
+    [
+      "超市",
+      "supermarket",
+      "supermercado",
+      "chaoshi",
+      "cs"
+    ],
+    [
+      "食品",
+      "food",
+      "alimentos",
+      "shipin"
+    ],
+    [
+      "苹果",
+      "蘋果",
+      "apple",
+      "pingguo",
+      "pg"
+    ],
+    [
+      "三星",
+      "samsung",
+      "sanxing",
+      "sx"
+    ],
+    [
+      "亚马逊",
+      "亞馬遜",
+      "amazon",
+      "yamaxun",
+      "ymx"
+    ],
+    [
+      "沃尔玛",
+      "沃爾瑪",
+      "walmart",
+      "woerma"
+    ],
+    [
+      "好市多",
+      "costco",
+      "haoshiduo"
+    ],
+    [
+      "微信",
+      "wechat",
+      "weixin",
+      "wx"
+    ],
+    [
+      "地图",
+      "地圖",
+      "map",
+      "maps",
+      "mapa",
+      "mapas",
+      "ditu",
+      "dt"
+    ],
+    [
+      "地址",
+      "address",
+      "dirección",
+      "dizhi",
+      "dz"
+    ],
+    [
+      "邮编",
+      "郵編",
+      "zipcode",
+      "zip code",
+      "postal code",
+      "código postal",
+      "youbian"
+    ],
+    [
+      "纽约",
+      "紐約",
+      "new york",
+      "nueva york",
+      "niuyue",
+      "ny",
+      "nyc"
+    ],
+    [
+      "宾州",
+      "賓州",
+      "宾夕法尼亚",
+      "賓夕法尼亞",
+      "pennsylvania",
+      "pensilvania",
+      "pa",
+      "binzhou"
+    ],
+    [
+      "新泽西",
+      "新澤西",
+      "new jersey",
+      "nueva jersey",
+      "nj",
+      "xin zexi",
+      "xinzexi"
+    ],
+    [
+      "加州",
+      "加利福尼亚",
+      "加利福尼亞",
+      "california",
+      "ca"
+    ],
+    [
+      "佛州",
+      "佛罗里达",
+      "佛羅里達",
+      "florida",
+      "fl"
+    ],
+    [
+      "德州",
+      "texas",
+      "tejas",
+      "tx"
+    ],
+    [
+      "餐厅",
+      "餐廳",
+      "餐馆",
+      "餐館",
+      "restaurant",
+      "restaurante",
+      "canting",
+      "canguan"
+    ],
+    [
+      "外卖",
+      "外賣",
+      "food delivery",
+      "comida a domicilio",
+      "waimai"
+    ],
+    [
+      "旅游",
+      "旅遊",
+      "旅行",
+      "travel",
+      "viaje",
+      "viajes",
+      "lvyou",
+      "ly"
+    ],
+    [
+      "景点",
+      "景點",
+      "attractions",
+      "atracciones",
+      "jingdian"
+    ],
+    [
+      "酒店",
+      "hotel",
+      "hoteles",
+      "jiudian"
+    ],
+    [
+      "机票",
+      "機票",
+      "flight",
+      "vuelo",
+      "vuelos",
+      "jipiao"
+    ],
+    [
+      "租房",
+      "rent",
+      "alquiler",
+      "zufang"
+    ],
+    [
+      "住房",
+      "housing",
+      "vivienda",
+      "zhufang"
+    ],
+    [
+      "工作",
+      "招聘",
+      "job",
+      "jobs",
+      "trabajo",
+      "empleo",
+      "gongzuo",
+      "zhaopin"
+    ],
+    [
+      "工具",
+      "tools",
+      "herramientas",
+      "gongju",
+      "gj"
+    ],
+    [
+      "翻译",
+      "翻譯",
+      "translation",
+      "translate",
+      "traducción",
+      "traductor",
+      "fanyi",
+      "fy"
+    ],
+    [
+      "计算",
+      "計算",
+      "calculator",
+      "calculadora",
+      "jisuan"
+    ],
+    [
+      "人工智能",
+      "ai",
+      "inteligencia artificial",
+      "rengongzhineng"
+    ],
+    [
+      "编程",
+      "編程",
+      "coding",
+      "programming",
+      "programación",
+      "biancheng"
+    ],
+    [
+      "图片",
+      "圖片",
+      "image",
+      "imagen",
+      "tupian"
+    ],
+    [
+      "视频",
+      "視頻",
+      "video",
+      "vídeo",
+      "shipin"
+    ],
+    [
+      "音乐",
+      "音樂",
+      "music",
+      "música",
+      "yinyue"
+    ],
+    [
+      "社交",
+      "social media",
+      "redes sociales",
+      "shejiao"
+    ],
+    [
+      "通讯",
+      "通訊",
+      "通信",
+      "telecom",
+      "telecomunicaciones",
+      "tongxun"
+    ],
+    [
+      "手机",
+      "手機",
+      "mobile phone",
+      "teléfono móvil",
+      "shouji",
+      "sj"
+    ],
+    [
+      "网络",
+      "網絡",
+      "網路",
+      "internet",
+      "wangluo"
+    ],
+    [
+      "保险",
+      "保險",
+      "insurance",
+      "seguro",
+      "baoxian"
+    ],
+    [
+      "邮政",
+      "郵政",
+      "postal service",
+      "correo",
+      "youzheng"
+    ],
+    [
+      "快递",
+      "快遞",
+      "shipping",
+      "paquetería",
+      "kuaidi"
+    ],
+    [
+      "药房",
+      "藥房",
+      "pharmacy",
+      "farmacia",
+      "yaofang"
+    ],
+    [
+      "服装",
+      "服裝",
+      "clothing",
+      "ropa",
+      "fuzhuang"
+    ],
+    [
+      "家居",
+      "home furnishings",
+      "muebles",
+      "jiaju"
+    ],
+    [
+      "电子",
+      "電子",
+      "electronics",
+      "electrónica",
+      "dianzi"
+    ],
+    [
+      "政府",
+      "government",
+      "gobierno",
+      "zhengfu"
+    ],
+    [
+      "应用",
+      "應用",
+      "app",
+      "aplicación",
+      "aplicaciones",
+      "yingyong"
+    ],
+    [
+      "商家",
+      "business",
+      "negocio",
+      "shangjia"
+    ],
+    [
+      "银行金融",
+      "金融",
+      "finance",
+      "finanzas",
+      "jinrong"
+    ],
+    [
+      "邮箱",
+      "郵箱",
+      "email",
+      "correo electrónico",
+      "youxiang"
+    ],
+    [
+      "新闻",
+      "新聞",
+      "news",
+      "noticias",
+      "xinwen"
+    ]
+  ],
+  "states": {
+    "Alabama": "AL",
+    "Alaska": "AK",
+    "Arizona": "AZ",
+    "Arkansas": "AR",
+    "California": "CA",
+    "Colorado": "CO",
+    "Connecticut": "CT",
+    "Delaware": "DE",
+    "District of Columbia": "DC",
+    "Florida": "FL",
+    "Georgia": "GA",
+    "Hawaii": "HI",
+    "Idaho": "ID",
+    "Illinois": "IL",
+    "Indiana": "IN",
+    "Iowa": "IA",
+    "Kansas": "KS",
+    "Kentucky": "KY",
+    "Louisiana": "LA",
+    "Maine": "ME",
+    "Maryland": "MD",
+    "Massachusetts": "MA",
+    "Michigan": "MI",
+    "Minnesota": "MN",
+    "Mississippi": "MS",
+    "Missouri": "MO",
+    "Montana": "MT",
+    "Nebraska": "NE",
+    "Nevada": "NV",
+    "New Hampshire": "NH",
+    "New Jersey": "NJ",
+    "New Mexico": "NM",
+    "New York": "NY",
+    "North Carolina": "NC",
+    "North Dakota": "ND",
+    "Ohio": "OH",
+    "Oklahoma": "OK",
+    "Oregon": "OR",
+    "Pennsylvania": "PA",
+    "Rhode Island": "RI",
+    "South Carolina": "SC",
+    "South Dakota": "SD",
+    "Tennessee": "TN",
+    "Texas": "TX",
+    "Utah": "UT",
+    "Vermont": "VT",
+    "Virginia": "VA",
+    "Washington": "WA",
+    "West Virginia": "WV",
+    "Wisconsin": "WI",
+    "Wyoming": "WY"
+  }
+}

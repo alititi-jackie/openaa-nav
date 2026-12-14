@@ -583,29 +583,6 @@
     "postal_code": "10019"
   },
   {
-    "id": "statue",
-    "name": "自由女神像",
-    "type": "景点",
-    "region": "纽约市",
-    "links": {
-      "web": "https://www.nps.gov/stli/"
-    },
-    "keywords": [
-      "旅游",
-      "景点"
-    ],
-    "status": "active",
-    "priority": 20,
-    "source": "https://www.nps.gov/stli/",
-    "updated_at": "2026-12-13",
-    "categories": [
-      "纽约地址"
-    ],
-    "sources": [
-      "https://www.nps.gov/stli/"
-    ]
-  },
-  {
     "id": "liberty",
     "name": "自由钟 Liberty Bell",
     "type": "景点",
@@ -6530,34 +6507,6 @@
     "postal_code": "10036"
   },
   {
-    "name": "自由女神 / Battery Park",
-    "address": "Battery Park, New York, NY 10004",
-    "description": "前往自由女神游船常用出发区域，也可在海边看自由女神。",
-    "type": "景点",
-    "region": "纽约市",
-    "links": {
-      "web": "https://www.google.com/maps/search/?api=1&query=Battery%20Park%2C%20New%20York%2C%20NY%2010004"
-    },
-    "categories": [
-      "纽约地址",
-      "景点"
-    ],
-    "aliases": [],
-    "keywords": [
-      "景点",
-      "Battery Park, New York, NY 10004"
-    ],
-    "source": "https://tools.openaa.com/usa/nyc-attractions/",
-    "id": "nyc-自由女神batterypark",
-    "status": "active",
-    "priority": 236,
-    "updated_at": "2026-12-14",
-    "sources": [
-      "https://tools.openaa.com/usa/nyc-attractions/"
-    ],
-    "postal_code": "10004"
-  },
-  {
     "name": "华尔街铜牛 Charging Bull",
     "address": "Bowling Green, New York, NY 10004",
     "description": "华尔街著名铜牛雕像，游客常去的拍照地标。",
@@ -10210,5 +10159,94 @@
     },
     "status": "inactive",
     "priority": 30
+  },
+  {
+    "name": "自由女神像乘船点（纽约曼哈顿）",
+    "address": "1 Battery Place, New York, NY 10004",
+    "description": "在 Battery Park 的 Castle Clinton 后方水岸安检及登船，前往自由岛和埃利斯岛。",
+    "type": "景点",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=1%20Battery%20Place%2C%20New%20York%2C%20NY%2010004"
+    },
+    "categories": [
+      "纽约地址",
+      "景点"
+    ],
+    "aliases": [
+      "自由女神像",
+      "自由神像",
+      "Statue of Liberty",
+      "Battery Park",
+      "Castle Clinton"
+    ],
+    "keywords": [
+      "景点",
+      "自由女神像",
+      "Statue of Liberty",
+      "渡轮",
+      "乘船",
+      "1 Battery Place, New York, NY 10004"
+    ],
+    "source": "https://www.nps.gov/stli/planyourvisit/directions.htm",
+    "id": "nyc-自由女神batterypark",
+    "status": "active",
+    "priority": 235.1,
+    "updated_at": "2026-12-14",
+    "sources": [
+      "https://www.nps.gov/stli/planyourvisit/directions.htm",
+      "https://www.nps.gov/elis/planyourvisit/directions.htm",
+      "https://www.nps.gov/stli/planyourvisit/basicinfo.htm"
+    ],
+    "postal_code": "10004",
+    "official_url": "https://www.statuecitycruises.com/",
+    "official_label": "官方购票",
+    "official_verified": true,
+    "official_verified_at": "2026-12-14",
+    "official_source": "https://www.nps.gov/stli/planyourvisit/basicinfo.htm"
+  },
+  {
+    "name": "自由女神像乘船点（新泽西）",
+    "address": "1 Audrey Zapp Drive, Jersey City, NJ 07305",
+    "description": "在 Liberty State Park 乘船前往自由岛和埃利斯岛，适合自驾游客，停车可能收费。",
+    "type": "景点",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=1%20Audrey%20Zapp%20Drive%2C%20Jersey%20City%2C%20NJ%2007305"
+    },
+    "categories": [
+      "纽约地址",
+      "景点"
+    ],
+    "aliases": [
+      "自由女神像",
+      "自由神像",
+      "Statue of Liberty",
+      "Liberty State Park"
+    ],
+    "keywords": [
+      "景点",
+      "自由女神像",
+      "Statue of Liberty",
+      "渡轮",
+      "乘船",
+      "1 Audrey Zapp Drive, Jersey City, NJ 07305"
+    ],
+    "source": "https://www.nps.gov/stli/planyourvisit/directions.htm",
+    "id": "nj-statue-ferry",
+    "status": "active",
+    "priority": 235.2,
+    "updated_at": "2026-12-14",
+    "sources": [
+      "https://www.nps.gov/stli/planyourvisit/directions.htm",
+      "https://www.nps.gov/elis/planyourvisit/directions.htm",
+      "https://www.nps.gov/stli/planyourvisit/basicinfo.htm"
+    ],
+    "postal_code": "07305",
+    "official_url": "https://www.statuecitycruises.com/",
+    "official_label": "官方购票",
+    "official_verified": true,
+    "official_verified_at": "2026-12-14",
+    "official_source": "https://www.nps.gov/stli/planyourvisit/basicinfo.htm"
   }
 ]

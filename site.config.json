@@ -5,20 +5,5 @@
   "home": "/",
   "kitBase": "/openaa-ui-kit/",
   "description": "美国华人综合导航平台",
-  "year": 2026,
-  "install": false,
-  "footerLinks": [
-    {
-      "label": "关于本站",
-      "url": "/about/"
-    },
-    {
-      "label": "隐私政策",
-      "url": "/privacy/"
-    },
-    {
-      "label": "联系与反馈",
-      "url": "/feedback/"
-    }
-  ]
+  "year": 2026
 }

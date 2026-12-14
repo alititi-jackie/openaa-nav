@@ -1,6 +1,6 @@
 # OpenAA UI Kit
 
-新版独立公共 UI 工具包，试点版 0.1.0。基于原 openaa-ui 0.20.1 固定提交 62f20ba4fe8965b36d630c849f47e44c20d94cea，已原样导入已知核心 CSS、模板、脚本、图标、品牌及主题资源，原仓库未修改。原仓库完整目录清单尚未取得，不能声称全仓镜像。原规范见 LEGACY-README.md / LEGACY-AGENTS.md。
+新版独立公共 UI 工具包，试点版 0.1.1。基于原 openaa-ui 0.20.1 固定提交 62f20ba4fe8965b36d630c849f47e44c20d94cea，已原样导入已知核心 CSS、模板、脚本、图标、品牌及主题资源，原仓库未修改。原仓库完整目录清单尚未取得，不能声称全仓镜像。原规范见 LEGACY-README.md / LEGACY-AGENTS.md。
 
 ## 使用原则
 
@@ -8,10 +8,14 @@
 
 ## 调用方式
 
-1. 将 kit/site.config.example.json 复制到站点根目录 site.config.json，填写 siteId、siteName、label、home、kitBase 和实际存在的 footerLinks。禁止修改包内示例。
+1. 将 kit/site.config.example.json 复制到站点根目录 site.config.json，填写 siteId、siteName、label、home、kitBase。禁止修改包内示例。
 2. 业务 HTML 使用 html.oa-layout，页面中放置四个标记 OA:HEAD、OA:HEADER、OA:FOOTER、OA:SCRIPTS，示例见 kit/page.example.html。
 3. Node 构建时 import { renderShell, render404 } from './openaa-ui-kit/kit/render.mjs'。renderShell(业务模板, 本站配置) 返回完整静态 HTML，render404(配置) 返回统一独立 404；无需浏览器加载模板，不依赖跨站 CSS/JS。
-4. 发布输出保留 /openaa-ui-kit/ 公共资源路径。本地共享模板、图标、菜单、分享、页脚、主题及悬浮脚本由 Kit 提供。当前 sites.json 保留原名单，Nav 是否加入全系名单单独确认。公共安装脚本已同步，是否显示入口由 install 配置决定；真正 PWA 仍需本站配置 manifest 等条件。
+4. 发布输出保留 /openaa-ui-kit/ 公共资源路径。本地共享模板、图标、菜单、分享、页脚、主题及悬浮脚本由 Kit 提供。当前 sites.json 保留原名单，Nav 是否加入全系名单单独确认。公共安装入口统一生成，由公共安装脚本管理显示；真正 PWA 仍需本站配置 manifest 等条件。
 5. npm test 检查接口，实际浏览器、移动端、分享、安装及主题仍须验收。试点阶段不承诺跨大版本无条件替换。
 
 KIT-VERSION 为新版版本号；VERSION 为导入的旧版基线。更新只在此仓库进行；不得修改旧仓库。兼容性破坏须提供迁移说明。
+
+## 公共页脚强制规范（V0.1.1，2026-12-13 站长确认）
+
+除独立 404 等已规定例外外，公共页脚固定三行。第一行固定四项，顺序不可改：关于本站（本站 /about/）、隐私政策（本站 /privacy/）、联系与反馈（https://go.openaa.com/feedback/?site=本站 siteId，跨站新窗口）、添加到桌面（公共 data-install 安装入口）。安装入口始终生成，由公共脚本按安装状态控制可见性；不支持原生安装提示时显示公共浏览器操作指引，不代表已经支持离线 PWA。第二行只读取 sites.json，当前站点按名单加粗；第三行版权年份自动更新及站名。子站不得通过 footerLinks、install 或本地样式覆盖、增删、调序或另设反馈地址；旧配置字段不再参与渲染。新建站必须编写真实的关于本站与隐私政策，不能复制空白占位内容。旧 /feedback/ 可保留兼容入口，须指向统一反馈页面。更新必须在 Kit 源仓库进行，子站只整包同步并重新构建。原 openaa-ui 不修改。

@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-13",
+  "source_counts": {
+    "apps": 56,
+    "shop": 47,
+    "ai": 61,
+    "bank": 29,
+    "dmv": 51,
+    "nyc": 66,
+    "main": 102
+  },
+  "merged_count": 71,
+  "active_count": 369,
+  "skipped": [],
+  "merges": [
+    {
+      "group": "apps",
+      "name": "微信 WeChat",
+      "id": "wechat"
+    },
+    {
+      "group": "apps",
+      "name": "谷歌地图 Google Maps",
+      "id": "maps"
+    },
+    {
+      "group": "shop",
+      "name": "Amazon",
+      "id": "amazon"
+    },
+    {
+      "group": "shop",
+      "name": "Walmart",
+      "id": "walmart"
+    },
+    {
+      "group": "shop",
+      "name": "Target",
+      "id": "target"
+    },
+    {
+      "group": "shop",
+      "name": "Costco",
+      "id": "costco"
+    },
+    {
+      "group": "shop",
+      "name": "Weee!",
+      "id": "weee"
+    },
+    {
+      "group": "shop",
+      "name": "eBay",
+      "id": "ebay"
+    },
+    {
+      "group": "shop",
+      "name": "Best Buy",
+      "id": "bestbuy"
+    },
+    {
+      "group": "shop",
+      "name": "CVS",
+      "id": "cvs"
+    },
+    {
+      "group": "shop",
+      "name": "Walgreens",
+      "id": "walgreens"
+    },
+    {
+      "group": "shop",
+      "name": "H Mart",
+      "id": "hmart"
+    },
+    {
+      "group": "shop",
+      "name": "99 Ranch",
+      "id": "ranch"
+    },
+    {
+      "group": "shop",
+      "name": "Best Buy",
+      "id": "bestbuy"
+    },
+    {
+      "group": "shop",
+      "name": "The Home Depot",
+      "id": "homedepot"
+    },
+    {
+      "group": "ai",
+      "name": "Perplexity",
+      "id": "ai-perplexity"
+    },
+    {
+      "group": "ai",
+      "name": "Gemini",
+      "id": "ai-gemini"
+    },
+    {
+      "group": "ai",
+      "name": "豆包",
+      "id": "ai-豆包"
+    },
+    {
+      "group": "ai",
+      "name": "Kimi",
+      "id": "ai-kimi"
+    },
+    {
+      "group": "ai",
+      "name": "腾讯元宝",
+      "id": "ai-腾讯元宝"
+    },
+    {
+      "group": "ai",
+      "name": "ChatGPT",
+      "id": "ai-chatgpt"
+    },
+    {
+      "group": "ai",
+      "name": "Claude",
+      "id": "ai-claude"
+    },
+    {
+      "group": "ai",
+      "name": "Claude",
+      "id": "ai-claude"
+    },
+    {
+      "group": "ai",
+      "name": "豆包",
+      "id": "ai-豆包"
+    },
+    {
+      "group": "ai",
+      "name": "ChatGPT Images",
+      "id": "ai-chatgpt"
+    },
+    {
+      "group": "ai",
+      "name": "可灵 AI",
+      "id": "ai-可灵ai"
+    },
+    {
+      "group": "ai",
+      "name": "即梦 AI",
+      "id": "ai-即梦ai"
+    },
+    {
+      "group": "ai",
+      "name": "Google Veo",
+      "id": "ai-gemini"
+    },
+    {
+      "group": "ai",
+      "name": "豆包",
+      "id": "ai-豆包"
+    },
+    {
+      "group": "ai",
+      "name": "ChatGPT",
+      "id": "ai-chatgpt"
+    },
+    {
+      "group": "ai",
+      "name": "Kimi",
+      "id": "ai-kimi"
+    },
+    {
+      "group": "ai",
+      "name": "秘塔AI搜索",
+      "id": "ai-秘塔ai搜索"
+    },
+    {
+      "group": "ai",
+      "name": "豆包",
+      "id": "ai-豆包"
+    },
+    {
+      "group": "ai",
+      "name": "Perplexity",
+      "id": "ai-perplexity"
+    },
+    {
+      "group": "ai",
+      "name": "Claude",
+      "id": "ai-claude"
+    },
+    {
+      "group": "dmv",
+      "name": "纽约州 DMV",
+      "id": "nydmv"
+    },
+    {
+      "group": "dmv",
+      "name": "新泽西 MVC",
+      "id": "njmvc"
+    },
+    {
+      "group": "dmv",
+      "name": "宾州 PennDOT",
+      "id": "padot"
+    },
+    {
+      "group": "nyc",
+      "name": "中央公园 Central Park",
+      "id": "central"
+    },
+    {
+      "group": "nyc",
+      "name": "36街 Costco 好市多",
+      "id": "costco-bk"
+    },
+    {
+      "group": "main",
+      "name": "OpenAA工具库",
+      "id": "tools"
+    },
+    {
+      "group": "main",
+      "name": "Google翻译",
+      "id": "ai-google翻译"
+    },
+    {
+      "group": "main",
+      "name": "USCIS",
+      "id": "uscis"
+    },
+    {
+      "group": "main",
+      "name": "IRS",
+      "id": "irs"
+    },
+    {
+      "group": "main",
+      "name": "Bank of America",
+      "id": "bank-bankofamerica"
+    },
+    {
+      "group": "main",
+      "name": "Chase",
+      "id": "bank-chase"
+    },
+    {
+      "group": "main",
+      "name": "Wells Fargo",
+      "id": "bank-wellsfargo"
+    },
+    {
+      "group": "main",
+      "name": "Citi",
+      "id": "bank-citi"
+    },
+    {
+      "group": "main",
+      "name": "TD",
+      "id": "bank-tdbank"
+    },
+    {
+      "group": "main",
+      "name": "Capital One",
+      "id": "bank-capitalone"
+    },
+    {
+      "group": "main",
+      "name": "PNC",
+      "id": "bank-pnc"
+    },
+    {
+      "group": "main",
+      "name": "Discover",
+      "id": "bank-discover"
+    },
+    {
+      "group": "main",
+      "name": "Amex",
+      "id": "bank-americanexpress"
+    },
+    {
+      "group": "main",
+      "name": "ChatGPT",
+      "id": "ai-chatgpt"
+    },
+    {
+      "group": "main",
+      "name": "Muse",
+      "id": "ai-muse"
+    },
+    {
+      "group": "main",
+      "name": "Gemini",
+      "id": "ai-gemini"
+    },
+    {
+      "group": "main",
+      "name": "Grok",
+      "id": "ai-grok"
+    },
+    {
+      "group": "main",
+      "name": "Kimi",
+      "id": "ai-kimi"
+    },
+    {
+      "group": "main",
+      "name": "豆包",
+      "id": "ai-豆包"
+    },
+    {
+      "group": "main",
+      "name": "通义千问",
+      "id": "ai-千问"
+    },
+    {
+      "group": "main",
+      "name": "Claude",
+      "id": "ai-claude"
+    },
+    {
+      "group": "main",
+      "name": "Copilot",
+      "id": "ai-copilot"
+    },
+    {
+      "group": "main",
+      "name": "Perplexity",
+      "id": "ai-perplexity"
+    },
+    {
+      "group": "main",
+      "name": "Amazon",
+      "id": "amazon"
+    },
+    {
+      "group": "main",
+      "name": "Walmart",
+      "id": "walmart"
+    },
+    {
+      "group": "main",
+      "name": "eBay",
+      "id": "ebay"
+    },
+    {
+      "group": "main",
+      "name": "BestBuy",
+      "id": "bestbuy"
+    },
+    {
+      "group": "main",
+      "name": "Newegg",
+      "id": "shop-newegg"
+    },
+    {
+      "group": "main",
+      "name": "Costco",
+      "id": "costco"
+    },
+    {
+      "group": "main",
+      "name": "Target",
+      "id": "target"
+    },
+    {
+      "group": "main",
+      "name": "纽约生活",
+      "id": "main-纽约生活"
+    }
+  ],
+  "source_revisions": {
+    "apps": "1312c8755ec44a954fcfb3348d20c38cf2aa74b5",
+    "shop": "6419783cdb98bfea88d375c68233cc83976f9d6e",
+    "ai": "e1a4b3410356fb1d47fc2ce283b31a24ed499780",
+    "bank": "1913a9ff2471895478d2ebf1b0c98a82bcc660b7",
+    "dmv": "264f98ee11fa826c5aa756d8554fe6844bd66ac7",
+    "nyc": "6646998162bfde59f6bc64303b8232caa63e0cf6",
+    "main": "live public active navigation_links and categories read-only export"
+  },
+  "notes": [
+    "按完整 URL（去 www、末尾斜线及已知追踪参数）去重，APP 按商店 ID；不同门店独立。不同 URL 的同品牌或别名保留，待人工核对。纽约地址按原资料保留，包括代表门店之外的分店。主站仅导入公开启用且未删除的导航，不读取个人导航。"
+  ]
+}

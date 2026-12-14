@@ -4,12 +4,15 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check && node --check assets/nav.js && node --test openaa-ui-kit/tests/kit.test.mjs && node --test tests/cards.test.mjs tests/search.test.mjs tests/seo.test.mjs",
+    "check": "node scripts/build.mjs --check && node --check assets/nav.js && node --test openaa-ui-kit/tests/kit.test.mjs && node --test tests/cards.test.mjs tests/search.test.mjs tests/seo.test.mjs tests/manage.test.mjs",
     "sync": "node scripts/sync-openaa-ui.mjs",
-    "check:kit": "node scripts/sync-openaa-ui.mjs --check"
+    "check:kit": "node scripts/sync-openaa-ui.mjs --check",
+    "editor": "node scripts/build-editor.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "opencc-js": "1.0.5",
-    "pinyin-pro": "3.26.0"
+    "pinyin-pro": "3.26.0",
+    "exceljs": "4.4.0"
   }
 }

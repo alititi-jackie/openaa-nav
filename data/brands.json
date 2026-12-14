@@ -1,0 +1,44 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple 苹果",
+    "aliases": [
+      "Apple",
+      "苹果",
+      "蘋果"
+    ]
+  },
+  {
+    "id": "samsung",
+    "name": "Samsung 三星",
+    "aliases": [
+      "Samsung",
+      "三星"
+    ]
+  },
+  {
+    "id": "costco",
+    "name": "Costco 好市多",
+    "aliases": [
+      "Costco",
+      "好市多"
+    ]
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart 沃尔玛",
+    "aliases": [
+      "Walmart",
+      "沃尔玛",
+      "沃爾瑪"
+    ]
+  },
+  {
+    "id": "wechat",
+    "name": "微信 WeChat",
+    "aliases": [
+      "微信",
+      "WeChat"
+    ]
+  }
+]

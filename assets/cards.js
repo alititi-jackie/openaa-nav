@@ -1,0 +1,6 @@
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.NavCards=api})(typeof globalThis==='object'?globalThis:this,function(){
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icons={'网站':'🌐','APP':'📱','商家':'🏪','景点':'📍','机构':'🏛️','工具':'🛠️'};
+function render(r,store='ios'){const other=store==='ios'?'android':'ios';const selected=r.type==='APP'?(r.links[store]?store:other):'web';const href=r.links[selected];if(!href||!/^https?:\/\//i.test(href))return '';const label=r.type==='APP'?(selected===store?(selected==='ios'?'App Store':'Google Play'):(selected==='ios'?'仅苹果版':'仅安卓版')):'';const desc=[r.description||r.keywords?.slice(0,3).join(' · ')||r.type,r.region].filter(Boolean).join(' · ');return '<a class="oa-card nav-resource" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer"><div class="nav-resource-heading"><span class="nav-resource-icon" aria-hidden="true">'+(icons[r.type]||'🔗')+'</span><span class="oa-card-title">'+esc(r.name)+'</span></div><div class="oa-card-desc">'+esc(desc)+'</div>'+(label?'<div class="oa-card-desc">'+esc(label)+'</div>':'')+'</a>'}
+return {render};
+});

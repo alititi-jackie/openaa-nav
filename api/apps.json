@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-13",
+  "items": [
+    {
+      "id": "wechat",
+      "name": "微信 WeChat",
+      "type": "APP",
+      "region": "全国",
+      "links": {
+        "ios": "https://apps.apple.com/us/app/wechat/id414478124",
+        "android": "https://play.google.com/store/apps/details?id=com.tencent.mm"
+      },
+      "keywords": [
+        "微信",
+        "聊天"
+      ],
+      "status": "active",
+      "priority": 26,
+      "source": "https://apps.apple.com/us/app/wechat/id414478124",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "maps",
+      "name": "谷歌地图 Google Maps",
+      "type": "APP",
+      "region": "全国",
+      "links": {
+        "ios": "https://apps.apple.com/us/app/google-maps/id585027354",
+        "android": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps"
+      },
+      "keywords": [
+        "地图",
+        "导航"
+      ],
+      "status": "active",
+      "priority": 27,
+      "source": "https://apps.apple.com/us/app/google-maps/id585027354",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "apple-support",
+      "name": "Apple 支持",
+      "type": "APP",
+      "region": "全国",
+      "links": {
+        "ios": "https://apps.apple.com/us/app/apple-support/id1130498044"
+      },
+      "keywords": [
+        "苹果",
+        "支持"
+      ],
+      "status": "active",
+      "priority": 28,
+      "source": "https://apps.apple.com/us/app/apple-support/id1130498044",
+      "updated_at": "2026-12-13"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "id": "us",
+      "name": "全美国",
+      "kind": "country"
+    },
+    {
+      "id": "ny",
+      "name": "纽约州",
+      "kind": "state",
+      "parent": "us",
+      "state": "New York",
+      "code": "NY"
+    },
+    {
+      "id": "nyc",
+      "name": "纽约市",
+      "kind": "city",
+      "parent": "ny"
+    },
+    {
+      "id": "pa",
+      "name": "宾州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Pennsylvania",
+      "code": "PA"
+    },
+    {
+      "id": "nj",
+      "name": "新泽西",
+      "kind": "state",
+      "parent": "us",
+      "state": "New Jersey",
+      "code": "NJ"
+    },
+    {
+      "id": "al",
+      "name": "阿拉巴马州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Alabama",
+      "code": "AL"
+    },
+    {
+      "id": "ak",
+      "name": "阿拉斯加州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Alaska",
+      "code": "AK"
+    },
+    {
+      "id": "az",
+      "name": "亚利桑那州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Arizona",
+      "code": "AZ"
+    },
+    {
+      "id": "ar",
+      "name": "阿肯色州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Arkansas",
+      "code": "AR"
+    },
+    {
+      "id": "ca",
+      "name": "加州",
+      "kind": "state",
+      "parent": "us",
+      "state": "California",
+      "code": "CA"
+    },
+    {
+      "id": "co",
+      "name": "科罗拉多州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Colorado",
+      "code": "CO"
+    },
+    {
+      "id": "ct",
+      "name": "康涅狄格州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Connecticut",
+      "code": "CT"
+    },
+    {
+      "id": "de",
+      "name": "特拉华州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Delaware",
+      "code": "DE"
+    },
+    {
+      "id": "dc",
+      "name": "华盛顿特区",
+      "kind": "state",
+      "parent": "us",
+      "state": "District of Columbia",
+      "code": "DC"
+    },
+    {
+      "id": "fl",
+      "name": "佛州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Florida",
+      "code": "FL"
+    },
+    {
+      "id": "ga",
+      "name": "乔治亚州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Georgia",
+      "code": "GA"
+    },
+    {
+      "id": "hi",
+      "name": "夏威夷州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Hawaii",
+      "code": "HI"
+    },
+    {
+      "id": "id",
+      "name": "爱达荷州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Idaho",
+      "code": "ID"
+    },
+    {
+      "id": "il",
+      "name": "伊利诺伊州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Illinois",
+      "code": "IL"
+    },
+    {
+      "id": "in",
+      "name": "印第安纳州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Indiana",
+      "code": "IN"
+    },
+    {
+      "id": "ia",
+      "name": "爱荷华州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Iowa",
+      "code": "IA"
+    },
+    {
+      "id": "ks",
+      "name": "堪萨斯州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Kansas",
+      "code": "KS"
+    },
+    {
+      "id": "ky",
+      "name": "肯塔基州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Kentucky",
+      "code": "KY"
+    },
+    {
+      "id": "la",
+      "name": "路易斯安那州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Louisiana",
+      "code": "LA"
+    },
+    {
+      "id": "me",
+      "name": "缅因州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Maine",
+      "code": "ME"
+    },
+    {
+      "id": "md",
+      "name": "马里兰州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Maryland",
+      "code": "MD"
+    },
+    {
+      "id": "ma",
+      "name": "麻州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Massachusetts",
+      "code": "MA"
+    },
+    {
+      "id": "mi",
+      "name": "密歇根州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Michigan",
+      "code": "MI"
+    },
+    {
+      "id": "mn",
+      "name": "明尼苏达州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Minnesota",
+      "code": "MN"
+    },
+    {
+      "id": "ms",
+      "name": "密西西比州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Mississippi",
+      "code": "MS"
+    },
+    {
+      "id": "mo",
+      "name": "密苏里州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Missouri",
+      "code": "MO"
+    },
+    {
+      "id": "mt",
+      "name": "蒙大拿州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Montana",
+      "code": "MT"
+    },
+    {
+      "id": "ne",
+      "name": "内布拉斯加州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Nebraska",
+      "code": "NE"
+    },
+    {
+      "id": "nv",
+      "name": "内华达州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Nevada",
+      "code": "NV"
+    },
+    {
+      "id": "nh",
+      "name": "新罕布什尔州",
+      "kind": "state",
+      "parent": "us",
+      "state": "New Hampshire",
+      "code": "NH"
+    },
+    {
+      "id": "nm",
+      "name": "新墨西哥州",
+      "kind": "state",
+      "parent": "us",
+      "state": "New Mexico",
+      "code": "NM"
+    },
+    {
+      "id": "nc",
+      "name": "北卡罗来纳州",
+      "kind": "state",
+      "parent": "us",
+      "state": "North Carolina",
+      "code": "NC"
+    },
+    {
+      "id": "nd",
+      "name": "北达科他州",
+      "kind": "state",
+      "parent": "us",
+      "state": "North Dakota",
+      "code": "ND"
+    },
+    {
+      "id": "oh",
+      "name": "俄亥俄州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Ohio",
+      "code": "OH"
+    },
+    {
+      "id": "ok",
+      "name": "俄克拉荷马州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Oklahoma",
+      "code": "OK"
+    },
+    {
+      "id": "or",
+      "name": "俄勒冈州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Oregon",
+      "code": "OR"
+    },
+    {
+      "id": "ri",
+      "name": "罗德岛州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Rhode Island",
+      "code": "RI"
+    },
+    {
+      "id": "sc",
+      "name": "南卡罗来纳州",
+      "kind": "state",
+      "parent": "us",
+      "state": "South Carolina",
+      "code": "SC"
+    },
+    {
+      "id": "sd",
+      "name": "南达科他州",
+      "kind": "state",
+      "parent": "us",
+      "state": "South Dakota",
+      "code": "SD"
+    },
+    {
+      "id": "tn",
+      "name": "田纳西州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Tennessee",
+      "code": "TN"
+    },
+    {
+      "id": "tx",
+      "name": "德州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Texas",
+      "code": "TX"
+    },
+    {
+      "id": "ut",
+      "name": "犹他州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Utah",
+      "code": "UT"
+    },
+    {
+      "id": "vt",
+      "name": "佛蒙特州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Vermont",
+      "code": "VT"
+    },
+    {
+      "id": "va",
+      "name": "弗吉尼亚州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Virginia",
+      "code": "VA"
+    },
+    {
+      "id": "wa",
+      "name": "华盛顿州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Washington",
+      "code": "WA"
+    },
+    {
+      "id": "wv",
+      "name": "西弗吉尼亚州",
+      "kind": "state",
+      "parent": "us",
+      "state": "West Virginia",
+      "code": "WV"
+    },
+    {
+      "id": "wi",
+      "name": "威斯康星州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Wisconsin",
+      "code": "WI"
+    },
+    {
+      "id": "wy",
+      "name": "怀俄明州",
+      "kind": "state",
+      "parent": "us",
+      "state": "Wyoming",
+      "code": "WY"
+    }
+  ]
+}

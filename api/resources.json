@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "items": [
     {
       "id": "uscis",
@@ -571,7 +571,7 @@
       "status": "active",
       "priority": 19,
       "source": "https://www.centralparknyc.org/",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://www.centralparknyc.org/",
         "https://tools.openaa.com/usa/nyc-attractions/"
@@ -582,7 +582,8 @@
       ],
       "aliases": [],
       "description": "纽约最著名的大型城市公园，适合散步、拍照和休闲。",
-      "address": "Columbus Circle, New York, NY 10019"
+      "address": "Columbus Circle, New York, NY 10019",
+      "postal_code": "10019"
     },
     {
       "id": "statue",
@@ -694,7 +695,7 @@
       "status": "active",
       "priority": 24,
       "source": "https://www.costco.com/warehouse-locations",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://www.costco.com/warehouse-locations",
         "https://tools.openaa.com/usa/nyc-attractions/"
@@ -708,7 +709,8 @@
       ],
       "description": "布鲁克林 36 街附近 Costco 大型会员制超市。",
       "address": "976 3rd Ave Brooklyn, NY 11232",
-      "brand_id": "costco"
+      "brand_id": "costco",
+      "postal_code": "11232"
     },
     {
       "id": "wechat",
@@ -5386,7 +5388,7 @@
       "name": "伊利诺伊州",
       "type": "机构",
       "region": "全国",
-      "state": "Driver Services",
+      "state": "Illinois",
       "links": {
         "web": "https://www.ilsos.gov/departments/drivers/home.html"
       },
@@ -5396,14 +5398,15 @@
       "keywords": [
         "政府办事",
         "DMV",
-        "Driver Services"
+        "Driver Services",
+        "Illinois"
       ],
       "description": "Driver Services",
       "source": "https://go.openaa.com/nav/dmv.html",
       "id": "dmv-伊利诺伊州",
       "status": "active",
       "priority": 193,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://go.openaa.com/nav/dmv.html"
       ]
@@ -5620,7 +5623,7 @@
       "name": "田纳西州",
       "type": "机构",
       "region": "全国",
-      "state": "Driver Services",
+      "state": "Tennessee",
       "links": {
         "web": "https://www.tn.gov/safety/driver-services.html"
       },
@@ -5630,14 +5633,15 @@
       "keywords": [
         "政府办事",
         "DMV",
-        "Driver Services"
+        "Driver Services",
+        "Tennessee"
       ],
       "description": "Driver Services",
       "source": "https://go.openaa.com/nav/dmv.html",
       "id": "dmv-田纳西州",
       "status": "active",
       "priority": 202,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://go.openaa.com/nav/dmv.html"
       ]
@@ -6270,7 +6274,7 @@
       "name": "俄克拉荷马州",
       "type": "机构",
       "region": "全国",
-      "state": "Service Oklahoma",
+      "state": "Oklahoma",
       "links": {
         "web": "https://oklahoma.gov/service.html"
       },
@@ -6280,14 +6284,15 @@
       "keywords": [
         "政府办事",
         "DMV",
-        "Service Oklahoma"
+        "Service Oklahoma",
+        "Oklahoma"
       ],
       "description": "Service Oklahoma",
       "source": "https://go.openaa.com/nav/dmv.html",
       "id": "dmv-俄克拉荷马州",
       "status": "active",
       "priority": 227,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://go.openaa.com/nav/dmv.html"
       ]
@@ -6496,10 +6501,11 @@
       "id": "nyc-时代广场timessquare",
       "status": "active",
       "priority": 235,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10036"
     },
     {
       "name": "自由女神 / Battery Park",
@@ -6523,10 +6529,11 @@
       "id": "nyc-自由女神batterypark",
       "status": "active",
       "priority": 236,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10004"
     },
     {
       "name": "华尔街铜牛 Charging Bull",
@@ -6550,10 +6557,11 @@
       "id": "nyc-华尔街铜牛chargingbull",
       "status": "active",
       "priority": 237,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10004"
     },
     {
       "name": "世贸中心 / 9·11 纪念馆",
@@ -6577,10 +6585,11 @@
       "id": "nyc-世贸中心911纪念馆",
       "status": "active",
       "priority": 238,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10007"
     },
     {
       "name": "布鲁克林大桥 Brooklyn Bridge",
@@ -6604,10 +6613,11 @@
       "id": "nyc-布鲁克林大桥brooklynbridge",
       "status": "active",
       "priority": 239,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10038"
     },
     {
       "name": "DUMBO 经典拍照点",
@@ -6631,10 +6641,11 @@
       "id": "nyc-dumbo经典拍照点",
       "status": "active",
       "priority": 240,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11201"
     },
     {
       "name": "法拉盛草原可乐娜公园",
@@ -6658,10 +6669,11 @@
       "id": "nyc-法拉盛草原可乐娜公园",
       "status": "active",
       "priority": 241,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11368"
     },
     {
       "name": "罗斯福岛 Roosevelt Island",
@@ -6685,10 +6697,11 @@
       "id": "nyc-罗斯福岛rooseveltisland",
       "status": "active",
       "priority": 242,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10044"
     },
     {
       "name": "康尼岛 Coney Island",
@@ -6712,10 +6725,11 @@
       "id": "nyc-康尼岛coneyisland",
       "status": "active",
       "priority": 243,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11224"
     },
     {
       "name": "American Dream 美国梦购物中心",
@@ -6739,17 +6753,18 @@
       "id": "nyc-americandream美国梦购物中心",
       "status": "active",
       "priority": 244,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "07073"
     },
     {
       "name": "Roosevelt Field 罗斯福购物中心",
       "address": "630 Old Country Rd, Garden City, NY 11530",
       "description": "长岛大型室内购物中心，品牌和百货店很多。",
       "type": "商家",
-      "region": "纽约市",
+      "region": "纽约州",
       "links": {
         "web": "https://www.google.com/maps/search/?api=1&query=630%20Old%20Country%20Rd%2C%20Garden%20City%2C%20NY%2011530"
       },
@@ -6766,10 +6781,11 @@
       "id": "nyc-rooseveltfield罗斯福购物中心",
       "status": "active",
       "priority": 245,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11530"
     },
     {
       "name": "Queens Center 皇后中心商场",
@@ -6793,10 +6809,11 @@
       "id": "nyc-queenscenter皇后中心商场",
       "status": "active",
       "priority": 246,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11373"
     },
     {
       "name": "The Shops at Hudson Yards 哈德逊园区商场",
@@ -6820,10 +6837,11 @@
       "id": "nyc-theshopsathudsonyards哈德逊园区商场",
       "status": "active",
       "priority": 247,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10001"
     },
     {
       "name": "Westfield World Trade Center 世贸购物中心",
@@ -6847,17 +6865,18 @@
       "id": "nyc-westfieldworldtradecenter世贸购物中心",
       "status": "active",
       "priority": 248,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10007"
     },
     {
       "name": "Woodbury Common 名牌折扣村",
       "address": "498 Red Apple Ct, Central Valley, NY 10917",
       "description": "纽约周边最热门的名牌 Outlet 之一，适合买品牌折扣商品。",
       "type": "商家",
-      "region": "纽约市",
+      "region": "纽约州",
       "links": {
         "web": "https://www.google.com/maps/search/?api=1&query=498%20Red%20Apple%20Ct%2C%20Central%20Valley%2C%20NY%2010917"
       },
@@ -6874,10 +6893,11 @@
       "id": "nyc-woodburycommon名牌折扣村",
       "status": "active",
       "priority": 249,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10917"
     },
     {
       "name": "Jersey Gardens 泽西花园奥特莱斯",
@@ -6901,10 +6921,11 @@
       "id": "nyc-jerseygardens泽西花园奥特莱斯",
       "status": "active",
       "priority": 250,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "07201"
     },
     {
       "name": "Gucci Fifth Avenue 古驰第五大道店",
@@ -6928,10 +6949,11 @@
       "id": "nyc-guccififthavenue古驰第五大道店",
       "status": "active",
       "priority": 251,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10022"
     },
     {
       "name": "Tiffany & Co. The Landmark 蒂芙尼旗舰店",
@@ -6955,10 +6977,11 @@
       "id": "nyc-tiffanycothelandmark蒂芙尼旗舰店",
       "status": "active",
       "priority": 252,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10022"
     },
     {
       "name": "Cartier Fifth Avenue Mansion 卡地亚",
@@ -6982,10 +7005,11 @@
       "id": "nyc-cartierfifthavenuemansion卡地亚",
       "status": "active",
       "priority": 253,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10022"
     },
     {
       "name": "Hermès Madison Avenue 爱马仕",
@@ -7009,10 +7033,11 @@
       "id": "nyc-hermèsmadisonavenue爱马仕",
       "status": "active",
       "priority": 254,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10065"
     },
     {
       "name": "Prada Fifth Avenue 普拉达",
@@ -7036,10 +7061,11 @@
       "id": "nyc-pradafifthavenue普拉达",
       "status": "active",
       "priority": 255,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10019"
     },
     {
       "name": "CHANEL 57th Street 香奈儿",
@@ -7063,10 +7089,11 @@
       "id": "nyc-chanel57thstreet香奈儿",
       "status": "active",
       "priority": 256,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10022"
     },
     {
       "name": "7大道地铁口",
@@ -7090,10 +7117,11 @@
       "id": "nyc-7大道地铁口",
       "status": "active",
       "priority": 257,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11220"
     },
     {
       "name": "36街地铁口",
@@ -7117,10 +7145,11 @@
       "id": "nyc-36街地铁口",
       "status": "active",
       "priority": 258,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11232"
     },
     {
       "name": "Macy's Herald Square 梅西百货旗舰店",
@@ -7154,10 +7183,11 @@
       "id": "nyc-macysheraldsquare梅西百货旗舰店",
       "status": "active",
       "priority": 259,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10001"
     },
     {
       "name": "Apple Fifth Avenue 苹果第五大道旗舰店",
@@ -7189,11 +7219,12 @@
       "id": "nyc-applefifthavenue苹果第五大道旗舰店",
       "status": "active",
       "priority": 260,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10153"
     },
     {
       "name": "Apple Grand Central 苹果中央车站店",
@@ -7223,11 +7254,12 @@
       "id": "nyc-applegrandcentral苹果中央车站店",
       "status": "active",
       "priority": 261,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10017"
     },
     {
       "name": "Apple SoHo 苹果苏活区店",
@@ -7257,11 +7289,12 @@
       "id": "nyc-applesoho苹果苏活区店",
       "status": "active",
       "priority": 262,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10012"
     },
     {
       "name": "Apple World Trade Center 苹果世贸中心店",
@@ -7293,11 +7326,12 @@
       "id": "nyc-appleworldtradecenter苹果世贸中心店",
       "status": "active",
       "priority": 263,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10007"
     },
     {
       "name": "Apple West 14th Street 苹果西14街店",
@@ -7327,11 +7361,12 @@
       "id": "nyc-applewest14thstreet苹果西14街店",
       "status": "active",
       "priority": 264,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10014"
     },
     {
       "name": "Apple Upper West Side 苹果上西区店",
@@ -7361,11 +7396,12 @@
       "id": "nyc-appleupperwestside苹果上西区店",
       "status": "active",
       "priority": 265,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10023"
     },
     {
       "name": "Apple Upper East Side 苹果上东区店",
@@ -7395,11 +7431,12 @@
       "id": "nyc-appleuppereastside苹果上东区店",
       "status": "active",
       "priority": 266,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "10021"
     },
     {
       "name": "Apple Downtown Brooklyn 苹果布鲁克林市中心店",
@@ -7429,11 +7466,12 @@
       "id": "nyc-appledowntownbrooklyn苹果布鲁克林市中心店",
       "status": "active",
       "priority": 267,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "11217"
     },
     {
       "name": "Apple Williamsburg 苹果威廉斯堡店",
@@ -7463,18 +7501,19 @@
       "id": "nyc-applewilliamsburg苹果威廉斯堡店",
       "status": "active",
       "priority": 268,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "11211"
     },
     {
       "name": "Apple Roosevelt Field 苹果罗斯福购物中心店",
       "address": "630 Old Country Rd, Garden City, NY 11530",
       "description": "苹果官方零售店，位于长岛 Garden City 的 Roosevelt Field 商场。",
       "type": "商家",
-      "region": "纽约市",
+      "region": "纽约州",
       "links": {
         "web": "https://www.google.com/maps/search/?api=1&query=630%20Old%20Country%20Rd%2C%20Garden%20City%2C%20NY%2011530"
       },
@@ -7499,11 +7538,12 @@
       "id": "nyc-applerooseveltfield苹果罗斯福购物中心店",
       "status": "active",
       "priority": 269,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "apple"
+      "brand_id": "apple",
+      "postal_code": "11530"
     },
     {
       "name": "Samsung Experience Store Queens Center 三星皇后中心体验店",
@@ -7535,18 +7575,19 @@
       "id": "nyc-samsungexperiencestorequeenscenter三星皇后中心体验店",
       "status": "active",
       "priority": 270,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "samsung"
+      "brand_id": "samsung",
+      "postal_code": "11373"
     },
     {
       "name": "Samsung Experience Store Roosevelt Field 三星罗斯福购物中心体验店",
       "address": "630 Old Country Rd, Garden City, NY 11530",
       "description": "三星官方体验店，位于长岛 Garden City 的 Roosevelt Field 商场二层。",
       "type": "商家",
-      "region": "纽约市",
+      "region": "纽约州",
       "links": {
         "web": "https://www.google.com/maps/search/?api=1&query=630%20Old%20Country%20Rd%2C%20Garden%20City%2C%20NY%2011530"
       },
@@ -7571,11 +7612,12 @@
       "id": "nyc-samsungexperiencestorerooseveltfield三星罗斯福购物中心体验店",
       "status": "active",
       "priority": 271,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
       ],
-      "brand_id": "samsung"
+      "brand_id": "samsung",
+      "postal_code": "11530"
     },
     {
       "name": "Bloomingdale's 布鲁明戴尔百货",
@@ -7604,10 +7646,11 @@
       "id": "nyc-bloomingdales布鲁明戴尔百货",
       "status": "active",
       "priority": 272,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10022"
     },
     {
       "name": "Saks Fifth Avenue 萨克斯第五大道百货",
@@ -7636,10 +7679,11 @@
       "id": "nyc-saksfifthavenue萨克斯第五大道百货",
       "status": "active",
       "priority": 273,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10022"
     },
     {
       "name": "Bergdorf Goodman 伯格多夫古德曼百货",
@@ -7668,10 +7712,11 @@
       "id": "nyc-bergdorfgoodman伯格多夫古德曼百货",
       "status": "active",
       "priority": 274,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10019"
     },
     {
       "name": "Nintendo NY 任天堂纽约店",
@@ -7700,10 +7745,11 @@
       "id": "nyc-nintendony任天堂纽约店",
       "status": "active",
       "priority": 275,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10020"
     },
     {
       "name": "LEGO Store Rockefeller Center 乐高洛克菲勒中心店",
@@ -7732,10 +7778,11 @@
       "id": "nyc-legostorerockefellercenter乐高洛克菲勒中心店",
       "status": "active",
       "priority": 276,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10020"
     },
     {
       "name": "Nike House of Innovation 耐克第五大道旗舰店",
@@ -7764,10 +7811,11 @@
       "id": "nyc-nikehouseofinnovation耐克第五大道旗舰店",
       "status": "active",
       "priority": 277,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10019"
     },
     {
       "name": "帝国大厦 Empire State Building",
@@ -7796,10 +7844,11 @@
       "id": "nyc-帝国大厦empirestatebuilding",
       "status": "active",
       "priority": 278,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10001"
     },
     {
       "name": "洛克菲勒中心 Rockefeller Center",
@@ -7828,10 +7877,11 @@
       "id": "nyc-洛克菲勒中心rockefellercenter",
       "status": "active",
       "priority": 279,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10111"
     },
     {
       "name": "中央车站 Grand Central Terminal",
@@ -7860,10 +7910,11 @@
       "id": "nyc-中央车站grandcentralterminal",
       "status": "active",
       "priority": 280,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10017"
     },
     {
       "name": "纽约公共图书馆主馆 NYPL",
@@ -7894,10 +7945,11 @@
       "id": "nyc-纽约公共图书馆主馆nypl",
       "status": "active",
       "priority": 281,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10018"
     },
     {
       "name": "布莱恩特公园 Bryant Park",
@@ -7926,10 +7978,11 @@
       "id": "nyc-布莱恩特公园bryantpark",
       "status": "active",
       "priority": 282,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10018"
     },
     {
       "name": "高线公园 The High Line",
@@ -7958,10 +8011,11 @@
       "id": "nyc-高线公园thehighline",
       "status": "active",
       "priority": 283,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10014"
     },
     {
       "name": "Vessel 哈德逊园区 Vessel",
@@ -7990,10 +8044,11 @@
       "id": "nyc-vessel哈德逊园区vessel",
       "status": "active",
       "priority": 284,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10001"
     },
     {
       "name": "Edge NYC 哈德逊园区观景台",
@@ -8024,10 +8079,11 @@
       "id": "nyc-edgenyc哈德逊园区观景台",
       "status": "active",
       "priority": 285,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10001"
     },
     {
       "name": "现代艺术博物馆 MoMA",
@@ -8056,10 +8112,11 @@
       "id": "nyc-现代艺术博物馆moma",
       "status": "active",
       "priority": 286,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10019"
     },
     {
       "name": "大都会艺术博物馆 The Met",
@@ -8090,10 +8147,11 @@
       "id": "nyc-大都会艺术博物馆themet",
       "status": "active",
       "priority": 287,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10028"
     },
     {
       "name": "美国自然历史博物馆 AMNH",
@@ -8122,10 +8180,11 @@
       "id": "nyc-美国自然历史博物馆amnh",
       "status": "active",
       "priority": 288,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10024"
     },
     {
       "name": "布鲁克林博物馆 Brooklyn Museum",
@@ -8154,10 +8213,11 @@
       "id": "nyc-布鲁克林博物馆brooklynmuseum",
       "status": "active",
       "priority": 289,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11238"
     },
     {
       "name": "布鲁克林植物园 Brooklyn Botanic Garden",
@@ -8186,10 +8246,11 @@
       "id": "nyc-布鲁克林植物园brooklynbotanicgarden",
       "status": "active",
       "priority": 290,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11225"
     },
     {
       "name": "Chelsea Market 切尔西市场",
@@ -8218,10 +8279,11 @@
       "id": "nyc-chelseamarket切尔西市场",
       "status": "active",
       "priority": 291,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10011"
     },
     {
       "name": "Staten Island Ferry Whitehall Terminal 史泰登岛渡轮码头",
@@ -8250,10 +8312,11 @@
       "id": "nyc-statenislandferrywhitehallterminal史泰登岛渡轮码头",
       "status": "active",
       "priority": 292,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10004"
     },
     {
       "name": "One World Observatory 世贸中心观景台",
@@ -8282,10 +8345,11 @@
       "id": "nyc-oneworldobservatory世贸中心观景台",
       "status": "active",
       "priority": 293,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10007"
     },
     {
       "name": "法拉盛缅街地铁站 Flushing–Main Street",
@@ -8320,10 +8384,11 @@
       "id": "nyc-法拉盛缅街地铁站flushingmainstreet",
       "status": "active",
       "priority": 294,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11355"
     },
     {
       "name": "布鲁克林八大道地铁站 8 Av",
@@ -8356,10 +8421,11 @@
       "id": "nyc-布鲁克林八大道地铁站8av",
       "status": "active",
       "priority": 295,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "11220"
     },
     {
       "name": "曼哈顿华埠 Canal Street 地铁站",
@@ -8392,10 +8458,11 @@
       "id": "nyc-曼哈顿华埠canalstreet地铁站",
       "status": "active",
       "priority": 296,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10013"
     },
     {
       "name": "曼哈顿华埠 Grand Street 地铁站",
@@ -8424,10 +8491,11 @@
       "id": "nyc-曼哈顿华埠grandstreet地铁站",
       "status": "active",
       "priority": 297,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10002"
     },
     {
       "name": "曼哈顿华埠 East Broadway 地铁站",
@@ -8456,10 +8524,11 @@
       "id": "nyc-曼哈顿华埠eastbroadway地铁站",
       "status": "active",
       "priority": 298,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://tools.openaa.com/usa/nyc-attractions/"
-      ]
+      ],
+      "postal_code": "10002"
     },
     {
       "name": "DMV 各州模拟考试",

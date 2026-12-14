@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "items": [
     {
       "id": "uscis",
@@ -3400,7 +3400,7 @@
       "name": "伊利诺伊州",
       "type": "机构",
       "region": "全国",
-      "state": "Driver Services",
+      "state": "Illinois",
       "links": {
         "web": "https://www.ilsos.gov/departments/drivers/home.html"
       },
@@ -3410,14 +3410,15 @@
       "keywords": [
         "政府办事",
         "DMV",
-        "Driver Services"
+        "Driver Services",
+        "Illinois"
       ],
       "description": "Driver Services",
       "source": "https://go.openaa.com/nav/dmv.html",
       "id": "dmv-伊利诺伊州",
       "status": "active",
       "priority": 193,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://go.openaa.com/nav/dmv.html"
       ]
@@ -3634,7 +3635,7 @@
       "name": "田纳西州",
       "type": "机构",
       "region": "全国",
-      "state": "Driver Services",
+      "state": "Tennessee",
       "links": {
         "web": "https://www.tn.gov/safety/driver-services.html"
       },
@@ -3644,14 +3645,15 @@
       "keywords": [
         "政府办事",
         "DMV",
-        "Driver Services"
+        "Driver Services",
+        "Tennessee"
       ],
       "description": "Driver Services",
       "source": "https://go.openaa.com/nav/dmv.html",
       "id": "dmv-田纳西州",
       "status": "active",
       "priority": 202,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://go.openaa.com/nav/dmv.html"
       ]
@@ -4284,7 +4286,7 @@
       "name": "俄克拉荷马州",
       "type": "机构",
       "region": "全国",
-      "state": "Service Oklahoma",
+      "state": "Oklahoma",
       "links": {
         "web": "https://oklahoma.gov/service.html"
       },
@@ -4294,14 +4296,15 @@
       "keywords": [
         "政府办事",
         "DMV",
-        "Service Oklahoma"
+        "Service Oklahoma",
+        "Oklahoma"
       ],
       "description": "Service Oklahoma",
       "source": "https://go.openaa.com/nav/dmv.html",
       "id": "dmv-俄克拉荷马州",
       "status": "active",
       "priority": 227,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://go.openaa.com/nav/dmv.html"
       ]

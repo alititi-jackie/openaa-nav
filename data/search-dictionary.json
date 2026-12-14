@@ -472,6 +472,79 @@
       "news",
       "noticias",
       "xinwen"
+    ],
+    [
+      "大通银行",
+      "大通銀行",
+      "chase",
+      "datongyinhang"
+    ],
+    [
+      "富国银行",
+      "富國銀行",
+      "wells fargo",
+      "fuguoyinhang"
+    ],
+    [
+      "美国银行",
+      "美國銀行",
+      "bank of america"
+    ],
+    [
+      "中央公园",
+      "中央公園",
+      "central park",
+      "parque central"
+    ],
+    [
+      "自由女神像",
+      "statue of liberty",
+      "estatua de la libertad"
+    ],
+    [
+      "时代广场",
+      "時代廣場",
+      "times square"
+    ],
+    [
+      "布鲁克林大桥",
+      "布魯克林大橋",
+      "brooklyn bridge"
+    ],
+    [
+      "美国移民局",
+      "美國移民局",
+      "uscis"
+    ],
+    [
+      "美国国税局",
+      "美國國稅局",
+      "irs"
+    ],
+    [
+      "谷歌地图",
+      "谷歌地圖",
+      "google maps"
+    ],
+    [
+      "大华超市",
+      "大華超市",
+      "99 ranch"
+    ],
+    [
+      "家得宝",
+      "家得寶",
+      "home depot"
+    ],
+    [
+      "美国邮政",
+      "美國郵政",
+      "usps"
+    ],
+    [
+      "优步",
+      "優步",
+      "uber"
     ]
   ],
   "states": {

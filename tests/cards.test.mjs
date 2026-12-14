@@ -12,3 +12,5 @@ test('recommendations use six complete non-repeating batches of twelve',()=>{con
 test('public navigation pages are not marked as development previews',()=>{for(const [name,h] of Object.entries(pages(data,site))){assert.doesNotMatch(h,/公开开发预览|项预览资料|noindex,nofollow/,name)}});
 
 test('Go-style shortcuts use monochrome SVG without card shells',()=>{const h=pages(data,site)['index.html'];assert.equal((h.match(/class="nav-portal-icon"><svg/g)||[]).length,12);assert.doesNotMatch(h,/oa-card nav-portal-link/)});
+
+test('recommendation grid is independent of portal shortcuts',()=>{const css=fs.readFileSync('assets/nav.css','utf8');assert.match(css,/(?:^|})\s*\.nav-recommend-grid\{display:grid;grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);assert.doesNotMatch(css,/\.nav-portal-grid>\.nav-recommend-grid/);assert.match(css,/@media\(min-width:768px\)\{\.nav-recommend-grid\{grid-template-columns:repeat\(4,/);assert.match(css,/@media\(min-width:1024px\)\{\.nav-recommend-grid\{grid-template-columns:repeat\(6,/) });

@@ -1,0 +1,6124 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-13",
+  "items": [
+    {
+      "id": "uscis",
+      "name": "美国移民局 USCIS",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.uscis.gov/"
+      },
+      "keywords": [
+        "移民",
+        "绿卡",
+        "入籍",
+        "政府办事"
+      ],
+      "status": "active",
+      "priority": 0,
+      "source": "https://www.uscis.gov/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.uscis.gov/",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "政府办事"
+      ],
+      "aliases": [
+        "USCIS"
+      ],
+      "description": "移民/工卡/入籍等官方办理入口。"
+    },
+    {
+      "id": "irs",
+      "name": "美国国税局 IRS",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.irs.gov/"
+      },
+      "keywords": [
+        "报税",
+        "税务",
+        "政府办事"
+      ],
+      "status": "active",
+      "priority": 1,
+      "source": "https://www.irs.gov/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.irs.gov/",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "政府办事"
+      ],
+      "aliases": [
+        "IRS"
+      ],
+      "description": "联邦税务申报与查询。"
+    },
+    {
+      "id": "nydmv",
+      "name": "纽约州 DMV",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://dmv.ny.gov/"
+      },
+      "keywords": [
+        "驾照",
+        "路考",
+        "汽车",
+        "jiazhao",
+        "政府办事",
+        "DMV",
+        "New York"
+      ],
+      "status": "active",
+      "priority": 2,
+      "source": "https://dmv.ny.gov/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://dmv.ny.gov/",
+        "https://go.openaa.com/nav/dmv.html"
+      ],
+      "categories": [
+        "政府办事"
+      ],
+      "aliases": [],
+      "description": "New York",
+      "state": "New York"
+    },
+    {
+      "id": "padot",
+      "name": "宾州 PennDOT",
+      "type": "机构",
+      "region": "宾州",
+      "links": {
+        "web": "https://www.pa.gov/agencies/penndot.html"
+      },
+      "keywords": [
+        "驾照",
+        "汽车",
+        "政府办事",
+        "DMV",
+        "Pennsylvania"
+      ],
+      "status": "active",
+      "priority": 3,
+      "source": "https://www.pa.gov/agencies/penndot.html",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.pa.gov/agencies/penndot.html",
+        "https://go.openaa.com/nav/dmv.html"
+      ],
+      "categories": [
+        "政府办事"
+      ],
+      "aliases": [],
+      "description": "Pennsylvania",
+      "state": "Pennsylvania"
+    },
+    {
+      "id": "njmvc",
+      "name": "新泽西 MVC",
+      "type": "机构",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.nj.gov/mvc/"
+      },
+      "keywords": [
+        "驾照",
+        "汽车",
+        "政府办事",
+        "DMV",
+        "New Jersey"
+      ],
+      "status": "active",
+      "priority": 4,
+      "source": "https://www.nj.gov/mvc/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.nj.gov/mvc/",
+        "https://go.openaa.com/nav/dmv.html"
+      ],
+      "categories": [
+        "政府办事"
+      ],
+      "aliases": [],
+      "description": "New Jersey",
+      "state": "New Jersey"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon 亚马逊",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.amazon.com/"
+      },
+      "keywords": [
+        "购物",
+        "电商",
+        "亚马逊"
+      ],
+      "status": "active",
+      "priority": 5,
+      "source": "https://www.amazon.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.amazon.com/",
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [
+        "Amazon"
+      ],
+      "description": "亚马逊"
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart 沃尔玛",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.walmart.com/"
+      },
+      "keywords": [
+        "购物",
+        "超市",
+        "沃尔玛"
+      ],
+      "status": "active",
+      "priority": 6,
+      "source": "https://www.walmart.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.walmart.com/",
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [
+        "Walmart"
+      ],
+      "description": "沃尔玛"
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.target.com/"
+      },
+      "keywords": [
+        "购物",
+        "综合购物"
+      ],
+      "status": "active",
+      "priority": 7,
+      "source": "https://www.target.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.target.com/",
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "综合购物"
+    },
+    {
+      "id": "costco",
+      "name": "Costco 好市多",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.costco.com/"
+      },
+      "keywords": [
+        "购物",
+        "超市",
+        "仓储会员店"
+      ],
+      "status": "active",
+      "priority": 8,
+      "source": "https://www.costco.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.costco.com/",
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [
+        "Costco"
+      ],
+      "description": "仓储会员店"
+    },
+    {
+      "id": "hmart",
+      "name": "H Mart",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.hmart.com/"
+      },
+      "keywords": [
+        "亚洲",
+        "超市",
+        "购物",
+        "亚洲超市"
+      ],
+      "status": "active",
+      "priority": 9,
+      "source": "https://www.hmart.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.hmart.com/",
+        "https://go.openaa.com/nav/shop.html"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "亚洲超市"
+    },
+    {
+      "id": "ranch",
+      "name": "99 Ranch 大华超市",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.99ranch.com/"
+      },
+      "keywords": [
+        "华人",
+        "超市",
+        "购物",
+        "大华超市"
+      ],
+      "status": "active",
+      "priority": 10,
+      "source": "https://www.99ranch.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.99ranch.com/",
+        "https://go.openaa.com/nav/shop.html"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [
+        "99 Ranch"
+      ],
+      "description": "大华超市"
+    },
+    {
+      "id": "weee",
+      "name": "Weee!",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.sayweee.com/"
+      },
+      "keywords": [
+        "亚洲",
+        "食品",
+        "购物",
+        "亚洲食品购物"
+      ],
+      "status": "active",
+      "priority": 11,
+      "source": "https://www.sayweee.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.sayweee.com/",
+        "https://go.openaa.com/nav/shop.html"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "亚洲食品购物"
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.ebay.com/"
+      },
+      "keywords": [
+        "购物",
+        "综合电商"
+      ],
+      "status": "active",
+      "priority": 12,
+      "source": "https://www.ebay.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.ebay.com/",
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "综合电商"
+    },
+    {
+      "id": "bestbuy",
+      "name": "Best Buy",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.bestbuy.com/"
+      },
+      "keywords": [
+        "电器",
+        "数码",
+        "购物",
+        "数码电器",
+        "电子产品"
+      ],
+      "status": "active",
+      "priority": 13,
+      "source": "https://www.bestbuy.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.bestbuy.com/",
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [
+        "BestBuy"
+      ],
+      "description": "数码电器"
+    },
+    {
+      "id": "cvs",
+      "name": "CVS",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.cvs.com/"
+      },
+      "keywords": [
+        "药房",
+        "购物",
+        "药房日用"
+      ],
+      "status": "active",
+      "priority": 14,
+      "source": "https://www.cvs.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.cvs.com/",
+        "https://go.openaa.com/nav/shop.html"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "药房日用"
+    },
+    {
+      "id": "walgreens",
+      "name": "Walgreens",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.walgreens.com/"
+      },
+      "keywords": [
+        "药房",
+        "购物",
+        "药房日用"
+      ],
+      "status": "active",
+      "priority": 15,
+      "source": "https://www.walgreens.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.walgreens.com/",
+        "https://go.openaa.com/nav/shop.html"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "药房日用"
+    },
+    {
+      "id": "homedepot",
+      "name": "The Home Depot",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.homedepot.com/"
+      },
+      "keywords": [
+        "家居",
+        "工具",
+        "购物",
+        "家装工具"
+      ],
+      "status": "active",
+      "priority": 16,
+      "source": "https://www.homedepot.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://www.homedepot.com/",
+        "https://go.openaa.com/nav/shop.html"
+      ],
+      "categories": [
+        "购物"
+      ],
+      "aliases": [],
+      "description": "家装工具"
+    },
+    {
+      "id": "tools",
+      "name": "OpenAA Tools",
+      "type": "工具",
+      "region": "全国",
+      "links": {
+        "web": "https://tools.openaa.com/"
+      },
+      "keywords": [
+        "计算",
+        "生活",
+        "工具",
+        "工具库",
+        "热门"
+      ],
+      "status": "active",
+      "priority": 17,
+      "source": "https://tools.openaa.com/",
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://tools.openaa.com/",
+        "https://openaa.com/navigation"
+      ],
+      "categories": [
+        "热门"
+      ],
+      "aliases": [
+        "OpenAA工具库"
+      ],
+      "description": "OpenAA 旗下的在线工具平台"
+    },
+    {
+      "id": "box",
+      "name": "Box 百宝箱",
+      "type": "工具",
+      "region": "全国",
+      "links": {
+        "web": "https://box.openaa.com/"
+      },
+      "keywords": [
+        "转换",
+        "文件",
+        "工具"
+      ],
+      "status": "active",
+      "priority": 18,
+      "source": "https://box.openaa.com/",
+      "updated_at": "2026-12-13",
+      "categories": [
+        "工具"
+      ],
+      "sources": [
+        "https://box.openaa.com/"
+      ]
+    },
+    {
+      "id": "nypl",
+      "name": "纽约公共图书馆",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.nypl.org/"
+      },
+      "keywords": [
+        "图书馆",
+        "学习"
+      ],
+      "status": "active",
+      "priority": 22,
+      "source": "https://www.nypl.org/",
+      "updated_at": "2026-12-13",
+      "categories": [
+        "政府办事"
+      ],
+      "sources": [
+        "https://www.nypl.org/"
+      ]
+    },
+    {
+      "id": "mta",
+      "name": "纽约 MTA",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.mta.info/"
+      },
+      "keywords": [
+        "交通",
+        "地铁",
+        "公交"
+      ],
+      "status": "active",
+      "priority": 23,
+      "source": "https://www.mta.info/",
+      "updated_at": "2026-12-13",
+      "categories": [
+        "政府办事"
+      ],
+      "sources": [
+        "https://www.mta.info/"
+      ]
+    },
+    {
+      "name": "Sam's Club",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.samsclub.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "仓储会员店"
+      ],
+      "description": "仓储会员店",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-samsclub",
+      "status": "active",
+      "priority": 83,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Temu",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.temu.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "低价综合购物"
+      ],
+      "description": "低价综合购物",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-temu",
+      "status": "active",
+      "priority": 84,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Macy's",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.macys.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "梅西百货"
+      ],
+      "description": "梅西百货",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-macys",
+      "status": "active",
+      "priority": 85,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Kohl's",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.kohls.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "百货折扣"
+      ],
+      "description": "百货折扣",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-kohls",
+      "status": "active",
+      "priority": 86,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Nordstrom",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.nordstrom.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "高端百货"
+      ],
+      "description": "高端百货",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-nordstrom",
+      "status": "active",
+      "priority": 87,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "BJ's",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.bjs.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "仓储会员店"
+      ],
+      "description": "仓储会员店",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-bjs",
+      "status": "active",
+      "priority": 88,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Yamibuy",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.yamibuy.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "亚洲食品美妆"
+      ],
+      "description": "亚洲食品美妆",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-yamibuy",
+      "status": "active",
+      "priority": 89,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "淘宝 Taobao",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.taobao.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "综合电商"
+      ],
+      "description": "综合电商",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-淘宝taobao",
+      "status": "active",
+      "priority": 90,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "天猫 Tmall",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.tmall.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "品牌购物"
+      ],
+      "description": "品牌购物",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-天猫tmall",
+      "status": "active",
+      "priority": 91,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "京东 JD",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.jd.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "综合电商"
+      ],
+      "description": "综合电商",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-京东jd",
+      "status": "active",
+      "priority": 92,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "拼多多",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.pinduoduo.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "综合购物"
+      ],
+      "description": "综合购物",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-拼多多",
+      "status": "active",
+      "priority": 93,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "1688",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.1688.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "批发采购"
+      ],
+      "description": "批发采购",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-1688",
+      "status": "active",
+      "priority": 94,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "唯品会",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.vip.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "品牌特卖"
+      ],
+      "description": "品牌特卖",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-唯品会",
+      "status": "active",
+      "priority": 95,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "SHEIN",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://us.shein.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "服装时尚"
+      ],
+      "description": "服装时尚",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-shein",
+      "status": "active",
+      "priority": 96,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Nike",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.nike.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "运动鞋服"
+      ],
+      "description": "运动鞋服",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-nike",
+      "status": "active",
+      "priority": 97,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "adidas",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.adidas.com/us/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "运动鞋服"
+      ],
+      "description": "运动鞋服",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-adidas",
+      "status": "active",
+      "priority": 98,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Zara",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.zara.com/us/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "时尚服装"
+      ],
+      "description": "时尚服装",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-zara",
+      "status": "active",
+      "priority": 99,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "H&M",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www2.hm.com/en_us/index.html"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "服装配饰"
+      ],
+      "description": "服装配饰",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-hm",
+      "status": "active",
+      "priority": 100,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "UNIQLO",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.uniqlo.com/us/en/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "优衣库"
+      ],
+      "description": "优衣库",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-uniqlo",
+      "status": "active",
+      "priority": 101,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Coach",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.coach.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "轻奢箱包"
+      ],
+      "description": "轻奢箱包",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-coach",
+      "status": "active",
+      "priority": 102,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "TJ Maxx",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://tjmaxx.tjx.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "品牌折扣"
+      ],
+      "description": "品牌折扣",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-tjmaxx",
+      "status": "active",
+      "priority": 103,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Ross",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.rossstores.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "折扣百货"
+      ],
+      "description": "折扣百货",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-ross",
+      "status": "active",
+      "priority": 104,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "lululemon",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.lululemon.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "瑜伽运动"
+      ],
+      "description": "瑜伽运动",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-lululemon",
+      "status": "active",
+      "priority": 105,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Sephora",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.sephora.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "美妆护肤"
+      ],
+      "description": "美妆护肤",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-sephora",
+      "status": "active",
+      "priority": 106,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Ulta Beauty",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.ulta.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "美妆护理"
+      ],
+      "description": "美妆护理",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-ultabeauty",
+      "status": "active",
+      "priority": 107,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Estée Lauder",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.esteelauder.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "雅诗兰黛"
+      ],
+      "description": "雅诗兰黛",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-estéelauder",
+      "status": "active",
+      "priority": 108,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Lancôme",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.lancome-usa.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "兰蔻"
+      ],
+      "description": "兰蔻",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-lancôme",
+      "status": "active",
+      "priority": 109,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Apple",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.apple.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "苹果官网"
+      ],
+      "description": "苹果官网",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-apple",
+      "status": "active",
+      "priority": 110,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Samsung",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.samsung.com/us/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "三星美国"
+      ],
+      "description": "三星美国",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-samsung",
+      "status": "active",
+      "priority": 111,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Newegg",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.newegg.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "电脑数码"
+      ],
+      "description": "电脑数码",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-newegg",
+      "status": "active",
+      "priority": 112,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "B&H",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.bhphotovideo.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "摄影数码"
+      ],
+      "description": "摄影数码",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-bh",
+      "status": "active",
+      "priority": 113,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Lowe's",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.lowes.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "家装家居"
+      ],
+      "description": "家装家居",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-lowes",
+      "status": "active",
+      "priority": 114,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "IKEA",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.ikea.com/us/en/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "宜家家居"
+      ],
+      "description": "宜家家居",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-ikea",
+      "status": "active",
+      "priority": 115,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "Wayfair",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.wayfair.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物",
+        "家具家居"
+      ],
+      "description": "家具家居",
+      "source": "https://go.openaa.com/nav/shop.html",
+      "id": "shop-wayfair",
+      "status": "active",
+      "priority": 116,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/shop.html"
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://chatgpt.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 写作 / 办公",
+        "AI 图片",
+        "AI 翻译"
+      ],
+      "keywords": [
+        "AI",
+        "综合 AI 助手",
+        "写作 · 数据 · 办公",
+        "生成 · 编辑图片",
+        "上下文翻译 · 润色"
+      ],
+      "description": "综合 AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-chatgpt",
+      "status": "active",
+      "priority": 117,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": [
+        "ChatGPT Images"
+      ]
+    },
+    {
+      "name": "Gemini",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://gemini.google.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 搜索",
+        "AI 视频"
+      ],
+      "keywords": [
+        "AI",
+        "Google AI 助手",
+        "Google 搜索生态",
+        "Google 视频生成"
+      ],
+      "description": "Google AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-gemini",
+      "status": "active",
+      "priority": 118,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": [
+        "Google Veo"
+      ]
+    },
+    {
+      "name": "Copilot",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://copilot.microsoft.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "Microsoft AI"
+      ],
+      "description": "Microsoft AI",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-copilot",
+      "status": "active",
+      "priority": 119,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Claude",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://claude.ai/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 写作 / 办公",
+        "AI 编程",
+        "AI 学习 / 研究"
+      ],
+      "keywords": [
+        "AI",
+        "写作 · 长文 · 编程",
+        "长文写作 · 分析",
+        "编程 · 调试 · Agent",
+        "长文分析 · 研究"
+      ],
+      "description": "写作 · 长文 · 编程",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-claude",
+      "status": "active",
+      "priority": 120,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Perplexity",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.perplexity.ai/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 搜索",
+        "AI 学习 / 研究"
+      ],
+      "keywords": [
+        "AI",
+        "AI 搜索与研究",
+        "搜索 · 引用 · 研究",
+        "联网研究 · 来源引用"
+      ],
+      "description": "AI 搜索与研究",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-perplexity",
+      "status": "active",
+      "priority": 121,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Grok",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://grok.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "xAI 通用助手"
+      ],
+      "description": "xAI 通用助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-grok",
+      "status": "active",
+      "priority": 122,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "DeepSeek",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://chat.deepseek.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "推理 · 编程 · 中文"
+      ],
+      "description": "推理 · 编程 · 中文",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-deepseek",
+      "status": "active",
+      "priority": 123,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "豆包",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.doubao.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 写作 / 办公",
+        "AI 图片",
+        "AI 音频 / 音乐",
+        "AI 学习 / 研究"
+      ],
+      "keywords": [
+        "AI",
+        "对话 · 创作 · 多模态",
+        "写作 · 改写 · 总结",
+        "生图 · 修图 · 创作",
+        "语音 · 对话",
+        "学习 · 问答 · 总结"
+      ],
+      "description": "对话 · 创作 · 多模态",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-豆包",
+      "status": "active",
+      "priority": 124,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "千问",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.qianwen.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "阿里通用 AI 助手"
+      ],
+      "description": "阿里通用 AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-千问",
+      "status": "active",
+      "priority": 125,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": [
+        "通义千问"
+      ]
+    },
+    {
+      "name": "Kimi",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.kimi.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 写作 / 办公",
+        "AI 学习 / 研究"
+      ],
+      "keywords": [
+        "AI",
+        "长文 · 搜索 · 办公",
+        "长文 · 文件 · PPT",
+        "长文阅读 · 资料整理"
+      ],
+      "description": "长文 · 搜索 · 办公",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-kimi",
+      "status": "active",
+      "priority": 126,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "腾讯元宝",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://yuanbao.tencent.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI",
+        "AI 写作 / 办公"
+      ],
+      "keywords": [
+        "AI",
+        "腾讯 AI 助手",
+        "写作 · 文件总结"
+      ],
+      "description": "腾讯 AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-腾讯元宝",
+      "status": "active",
+      "priority": 127,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "文心一言",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://yiyan.baidu.com/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "百度 AI 助手"
+      ],
+      "description": "百度 AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-文心一言",
+      "status": "active",
+      "priority": 128,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "智谱清言",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://chatglm.cn/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "智谱 AI 助手"
+      ],
+      "description": "智谱 AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-智谱清言",
+      "status": "active",
+      "priority": 129,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "讯飞星火",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://xinghuo.xfyun.cn/"
+      },
+      "categories": [
+        "AI",
+        "通用 AI"
+      ],
+      "keywords": [
+        "AI",
+        "科大讯飞 AI 助手"
+      ],
+      "description": "科大讯飞 AI 助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-讯飞星火",
+      "status": "active",
+      "priority": 130,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "纳米 AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.n.cn/"
+      },
+      "categories": [
+        "AI",
+        "AI 搜索"
+      ],
+      "keywords": [
+        "AI",
+        "AI 搜索 · 智能体"
+      ],
+      "description": "AI 搜索 · 智能体",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-纳米ai",
+      "status": "active",
+      "priority": 131,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "秘塔AI搜索",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://metaso.cn/"
+      },
+      "categories": [
+        "AI",
+        "AI 搜索",
+        "AI 学习 / 研究"
+      ],
+      "keywords": [
+        "AI",
+        "中文 AI 搜索",
+        "搜索 · 学术资料"
+      ],
+      "description": "中文 AI 搜索",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-秘塔ai搜索",
+      "status": "active",
+      "priority": 132,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "夸克 AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.quark.cn/"
+      },
+      "categories": [
+        "AI",
+        "AI 搜索"
+      ],
+      "keywords": [
+        "AI",
+        "搜索 · 总结 · 学习"
+      ],
+      "description": "搜索 · 总结 · 学习",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-夸克ai",
+      "status": "active",
+      "priority": 133,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "WPS AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://ai.wps.cn/"
+      },
+      "categories": [
+        "AI",
+        "AI 写作 / 办公"
+      ],
+      "keywords": [
+        "AI",
+        "文档 · PPT · 表格"
+      ],
+      "description": "文档 · PPT · 表格",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-wpsai",
+      "status": "active",
+      "priority": 134,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Notion AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.notion.so/product/ai"
+      },
+      "categories": [
+        "AI",
+        "AI 写作 / 办公"
+      ],
+      "keywords": [
+        "AI",
+        "笔记 · 知识库"
+      ],
+      "description": "笔记 · 知识库",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-notionai",
+      "status": "active",
+      "priority": 135,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Grammarly",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.grammarly.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 写作 / 办公"
+      ],
+      "keywords": [
+        "AI",
+        "英文写作辅助"
+      ],
+      "description": "英文写作辅助",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-grammarly",
+      "status": "active",
+      "priority": 136,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "通义灵码",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://lingma.aliyun.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 编程"
+      ],
+      "keywords": [
+        "AI",
+        "阿里 AI 编程助手"
+      ],
+      "description": "阿里 AI 编程助手",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-通义灵码",
+      "status": "active",
+      "priority": 137,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "TRAE",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.trae.cn/"
+      },
+      "categories": [
+        "AI",
+        "AI 编程"
+      ],
+      "keywords": [
+        "AI",
+        "AI IDE · Agent 编程"
+      ],
+      "description": "AI IDE · Agent 编程",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-trae",
+      "status": "active",
+      "priority": 138,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Muse",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://muse.ai/"
+      },
+      "categories": [
+        "AI",
+        "AI 编程"
+      ],
+      "keywords": [
+        "AI",
+        "AI IDE · Agent 编程"
+      ],
+      "description": "AI IDE · Agent 编程",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-muse",
+      "status": "active",
+      "priority": 139,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "CodeBuddy",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://copilot.tencent.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 编程"
+      ],
+      "keywords": [
+        "AI",
+        "腾讯 AI 编程"
+      ],
+      "description": "腾讯 AI 编程",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-codebuddy",
+      "status": "active",
+      "priority": 140,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "GitHub Copilot",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://github.com/features/copilot"
+      },
+      "categories": [
+        "AI",
+        "AI 编程"
+      ],
+      "keywords": [
+        "AI",
+        "代码补全 · Agent"
+      ],
+      "description": "代码补全 · Agent",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-githubcopilot",
+      "status": "active",
+      "priority": 141,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Cursor",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://cursor.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 编程"
+      ],
+      "keywords": [
+        "AI",
+        "AI 代码编辑器"
+      ],
+      "description": "AI 代码编辑器",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-cursor",
+      "status": "active",
+      "priority": 142,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "即梦 AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://jimeng.jianying.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 图片",
+        "AI 视频"
+      ],
+      "keywords": [
+        "AI",
+        "图片 · 设计 · 视频",
+        "图片 · 视频创作"
+      ],
+      "description": "图片 · 设计 · 视频",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-即梦ai",
+      "status": "active",
+      "priority": 143,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "可灵 AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://klingai.kuaishou.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 图片",
+        "AI 视频"
+      ],
+      "keywords": [
+        "AI",
+        "图片 · 视频生成",
+        "文生视频 · 图生视频"
+      ],
+      "description": "图片 · 视频生成",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-可灵ai",
+      "status": "active",
+      "priority": 144,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Midjourney",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.midjourney.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 图片"
+      ],
+      "keywords": [
+        "AI",
+        "高质量 AI 绘图"
+      ],
+      "description": "高质量 AI 绘图",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-midjourney",
+      "status": "active",
+      "priority": 145,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Adobe Firefly",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://firefly.adobe.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 图片"
+      ],
+      "keywords": [
+        "AI",
+        "设计 · 商业创作"
+      ],
+      "description": "设计 · 商业创作",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-adobefirefly",
+      "status": "active",
+      "priority": 146,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "海螺 AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://hailuoai.video/"
+      },
+      "categories": [
+        "AI",
+        "AI 视频"
+      ],
+      "keywords": [
+        "AI",
+        "AI 视频生成"
+      ],
+      "description": "AI 视频生成",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-海螺ai",
+      "status": "active",
+      "priority": 147,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Runway",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://runwayml.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 视频"
+      ],
+      "keywords": [
+        "AI",
+        "AI 视频 · 创意制作"
+      ],
+      "description": "AI 视频 · 创意制作",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-runway",
+      "status": "active",
+      "priority": 148,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Sora",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://sora.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 视频"
+      ],
+      "keywords": [
+        "AI",
+        "OpenAI 视频生成"
+      ],
+      "description": "OpenAI 视频生成",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-sora",
+      "status": "active",
+      "priority": 149,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Suno",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://suno.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 音频 / 音乐"
+      ],
+      "keywords": [
+        "AI",
+        "AI 歌曲生成"
+      ],
+      "description": "AI 歌曲生成",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-suno",
+      "status": "active",
+      "priority": 150,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://elevenlabs.io/"
+      },
+      "categories": [
+        "AI",
+        "AI 音频 / 音乐"
+      ],
+      "keywords": [
+        "AI",
+        "AI 语音 · 配音"
+      ],
+      "description": "AI 语音 · 配音",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-elevenlabs",
+      "status": "active",
+      "priority": 151,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Udio",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.udio.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 音频 / 音乐"
+      ],
+      "keywords": [
+        "AI",
+        "AI 音乐生成"
+      ],
+      "description": "AI 音乐生成",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-udio",
+      "status": "active",
+      "priority": 152,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "百度翻译",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://fanyi.baidu.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 翻译"
+      ],
+      "keywords": [
+        "AI",
+        "中英 · 多语言"
+      ],
+      "description": "中英 · 多语言",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-百度翻译",
+      "status": "active",
+      "priority": 153,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "有道翻译",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://fanyi.youdao.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 翻译"
+      ],
+      "keywords": [
+        "AI",
+        "翻译 · 词典 · 学习"
+      ],
+      "description": "翻译 · 词典 · 学习",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-有道翻译",
+      "status": "active",
+      "priority": 154,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Google 翻译",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://translate.google.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 翻译",
+        "热门"
+      ],
+      "keywords": [
+        "AI",
+        "全球多语言翻译",
+        "热门"
+      ],
+      "description": "全球多语言翻译",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-google翻译",
+      "status": "active",
+      "priority": 155,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": [
+        "Google翻译"
+      ]
+    },
+    {
+      "name": "DeepL",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.deepl.com/translator"
+      },
+      "categories": [
+        "AI",
+        "AI 翻译"
+      ],
+      "keywords": [
+        "AI",
+        "自然语言翻译"
+      ],
+      "description": "自然语言翻译",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-deepl",
+      "status": "active",
+      "priority": 156,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "NotebookLM",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://notebooklm.google.com/"
+      },
+      "categories": [
+        "AI",
+        "AI 学习 / 研究"
+      ],
+      "keywords": [
+        "AI",
+        "资料库 · 学习研究"
+      ],
+      "description": "资料库 · 学习研究",
+      "source": "https://go.openaa.com/nav/ai.html",
+      "id": "ai-notebooklm",
+      "status": "active",
+      "priority": 157,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/ai.html"
+      ]
+    },
+    {
+      "name": "Chase",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.chase.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "大通银行"
+      ],
+      "description": "大通银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-chase",
+      "status": "active",
+      "priority": 158,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Bank of America",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.bankofamerica.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "美国银行"
+      ],
+      "description": "美国银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-bankofamerica",
+      "status": "active",
+      "priority": 159,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Wells Fargo",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.wellsfargo.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "富国银行"
+      ],
+      "description": "富国银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-wellsfargo",
+      "status": "active",
+      "priority": 160,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Citi",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.citi.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "花旗银行"
+      ],
+      "description": "花旗银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-citi",
+      "status": "active",
+      "priority": 161,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Capital One",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.capitalone.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "银行 · 信用卡"
+      ],
+      "description": "银行 · 信用卡",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-capitalone",
+      "status": "active",
+      "priority": 162,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "U.S. Bank",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.usbank.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "美国合众银行"
+      ],
+      "description": "美国合众银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-usbank",
+      "status": "active",
+      "priority": 163,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "PNC",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.pnc.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "银行服务"
+      ],
+      "description": "银行服务",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-pnc",
+      "status": "active",
+      "priority": 164,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "TD Bank",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.td.com/us/en/personal-banking"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "美国个人银行"
+      ],
+      "description": "美国个人银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-tdbank",
+      "status": "active",
+      "priority": 165,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": [
+        "TD"
+      ]
+    },
+    {
+      "name": "中国银行",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.bocusa.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "中国银行美国官网"
+      ],
+      "description": "中国银行美国官网",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-中国银行",
+      "status": "active",
+      "priority": 166,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "华美银行",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.eastwestbank.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "East West Bank"
+      ],
+      "description": "East West Bank",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-华美银行",
+      "status": "active",
+      "priority": 167,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "国泰银行",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.cathaybank.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "Cathay Bank"
+      ],
+      "description": "Cathay Bank",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-国泰银行",
+      "status": "active",
+      "priority": 168,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "American Express",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.americanexpress.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "运通信用卡"
+      ],
+      "description": "运通信用卡",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-americanexpress",
+      "status": "active",
+      "priority": 169,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": [
+        "Amex"
+      ]
+    },
+    {
+      "name": "Discover",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.discover.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "信用卡 · 银行"
+      ],
+      "description": "信用卡 · 银行",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-discover",
+      "status": "active",
+      "priority": 170,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html",
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "Chase Cards",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://creditcards.chase.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "大通信用卡"
+      ],
+      "description": "大通信用卡",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-chasecards",
+      "status": "active",
+      "priority": 171,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Capital One Cards",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.capitalone.com/credit-cards/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "Capital One 信用卡"
+      ],
+      "description": "Capital One 信用卡",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-capitalonecards",
+      "status": "active",
+      "priority": 172,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Zelle",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.zellepay.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "美国银行间转账"
+      ],
+      "description": "美国银行间转账",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-zelle",
+      "status": "active",
+      "priority": 173,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.paypal.com/us/home"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "在线支付"
+      ],
+      "description": "在线支付",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-paypal",
+      "status": "active",
+      "priority": 174,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Venmo",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.venmo.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "个人转账支付"
+      ],
+      "description": "个人转账支付",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-venmo",
+      "status": "active",
+      "priority": 175,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Wise",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://wise.com/us/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "国际汇款"
+      ],
+      "description": "国际汇款",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-wise",
+      "status": "active",
+      "priority": 176,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Cash App",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://cash.app/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "手机支付转账"
+      ],
+      "description": "手机支付转账",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-cashapp",
+      "status": "active",
+      "priority": 177,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Fidelity",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.fidelity.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "投资 · 退休账户"
+      ],
+      "description": "投资 · 退休账户",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-fidelity",
+      "status": "active",
+      "priority": 178,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Charles Schwab",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.schwab.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "证券 · 投资"
+      ],
+      "description": "证券 · 投资",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-charlesschwab",
+      "status": "active",
+      "priority": 179,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Vanguard",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.vanguard.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "基金 · 长期投资"
+      ],
+      "description": "基金 · 长期投资",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-vanguard",
+      "status": "active",
+      "priority": 180,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Robinhood",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.robinhood.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "股票投资平台"
+      ],
+      "description": "股票投资平台",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-robinhood",
+      "status": "active",
+      "priority": 181,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "AnnualCreditReport",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.annualcreditreport.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "官方免费信用报告入口"
+      ],
+      "description": "官方免费信用报告入口",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-annualcreditreport",
+      "status": "active",
+      "priority": 182,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Experian",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.experian.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "信用报告机构"
+      ],
+      "description": "信用报告机构",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-experian",
+      "status": "active",
+      "priority": 183,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Equifax",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.equifax.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "信用报告机构"
+      ],
+      "description": "信用报告机构",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-equifax",
+      "status": "active",
+      "priority": 184,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "TransUnion",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.transunion.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "信用报告机构"
+      ],
+      "description": "信用报告机构",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-transunion",
+      "status": "active",
+      "priority": 185,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "Credit Karma",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.creditkarma.com/"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融",
+        "免费信用分查询"
+      ],
+      "description": "免费信用分查询",
+      "source": "https://go.openaa.com/nav/bank.html",
+      "id": "bank-creditkarma",
+      "status": "active",
+      "priority": 186,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/bank.html"
+      ]
+    },
+    {
+      "name": "加州 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "California",
+      "links": {
+        "web": "https://www.dmv.ca.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "California"
+      ],
+      "description": "California",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-加州dmv",
+      "status": "active",
+      "priority": 187,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "佛州 FLHSMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Florida",
+      "links": {
+        "web": "https://www.flhsmv.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Florida"
+      ],
+      "description": "Florida",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-佛州flhsmv",
+      "status": "active",
+      "priority": 188,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "德州 TxDMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Texas",
+      "links": {
+        "web": "https://www.txdmv.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Texas"
+      ],
+      "description": "Texas",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-德州txdmv",
+      "status": "active",
+      "priority": 189,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "麻州 RMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Massachusetts",
+      "links": {
+        "web": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Massachusetts"
+      ],
+      "description": "Massachusetts",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-麻州rmv",
+      "status": "active",
+      "priority": 190,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "康州 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Connecticut",
+      "links": {
+        "web": "https://portal.ct.gov/dmv"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Connecticut"
+      ],
+      "description": "Connecticut",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-康州dmv",
+      "status": "active",
+      "priority": 191,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "乔治亚 DDS",
+      "type": "机构",
+      "region": "全国",
+      "state": "Georgia",
+      "links": {
+        "web": "https://dds.georgia.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Georgia"
+      ],
+      "description": "Georgia",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-乔治亚dds",
+      "status": "active",
+      "priority": 192,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "伊利诺伊州",
+      "type": "机构",
+      "region": "全国",
+      "state": "Driver Services",
+      "links": {
+        "web": "https://www.ilsos.gov/departments/drivers/home.html"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Driver Services"
+      ],
+      "description": "Driver Services",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-伊利诺伊州",
+      "status": "active",
+      "priority": 193,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "马里兰 MVA",
+      "type": "机构",
+      "region": "全国",
+      "state": "Maryland",
+      "links": {
+        "web": "https://www.mva.maryland.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Maryland"
+      ],
+      "description": "Maryland",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-马里兰mva",
+      "status": "active",
+      "priority": 194,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "华盛顿州 DOL",
+      "type": "机构",
+      "region": "全国",
+      "state": "Washington",
+      "links": {
+        "web": "https://www.dol.wa.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Washington"
+      ],
+      "description": "Washington",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-华盛顿州dol",
+      "status": "active",
+      "priority": 195,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "俄勒冈 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Oregon",
+      "links": {
+        "web": "https://www.oregon.gov/odot/dmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Oregon"
+      ],
+      "description": "Oregon",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-俄勒冈dmv",
+      "status": "active",
+      "priority": 196,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "科罗拉多 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Colorado",
+      "links": {
+        "web": "https://dmv.colorado.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Colorado"
+      ],
+      "description": "Colorado",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-科罗拉多dmv",
+      "status": "active",
+      "priority": 197,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "亚利桑那 MVD",
+      "type": "机构",
+      "region": "全国",
+      "state": "Arizona",
+      "links": {
+        "web": "https://azdot.gov/mvd"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Arizona"
+      ],
+      "description": "Arizona",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-亚利桑那mvd",
+      "status": "active",
+      "priority": 198,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "内华达 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Nevada",
+      "links": {
+        "web": "https://dmv.nv.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Nevada"
+      ],
+      "description": "Nevada",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-内华达dmv",
+      "status": "active",
+      "priority": 199,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "北卡 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "North Carolina",
+      "links": {
+        "web": "https://www.ncdot.gov/dmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "North Carolina"
+      ],
+      "description": "North Carolina",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-北卡dmv",
+      "status": "active",
+      "priority": 200,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "南卡 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "South Carolina",
+      "links": {
+        "web": "https://www.scdmvonline.com/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "South Carolina"
+      ],
+      "description": "South Carolina",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-南卡dmv",
+      "status": "active",
+      "priority": 201,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "田纳西州",
+      "type": "机构",
+      "region": "全国",
+      "state": "Driver Services",
+      "links": {
+        "web": "https://www.tn.gov/safety/driver-services.html"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Driver Services"
+      ],
+      "description": "Driver Services",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-田纳西州",
+      "status": "active",
+      "priority": 202,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "俄亥俄 BMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Ohio",
+      "links": {
+        "web": "https://bmv.ohio.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Ohio"
+      ],
+      "description": "Ohio",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-俄亥俄bmv",
+      "status": "active",
+      "priority": 203,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "密歇根州 SOS",
+      "type": "机构",
+      "region": "全国",
+      "state": "Michigan",
+      "links": {
+        "web": "https://www.michigan.gov/sos"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Michigan"
+      ],
+      "description": "Michigan",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-密歇根州sos",
+      "status": "active",
+      "priority": 204,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "威斯康星 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Wisconsin",
+      "links": {
+        "web": "https://wisconsindot.gov/Pages/online-srvcs/external/dmv.aspx"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Wisconsin"
+      ],
+      "description": "Wisconsin",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-威斯康星dmv",
+      "status": "active",
+      "priority": 205,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "明尼苏达 DVS",
+      "type": "机构",
+      "region": "全国",
+      "state": "Minnesota",
+      "links": {
+        "web": "https://dps.mn.gov/divisions/dvs"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Minnesota"
+      ],
+      "description": "Minnesota",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-明尼苏达dvs",
+      "status": "active",
+      "priority": 206,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "华盛顿特区 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "District of Columbia",
+      "links": {
+        "web": "https://dmv.dc.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "District of Columbia"
+      ],
+      "description": "District of Columbia",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-华盛顿特区dmv",
+      "status": "active",
+      "priority": 207,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "阿拉巴马州 ALEA",
+      "type": "机构",
+      "region": "全国",
+      "state": "Alabama",
+      "links": {
+        "web": "https://www.alea.gov/dps/driver-license"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Alabama"
+      ],
+      "description": "Alabama",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-阿拉巴马州alea",
+      "status": "active",
+      "priority": 208,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "阿拉斯加 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Alaska",
+      "links": {
+        "web": "https://doa.alaska.gov/dmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Alaska"
+      ],
+      "description": "Alaska",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-阿拉斯加dmv",
+      "status": "active",
+      "priority": 209,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "阿肯色州 DFA",
+      "type": "机构",
+      "region": "全国",
+      "state": "Arkansas",
+      "links": {
+        "web": "https://www.dfa.arkansas.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Arkansas"
+      ],
+      "description": "Arkansas",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-阿肯色州dfa",
+      "status": "active",
+      "priority": 210,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "特拉华 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Delaware",
+      "links": {
+        "web": "https://www.dmv.de.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Delaware"
+      ],
+      "description": "Delaware",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-特拉华dmv",
+      "status": "active",
+      "priority": 211,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "夏威夷 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Hawaii",
+      "links": {
+        "web": "https://www.honolulu.gov/csd"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Hawaii"
+      ],
+      "description": "Hawaii",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-夏威夷dmv",
+      "status": "active",
+      "priority": 212,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "爱达荷 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Idaho",
+      "links": {
+        "web": "https://itd.idaho.gov/dmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Idaho"
+      ],
+      "description": "Idaho",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-爱达荷dmv",
+      "status": "active",
+      "priority": 213,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "印第安纳 BMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Indiana",
+      "links": {
+        "web": "https://www.in.gov/bmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Indiana"
+      ],
+      "description": "Indiana",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-印第安纳bmv",
+      "status": "active",
+      "priority": 214,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "爱荷华 DOT",
+      "type": "机构",
+      "region": "全国",
+      "state": "Iowa",
+      "links": {
+        "web": "https://iowadot.gov/mvd"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Iowa"
+      ],
+      "description": "Iowa",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-爱荷华dot",
+      "status": "active",
+      "priority": 215,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "堪萨斯州 DOR",
+      "type": "机构",
+      "region": "全国",
+      "state": "Kansas",
+      "links": {
+        "web": "https://www.ksrevenue.gov/dovindex.html"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Kansas"
+      ],
+      "description": "Kansas",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-堪萨斯州dor",
+      "status": "active",
+      "priority": 216,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "肯塔基州",
+      "type": "机构",
+      "region": "全国",
+      "state": "Kentucky",
+      "links": {
+        "web": "https://drive.ky.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Kentucky"
+      ],
+      "description": "Kentucky",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-肯塔基州",
+      "status": "active",
+      "priority": 217,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "路易斯安那 OMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Louisiana",
+      "links": {
+        "web": "https://www.expresslane.org/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Louisiana"
+      ],
+      "description": "Louisiana",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-路易斯安那omv",
+      "status": "active",
+      "priority": 218,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "缅因 BMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Maine",
+      "links": {
+        "web": "https://www.maine.gov/sos/bmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Maine"
+      ],
+      "description": "Maine",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-缅因bmv",
+      "status": "active",
+      "priority": 219,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "密西西比州 DPS",
+      "type": "机构",
+      "region": "全国",
+      "state": "Mississippi",
+      "links": {
+        "web": "https://www.dps.ms.gov/driver-services"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Mississippi"
+      ],
+      "description": "Mississippi",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-密西西比州dps",
+      "status": "active",
+      "priority": 220,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "密苏里州 DOR",
+      "type": "机构",
+      "region": "全国",
+      "state": "Missouri",
+      "links": {
+        "web": "https://dor.mo.gov/driver-license/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Missouri"
+      ],
+      "description": "Missouri",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-密苏里州dor",
+      "status": "active",
+      "priority": 221,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "蒙大拿 MVD",
+      "type": "机构",
+      "region": "全国",
+      "state": "Montana",
+      "links": {
+        "web": "https://mvdmt.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Montana"
+      ],
+      "description": "Montana",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-蒙大拿mvd",
+      "status": "active",
+      "priority": 222,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "内布拉斯加 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Nebraska",
+      "links": {
+        "web": "https://dmv.nebraska.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Nebraska"
+      ],
+      "description": "Nebraska",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-内布拉斯加dmv",
+      "status": "active",
+      "priority": 223,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "新罕布什尔 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "New Hampshire",
+      "links": {
+        "web": "https://www.nh.gov/safety/divisions/dmv/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "New Hampshire"
+      ],
+      "description": "New Hampshire",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-新罕布什尔dmv",
+      "status": "active",
+      "priority": 224,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "新墨西哥 MVD",
+      "type": "机构",
+      "region": "全国",
+      "state": "New Mexico",
+      "links": {
+        "web": "https://www.mvd.newmexico.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "New Mexico"
+      ],
+      "description": "New Mexico",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-新墨西哥mvd",
+      "status": "active",
+      "priority": 225,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "北达科他 DOT",
+      "type": "机构",
+      "region": "全国",
+      "state": "North Dakota",
+      "links": {
+        "web": "https://www.dot.nd.gov/divisions/driverslicense"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "North Dakota"
+      ],
+      "description": "North Dakota",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-北达科他dot",
+      "status": "active",
+      "priority": 226,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "俄克拉荷马州",
+      "type": "机构",
+      "region": "全国",
+      "state": "Service Oklahoma",
+      "links": {
+        "web": "https://oklahoma.gov/service.html"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Service Oklahoma"
+      ],
+      "description": "Service Oklahoma",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-俄克拉荷马州",
+      "status": "active",
+      "priority": 227,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "罗德岛 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Rhode Island",
+      "links": {
+        "web": "https://dmv.ri.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Rhode Island"
+      ],
+      "description": "Rhode Island",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-罗德岛dmv",
+      "status": "active",
+      "priority": 228,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "南达科他州 DPS",
+      "type": "机构",
+      "region": "全国",
+      "state": "South Dakota",
+      "links": {
+        "web": "https://dps.sd.gov/driver-licensing"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "South Dakota"
+      ],
+      "description": "South Dakota",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-南达科他州dps",
+      "status": "active",
+      "priority": 229,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "犹他 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Utah",
+      "links": {
+        "web": "https://dmv.utah.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Utah"
+      ],
+      "description": "Utah",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-犹他dmv",
+      "status": "active",
+      "priority": 230,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "佛蒙特 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Vermont",
+      "links": {
+        "web": "https://dmv.vermont.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Vermont"
+      ],
+      "description": "Vermont",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-佛蒙特dmv",
+      "status": "active",
+      "priority": 231,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "弗吉尼亚 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "Virginia",
+      "links": {
+        "web": "https://www.dmv.virginia.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Virginia"
+      ],
+      "description": "Virginia",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-弗吉尼亚dmv",
+      "status": "active",
+      "priority": 232,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "西弗吉尼亚 DMV",
+      "type": "机构",
+      "region": "全国",
+      "state": "West Virginia",
+      "links": {
+        "web": "https://dmv.wv.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "West Virginia"
+      ],
+      "description": "West Virginia",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-西弗吉尼亚dmv",
+      "status": "active",
+      "priority": 233,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "怀俄明州 DOT",
+      "type": "机构",
+      "region": "全国",
+      "state": "Wyoming",
+      "links": {
+        "web": "https://www.dot.state.wy.us/home/driver_license_records.html"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事",
+        "DMV",
+        "Wyoming"
+      ],
+      "description": "Wyoming",
+      "source": "https://go.openaa.com/nav/dmv.html",
+      "id": "dmv-怀俄明州dot",
+      "status": "active",
+      "priority": 234,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://go.openaa.com/nav/dmv.html"
+      ]
+    },
+    {
+      "name": "DMV 各州模拟考试",
+      "description": "模拟考试和交通标志练习，支持中文、English 和中英对照学习",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://dmv.openaa.com"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-dmv各州模拟考试",
+      "status": "active",
+      "priority": 299,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "纽约景点地址",
+      "description": "纽约及周边华人常去景点 · 地址 · 导航",
+      "type": "工具",
+      "region": "全国",
+      "links": {
+        "web": "https://tools.openaa.com/usa/nyc-attractions/"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-纽约景点地址",
+      "status": "active",
+      "priority": 300,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "手机靓号",
+      "description": "低价美国手机靓号",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://number.openaa.com"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-手机靓号",
+      "status": "active",
+      "priority": 301,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "招聘信息",
+      "description": "OpenAA 招聘板块入口。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://openaa.com/jobs"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-招聘信息",
+      "status": "active",
+      "priority": 302,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "二手闲置",
+      "description": "OpenAA 二手板块入口。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://openaa.com/marketplace"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-二手闲置",
+      "status": "active",
+      "priority": 303,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "OpenAA站内搜索",
+      "description": "OpenAA站内搜索",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://openaa.com/search"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-openaa站内搜索",
+      "status": "active",
+      "priority": 304,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "移民局收费",
+      "description": "庇护年费缴费页面",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://my.uscis.gov/accounts/annual-asylum-fee/questionnaire"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-移民局收费",
+      "status": "active",
+      "priority": 305,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "一亩三分地",
+      "description": "留学、求职、移民与北美生活社区。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.1point3acres.com"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-一亩三分地",
+      "status": "active",
+      "priority": 306,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "微信传输助手",
+      "description": "",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://filehelper.weixin.qq.com/?from=windows&type=recommend"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-微信传输助手",
+      "status": "active",
+      "priority": 307,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Greyhound长途巴士",
+      "description": "",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.greyhound.com"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-greyhound长途巴士",
+      "status": "active",
+      "priority": 308,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "纽约生活",
+      "description": "纽约本地生活信息。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://newyork.craigslist.org"
+      },
+      "categories": [
+        "热门",
+        "生活服务"
+      ],
+      "keywords": [
+        "热门",
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-纽约生活",
+      "status": "active",
+      "priority": 309,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "纽约工作网",
+      "description": "纽约地区招聘信息。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://newyork.craigslist.org/search/jjj"
+      },
+      "categories": [
+        "热门"
+      ],
+      "keywords": [
+        "热门"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-纽约工作网",
+      "status": "active",
+      "priority": 310,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "DMV官方入口",
+      "description": "各州 DMV 官方导航入口。",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://go.openaa.com/nav/dmv.html"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-dmv官方入口",
+      "status": "active",
+      "priority": 311,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "SSA",
+      "description": "社保号与社保服务。",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.ssa.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-ssa",
+      "status": "active",
+      "priority": 312,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "USA.gov",
+      "description": "美国政府服务总入口。",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.usa.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-usagov",
+      "status": "active",
+      "priority": 313,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "美国国务院",
+      "description": "国务院信息与领事服务。",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.state.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-美国国务院",
+      "status": "active",
+      "priority": 314,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "CBP",
+      "description": "海关与边境保护。",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.cbp.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-cbp",
+      "status": "active",
+      "priority": 315,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "DOL",
+      "description": "劳工部与劳动相关信息。",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://www.dol.gov/"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-dol",
+      "status": "active",
+      "priority": 316,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "中国驻纽约总领馆",
+      "description": "护照、签证等领事服务",
+      "type": "机构",
+      "region": "全国",
+      "links": {
+        "web": "https://newyork.china-consulate.gov.cn"
+      },
+      "categories": [
+        "政府办事"
+      ],
+      "keywords": [
+        "政府办事"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-中国驻纽约总领馆",
+      "status": "active",
+      "priority": 317,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "更多",
+      "description": "整合更多的各类银行",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://go.openaa.com/nav/bank.html"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-更多",
+      "status": "active",
+      "priority": 318,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Wise",
+      "description": "国际汇款与多币种账户",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://wise.com"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-wise",
+      "status": "active",
+      "priority": 319,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "description": "在线支付与转账",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.paypal.com"
+      },
+      "categories": [
+        "银行金融"
+      ],
+      "keywords": [
+        "银行金融"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-paypal",
+      "status": "active",
+      "priority": 320,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "T-Mobile",
+      "description": "T-Mobile 官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.t-mobile.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-tmobile",
+      "status": "active",
+      "priority": 321,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Verizon",
+      "description": "Verizon 官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.verizon.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-verizon",
+      "status": "active",
+      "priority": 322,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "AT&T",
+      "description": "AT&T 官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.att.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-att",
+      "status": "active",
+      "priority": 323,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Tello",
+      "description": "Tello 虚拟运营商。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://tello.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-tello",
+      "status": "active",
+      "priority": 324,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Mint",
+      "description": "Mint Mobile 虚拟运营商。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.mintmobile.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-mint",
+      "status": "active",
+      "priority": 325,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Lycamobile",
+      "description": "Lycamobile 官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.lycamobile.us/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-lycamobile",
+      "status": "active",
+      "priority": 326,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Cricket",
+      "description": "Cricket Wireless 官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.cricketwireless.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-cricket",
+      "status": "active",
+      "priority": 327,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Google Fi",
+      "description": "Google Fi 官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://fi.google.com/"
+      },
+      "categories": [
+        "通讯"
+      ],
+      "keywords": [
+        "通讯"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-googlefi",
+      "status": "active",
+      "priority": 328,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "更多AI",
+      "description": "整合分类用途的更多的AI",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://go.openaa.com/nav/ai"
+      },
+      "categories": [
+        "AI"
+      ],
+      "keywords": [
+        "AI"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-更多ai",
+      "status": "active",
+      "priority": 329,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "DeepSeek",
+      "description": "DeepSeek。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.deepseek.com/"
+      },
+      "categories": [
+        "AI"
+      ],
+      "keywords": [
+        "AI"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-deepseek",
+      "status": "active",
+      "priority": 330,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "更多",
+      "description": "整合更多分类购物",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://go.openaa.com/nav/shop.html"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-更多-2",
+      "status": "active",
+      "priority": 331,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Weee",
+      "description": "Weee 华人买菜",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.weee.com/zh"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-weee",
+      "status": "active",
+      "priority": 332,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "AliExpress",
+      "description": "AliExpress 海淘平台。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.aliexpress.com/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-aliexpress",
+      "status": "active",
+      "priority": 333,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Facebook marketplace",
+      "description": "Facebook 二手平台",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.facebook.com/marketplace/"
+      },
+      "categories": [
+        "购物"
+      ],
+      "keywords": [
+        "购物"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-facebookmarketplace",
+      "status": "active",
+      "priority": 334,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "今日头条",
+      "description": "",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.toutiao.com"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-今日头条",
+      "status": "active",
+      "priority": 335,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "description": "YouTube 视频平台。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.youtube.com/"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-youtube",
+      "status": "active",
+      "priority": 336,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "description": "Netflix 流媒体。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.netflix.com/"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-netflix",
+      "status": "active",
+      "priority": 337,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "TikTok",
+      "description": "TikTok 短视频。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.tiktok.com/"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-tiktok",
+      "status": "active",
+      "priority": 338,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "B站",
+      "description": "哔哩哔哩。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.bilibili.com/"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-b站",
+      "status": "active",
+      "priority": 339,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Disney+",
+      "description": "Disney+ 流媒体。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.disneyplus.com/"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-disney",
+      "status": "active",
+      "priority": 340,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Hulu",
+      "description": "Hulu 流媒体。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.hulu.com/"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-hulu",
+      "status": "active",
+      "priority": 341,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "红果短剧",
+      "description": "免费短剧，尽在红果",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://hongguoduanju.com"
+      },
+      "categories": [
+        "视频"
+      ],
+      "keywords": [
+        "视频"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-红果短剧",
+      "status": "active",
+      "priority": 342,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "description": "Facebook 社交。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.facebook.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-facebook",
+      "status": "active",
+      "priority": 343,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "description": "Instagram 社交。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.instagram.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-instagram",
+      "status": "active",
+      "priority": 344,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "小红书",
+      "description": "小红书社区。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.xiaohongshu.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-小红书",
+      "status": "active",
+      "priority": 345,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "X",
+      "description": "X (Twitter)。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://x.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-x",
+      "status": "active",
+      "priority": 346,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "description": "Reddit 社区。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.reddit.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-reddit",
+      "status": "active",
+      "priority": 347,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "LinkedIn",
+      "description": "LinkedIn 职场社交。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.linkedin.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-linkedin",
+      "status": "active",
+      "priority": 348,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "微信网页版",
+      "description": "微信网页版。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://web.wechat.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-微信网页版",
+      "status": "active",
+      "priority": 349,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "微博",
+      "description": "微博。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://weibo.com/"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-微博",
+      "status": "active",
+      "priority": 350,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "WhatsApp",
+      "description": "即时通讯社交",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.whatsapp.com"
+      },
+      "categories": [
+        "社交"
+      ],
+      "keywords": [
+        "社交"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-whatsapp",
+      "status": "active",
+      "priority": 351,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "E-zpassny",
+      "description": "纽约州 E-ZPass 电子收费系统",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.e-zpassny.com"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-ezpassny",
+      "status": "active",
+      "priority": 352,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "GEICO保险",
+      "description": "GEICO",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.geico.com"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-geico保险",
+      "status": "active",
+      "priority": 353,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "华人工商黄页",
+      "description": "商家查询黄页。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.yellowpages.com/"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-华人工商黄页",
+      "status": "active",
+      "priority": 354,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Yelp",
+      "description": "Yelp 商家点评与搜索。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.yelp.com/"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-yelp",
+      "status": "active",
+      "priority": 355,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Groupon",
+      "description": "Groupon 优惠与团购。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.groupon.com/"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-groupon",
+      "status": "active",
+      "priority": 356,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "DoorDash",
+      "description": "DoorDash 外卖配送。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.doordash.com/"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-doordash",
+      "status": "active",
+      "priority": 357,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Zillow",
+      "description": "美国租房买房平台",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.zillow.com"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-zillow",
+      "status": "active",
+      "priority": 358,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "StreetEasy",
+      "description": "纽约租房买房平台",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://streeteasy.com"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-streeteasy",
+      "status": "active",
+      "priority": 359,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Amtrak",
+      "description": "美国国家铁路客运",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.amtrak.com"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-amtrak",
+      "status": "active",
+      "priority": 360,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Google航班",
+      "description": "机票搜索与比价",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.google.com/travel/flights"
+      },
+      "categories": [
+        "生活服务"
+      ],
+      "keywords": [
+        "生活服务"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-google航班",
+      "status": "active",
+      "priority": 361,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Gmail邮箱",
+      "description": "Gmail 邮箱。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://mail.google.com"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-gmail邮箱",
+      "status": "active",
+      "priority": 362,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "QQ邮箱",
+      "description": "",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://mail.qq.com"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-qq邮箱",
+      "status": "active",
+      "priority": 363,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Outlook",
+      "description": "Outlook 邮箱。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://outlook.live.com/"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-outlook",
+      "status": "active",
+      "priority": 364,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "百度",
+      "description": "百度搜索。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.baidu.com"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-百度",
+      "status": "active",
+      "priority": 365,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "知乎",
+      "description": "知乎。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.zhihu.com/"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-知乎",
+      "status": "active",
+      "priority": 366,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "Steam",
+      "description": "Steam 游戏平台。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://store.steampowered.com/"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-steam",
+      "status": "active",
+      "priority": 367,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "世界日报",
+      "description": "世界日报官网。",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.worldjournal.com/"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-世界日报",
+      "status": "active",
+      "priority": 368,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    },
+    {
+      "name": "OpenAA 指南",
+      "description": "",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://go.openaa.com/guides/"
+      },
+      "categories": [
+        "其它"
+      ],
+      "keywords": [
+        "其它"
+      ],
+      "source": "https://openaa.com/navigation",
+      "id": "main-openaa指南",
+      "status": "active",
+      "priority": 369,
+      "updated_at": "2026-12-13",
+      "sources": [
+        "https://openaa.com/navigation"
+      ]
+    }
+  ]
+}

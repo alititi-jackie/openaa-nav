@@ -1,0 +1,37 @@
+[
+  {
+    "id": "us",
+    "name": "全美国",
+    "kind": "country"
+  },
+  {
+    "id": "ny",
+    "name": "纽约州",
+    "kind": "state",
+    "parent": "us",
+    "state": "New York",
+    "code": "NY"
+  },
+  {
+    "id": "nyc",
+    "name": "纽约市",
+    "kind": "city",
+    "parent": "ny"
+  },
+  {
+    "id": "pa",
+    "name": "宾州",
+    "kind": "state",
+    "parent": "us",
+    "state": "Pennsylvania",
+    "code": "PA"
+  },
+  {
+    "id": "nj",
+    "name": "新泽西",
+    "kind": "state",
+    "parent": "us",
+    "state": "New Jersey",
+    "code": "NJ"
+  }
+]

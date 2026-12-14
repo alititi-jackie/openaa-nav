@@ -4492,26 +4492,33 @@
       ]
     },
     {
-      "name": "DMV 各州模拟考试",
-      "description": "模拟考试和交通标志练习，支持中文、English 和中英对照学习",
-      "type": "网站",
+      "name": "DMV驾照题库",
+      "description": "美国驾照题库练习及模拟考试",
+      "type": "工具",
       "region": "全国",
       "links": {
-        "web": "https://dmv.openaa.com"
+        "web": "https://dmv.openaa.com/"
       },
       "categories": [
-        "热门"
+        "热门",
+        "工具",
+        "驾照英语"
       ],
       "keywords": [
-        "热门"
+        "热门",
+        "DMV",
+        "驾照",
+        "驾驶考试",
+        "模拟考试"
       ],
       "source": "https://openaa.com/navigation",
       "id": "main-dmv各州模拟考试",
       "status": "active",
-      "priority": 299,
-      "updated_at": "2026-12-13",
+      "priority": 19,
+      "updated_at": "2026-12-14",
       "sources": [
-        "https://openaa.com/navigation"
+        "https://openaa.com/navigation",
+        "https://dmv.openaa.com/"
       ]
     },
     {
@@ -4539,25 +4546,30 @@
     },
     {
       "name": "手机靓号",
-      "description": "低价美国手机靓号",
-      "type": "网站",
+      "description": "美国手机靓号查询",
+      "type": "工具",
       "region": "全国",
       "links": {
-        "web": "https://number.openaa.com"
+        "web": "https://number.openaa.com/"
       },
       "categories": [
-        "热门"
+        "热门",
+        "工具",
+        "生活工具"
       ],
       "keywords": [
-        "热门"
+        "热门",
+        "手机号码",
+        "靓号"
       ],
       "source": "https://openaa.com/navigation",
       "id": "main-手机靓号",
       "status": "active",
-      "priority": 301,
-      "updated_at": "2026-12-13",
+      "priority": 19.2,
+      "updated_at": "2026-12-14",
       "sources": [
-        "https://openaa.com/navigation"
+        "https://openaa.com/navigation",
+        "https://number.openaa.com/"
       ]
     },
     {
@@ -6127,6 +6139,161 @@
       "sources": [
         "https://openaa.com/navigation"
       ]
+    },
+    {
+      "id": "tool-life-english",
+      "status": "active",
+      "region": "全国",
+      "source": "https://en.openaa.com/",
+      "sources": [
+        "https://en.openaa.com/"
+      ],
+      "name": "生活英语",
+      "type": "工具",
+      "links": {
+        "web": "https://en.openaa.com/"
+      },
+      "description": "美国日常生活英语学习",
+      "priority": 19.1,
+      "categories": [
+        "工具",
+        "驾照英语"
+      ],
+      "keywords": [
+        "英语",
+        "English",
+        "生活英语"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "tool-ledger",
+      "status": "active",
+      "region": "全国",
+      "source": "https://openaa.com/profile/ledger",
+      "sources": [
+        "https://openaa.com/profile/ledger"
+      ],
+      "name": "生活收支账本",
+      "type": "工具",
+      "links": {
+        "web": "https://openaa.com/profile/ledger"
+      },
+      "description": "记录日常收入与支出（按目标站要求登录）",
+      "priority": 19.3,
+      "categories": [
+        "工具",
+        "生活工具"
+      ],
+      "keywords": [
+        "账本",
+        "记账",
+        "收支"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "tool-directory",
+      "status": "active",
+      "region": "全国",
+      "source": "https://openaa.com/profile/directory",
+      "sources": [
+        "https://openaa.com/profile/directory"
+      ],
+      "name": "地址电话本",
+      "type": "工具",
+      "links": {
+        "web": "https://openaa.com/profile/directory"
+      },
+      "description": "管理个人常用地址与电话号码（按目标站要求登录）",
+      "priority": 19.4,
+      "categories": [
+        "工具",
+        "生活工具"
+      ],
+      "keywords": [
+        "地址",
+        "电话本",
+        "通讯录"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "tool-qr-generator",
+      "status": "active",
+      "region": "全国",
+      "source": "https://tools.openaa.com/tools/qr-generator/",
+      "sources": [
+        "https://tools.openaa.com/tools/qr-generator/"
+      ],
+      "name": "二维码生成器",
+      "type": "工具",
+      "links": {
+        "web": "https://tools.openaa.com/tools/qr-generator/"
+      },
+      "description": "生成二维码",
+      "priority": 19.5,
+      "categories": [
+        "工具",
+        "转换生成"
+      ],
+      "keywords": [
+        "二维码",
+        "QR code"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "tool-time-calculator",
+      "status": "active",
+      "region": "全国",
+      "source": "https://tools.openaa.com/tools/time-calculator/",
+      "sources": [
+        "https://tools.openaa.com/tools/time-calculator/"
+      ],
+      "name": "时间计算器",
+      "type": "工具",
+      "links": {
+        "web": "https://tools.openaa.com/tools/time-calculator/"
+      },
+      "description": "时间换算与时间加减",
+      "priority": 19.6,
+      "categories": [
+        "工具",
+        "计算换算"
+      ],
+      "keywords": [
+        "时间",
+        "计算",
+        "换算"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "tool-image-converter",
+      "status": "active",
+      "region": "全国",
+      "source": "https://tools.openaa.com/tools/image-converter/",
+      "sources": [
+        "https://tools.openaa.com/tools/image-converter/"
+      ],
+      "name": "图片格式转换",
+      "type": "工具",
+      "links": {
+        "web": "https://tools.openaa.com/tools/image-converter/"
+      },
+      "description": "转换图片文件格式",
+      "priority": 19.7,
+      "categories": [
+        "工具",
+        "转换生成"
+      ],
+      "keywords": [
+        "图片",
+        "格式转换",
+        "image converter"
+      ],
+      "updated_at": "2026-12-14"
     }
   ]
 }

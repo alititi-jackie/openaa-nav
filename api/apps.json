@@ -1551,7 +1551,7 @@
       "sources": []
     },
     {
-      "name": "Indeed Indeed Job Search",
+      "name": "Indeed 求职",
       "type": "APP",
       "region": "全国",
       "links": {
@@ -1579,7 +1579,7 @@
       "id": "apps-indeedindeedjobsearch",
       "status": "active",
       "priority": 76,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": []
     },
     {

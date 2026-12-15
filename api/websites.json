@@ -339,14 +339,19 @@
       "status": "active",
       "priority": 11,
       "source": "https://www.sayweee.com/",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
-        "https://www.sayweee.com/"
+        "https://www.sayweee.com/",
+        "https://openaa.com/navigation",
+        "https://www.weee.com/zh",
+        "https://www.weee.com/company/terms"
       ],
       "categories": [
         "购物"
       ],
-      "aliases": [],
+      "aliases": [
+        "Weee"
+      ],
       "description": "亚洲食品购物"
     },
     {
@@ -1542,8 +1547,15 @@
       "id": "ai-deepseek",
       "status": "active",
       "priority": 123,
-      "updated_at": "2026-12-13",
-      "sources": []
+      "updated_at": "2026-12-14",
+      "sources": [
+        "https://openaa.com/navigation",
+        "https://chat.deepseek.com/",
+        "https://www.deepseek.com/"
+      ],
+      "aliases": [
+        "DeepSeek"
+      ]
     },
     {
       "name": "豆包",
@@ -2774,8 +2786,15 @@
       "id": "bank-paypal",
       "status": "active",
       "priority": 174,
-      "updated_at": "2026-12-13",
-      "sources": []
+      "updated_at": "2026-12-14",
+      "sources": [
+        "https://openaa.com/navigation",
+        "https://www.paypal.com/us/home",
+        "https://www.paypal.com"
+      ],
+      "aliases": [
+        "PayPal"
+      ]
     },
     {
       "name": "Venmo",
@@ -2818,8 +2837,15 @@
       "id": "bank-wise",
       "status": "active",
       "priority": 176,
-      "updated_at": "2026-12-13",
-      "sources": []
+      "updated_at": "2026-12-14",
+      "sources": [
+        "https://openaa.com/navigation",
+        "https://wise.com/us/",
+        "https://wise.com"
+      ],
+      "aliases": [
+        "Wise"
+      ]
     },
     {
       "name": "Cash App",
@@ -4419,7 +4445,7 @@
       "name": "纽约生活",
       "description": "纽约本地生活信息。",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://newyork.craigslist.org"
       },
@@ -4435,7 +4461,7 @@
       "id": "main-纽约生活",
       "status": "active",
       "priority": 309,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ],
@@ -4445,7 +4471,7 @@
       "name": "纽约工作网",
       "description": "纽约地区招聘信息。",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://newyork.craigslist.org/search/jjj"
       },
@@ -4459,7 +4485,7 @@
       "id": "main-纽约工作网",
       "status": "active",
       "priority": 310,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -4589,7 +4615,7 @@
       "name": "中国驻纽约总领馆",
       "description": "护照、签证等领事服务",
       "type": "机构",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://newyork.china-consulate.gov.cn"
       },
@@ -4603,53 +4629,7 @@
       "id": "main-中国驻纽约总领馆",
       "status": "active",
       "priority": 317,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "Wise",
-      "description": "国际汇款与多币种账户",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://wise.com"
-      },
-      "categories": [
-        "银行金融"
-      ],
-      "keywords": [
-        "银行金融"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-wise",
-      "status": "active",
-      "priority": 319,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "PayPal",
-      "description": "在线支付与转账",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://www.paypal.com"
-      },
-      "categories": [
-        "银行金融"
-      ],
-      "keywords": [
-        "银行金融"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-paypal",
-      "status": "active",
-      "priority": 320,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -4856,52 +4836,6 @@
       "id": "main-更多ai",
       "status": "active",
       "priority": 329,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "DeepSeek",
-      "description": "DeepSeek。",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://www.deepseek.com/"
-      },
-      "categories": [
-        "AI"
-      ],
-      "keywords": [
-        "AI"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-deepseek",
-      "status": "active",
-      "priority": 330,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "Weee",
-      "description": "Weee 华人买菜",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://www.weee.com/zh"
-      },
-      "categories": [
-        "购物"
-      ],
-      "keywords": [
-        "购物"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-weee",
-      "status": "active",
-      "priority": 332,
       "updated_at": "2026-12-13",
       "sources": [
         "https://openaa.com/navigation"
@@ -5349,7 +5283,7 @@
       "name": "E-zpassny",
       "description": "纽约州 E-ZPass 电子收费系统",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约州",
       "links": {
         "web": "https://www.e-zpassny.com"
       },
@@ -5363,7 +5297,7 @@
       "id": "main-ezpassny",
       "status": "active",
       "priority": 352,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -5510,7 +5444,7 @@
       "name": "StreetEasy",
       "description": "纽约租房买房平台",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://streeteasy.com"
       },
@@ -5524,7 +5458,7 @@
       "id": "main-streeteasy",
       "status": "active",
       "priority": 359,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -6163,13 +6097,16 @@
       ],
       "status": "active",
       "priority": 388,
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "service_regions": [
+        "纽约市"
+      ]
     },
     {
       "id": "transport-path",
       "name": "PATH 纽约新泽西跨河铁路",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://www.panynj.gov/path/en/index.html"
       },
@@ -6190,7 +6127,10 @@
       ],
       "status": "active",
       "priority": 389,
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "service_regions": [
+        "新泽西"
+      ]
     },
     {
       "id": "transport-lirr",

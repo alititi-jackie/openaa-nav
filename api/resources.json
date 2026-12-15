@@ -339,14 +339,19 @@
       "status": "active",
       "priority": 11,
       "source": "https://www.sayweee.com/",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
-        "https://www.sayweee.com/"
+        "https://www.sayweee.com/",
+        "https://openaa.com/navigation",
+        "https://www.weee.com/zh",
+        "https://www.weee.com/company/terms"
       ],
       "categories": [
         "购物"
       ],
-      "aliases": [],
+      "aliases": [
+        "Weee"
+      ],
       "description": "亚洲食品购物"
     },
     {
@@ -585,13 +590,22 @@
       "status": "active",
       "priority": 21,
       "source": "https://www.nps.gov/inde/",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "categories": [
-        "纽约地址"
+        "纽约地址",
+        "景点"
       ],
       "sources": [
-        "https://www.nps.gov/inde/"
-      ]
+        "https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm",
+        "https://www.nps.gov/places/000/liberty-bell-center.htm"
+      ],
+      "address": "526 Market Street, Philadelphia, PA 19106",
+      "postal_code": "19106",
+      "description": "美国自由钟展览馆，入口位于第六街与 Market Street 附近。",
+      "official_url": "https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm",
+      "official_source": "https://www.nps.gov/places/000/liberty-bell-center.htm",
+      "official_verified": true,
+      "official_verified_at": "2026-12-14"
     },
     {
       "id": "nypl",
@@ -2224,7 +2238,7 @@
       "sources": []
     },
     {
-      "name": "Indeed Indeed Job Search",
+      "name": "Indeed 求职",
       "type": "APP",
       "region": "全国",
       "links": {
@@ -2252,7 +2266,7 @@
       "id": "apps-indeedindeedjobsearch",
       "status": "active",
       "priority": 76,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": []
     },
     {
@@ -3395,8 +3409,15 @@
       "id": "ai-deepseek",
       "status": "active",
       "priority": 123,
-      "updated_at": "2026-12-13",
-      "sources": []
+      "updated_at": "2026-12-14",
+      "sources": [
+        "https://openaa.com/navigation",
+        "https://chat.deepseek.com/",
+        "https://www.deepseek.com/"
+      ],
+      "aliases": [
+        "DeepSeek"
+      ]
     },
     {
       "name": "豆包",
@@ -4627,8 +4648,15 @@
       "id": "bank-paypal",
       "status": "active",
       "priority": 174,
-      "updated_at": "2026-12-13",
-      "sources": []
+      "updated_at": "2026-12-14",
+      "sources": [
+        "https://openaa.com/navigation",
+        "https://www.paypal.com/us/home",
+        "https://www.paypal.com"
+      ],
+      "aliases": [
+        "PayPal"
+      ]
     },
     {
       "name": "Venmo",
@@ -4671,8 +4699,15 @@
       "id": "bank-wise",
       "status": "active",
       "priority": 176,
-      "updated_at": "2026-12-13",
-      "sources": []
+      "updated_at": "2026-12-14",
+      "sources": [
+        "https://openaa.com/navigation",
+        "https://wise.com/us/",
+        "https://wise.com"
+      ],
+      "aliases": [
+        "Wise"
+      ]
     },
     {
       "name": "Cash App",
@@ -8169,7 +8204,7 @@
       "name": "纽约生活",
       "description": "纽约本地生活信息。",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://newyork.craigslist.org"
       },
@@ -8185,7 +8220,7 @@
       "id": "main-纽约生活",
       "status": "active",
       "priority": 309,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ],
@@ -8195,7 +8230,7 @@
       "name": "纽约工作网",
       "description": "纽约地区招聘信息。",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://newyork.craigslist.org/search/jjj"
       },
@@ -8209,7 +8244,7 @@
       "id": "main-纽约工作网",
       "status": "active",
       "priority": 310,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -8339,7 +8374,7 @@
       "name": "中国驻纽约总领馆",
       "description": "护照、签证等领事服务",
       "type": "机构",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://newyork.china-consulate.gov.cn"
       },
@@ -8353,53 +8388,7 @@
       "id": "main-中国驻纽约总领馆",
       "status": "active",
       "priority": 317,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "Wise",
-      "description": "国际汇款与多币种账户",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://wise.com"
-      },
-      "categories": [
-        "银行金融"
-      ],
-      "keywords": [
-        "银行金融"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-wise",
-      "status": "active",
-      "priority": 319,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "PayPal",
-      "description": "在线支付与转账",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://www.paypal.com"
-      },
-      "categories": [
-        "银行金融"
-      ],
-      "keywords": [
-        "银行金融"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-paypal",
-      "status": "active",
-      "priority": 320,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -8606,52 +8595,6 @@
       "id": "main-更多ai",
       "status": "active",
       "priority": 329,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "DeepSeek",
-      "description": "DeepSeek。",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://www.deepseek.com/"
-      },
-      "categories": [
-        "AI"
-      ],
-      "keywords": [
-        "AI"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-deepseek",
-      "status": "active",
-      "priority": 330,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "Weee",
-      "description": "Weee 华人买菜",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://www.weee.com/zh"
-      },
-      "categories": [
-        "购物"
-      ],
-      "keywords": [
-        "购物"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-weee",
-      "status": "active",
-      "priority": 332,
       "updated_at": "2026-12-13",
       "sources": [
         "https://openaa.com/navigation"
@@ -9099,7 +9042,7 @@
       "name": "E-zpassny",
       "description": "纽约州 E-ZPass 电子收费系统",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约州",
       "links": {
         "web": "https://www.e-zpassny.com"
       },
@@ -9113,7 +9056,7 @@
       "id": "main-ezpassny",
       "status": "active",
       "priority": 352,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -9260,7 +9203,7 @@
       "name": "StreetEasy",
       "description": "纽约租房买房平台",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://streeteasy.com"
       },
@@ -9274,7 +9217,7 @@
       "id": "main-streeteasy",
       "status": "active",
       "priority": 359,
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-14",
       "sources": [
         "https://openaa.com/navigation"
       ]
@@ -9751,7 +9694,10 @@
       "official_label": "官方购票",
       "official_verified": true,
       "official_verified_at": "2026-12-14",
-      "official_source": "https://www.nps.gov/stli/planyourvisit/basicinfo.htm"
+      "official_source": "https://www.nps.gov/stli/planyourvisit/basicinfo.htm",
+      "service_regions": [
+        "纽约市"
+      ]
     },
     {
       "id": "shop-aldi",
@@ -10002,13 +9948,16 @@
       ],
       "status": "active",
       "priority": 388,
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "service_regions": [
+        "纽约市"
+      ]
     },
     {
       "id": "transport-path",
       "name": "PATH 纽约新泽西跨河铁路",
       "type": "网站",
-      "region": "全国",
+      "region": "纽约市",
       "links": {
         "web": "https://www.panynj.gov/path/en/index.html"
       },
@@ -10029,7 +9978,10 @@
       ],
       "status": "active",
       "priority": 389,
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "service_regions": [
+        "新泽西"
+      ]
     },
     {
       "id": "transport-lirr",
@@ -11883,6 +11835,96 @@
       ],
       "status": "active",
       "priority": 447,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "airport-jfk",
+      "name": "肯尼迪国际机场 JFK（地图导航）",
+      "type": "机构",
+      "region": "纽约市",
+      "map_query": "John F. Kennedy International Airport, Queens, NY, USA",
+      "description": "机场整体导航；接送旅客前请通过机场官网确认具体航站楼。",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "keywords": [
+        "机场",
+        "接机",
+        "送机",
+        "JFK"
+      ],
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=John%20F.%20Kennedy%20International%20Airport%2C%20Queens%2C%20NY%2C%20USA"
+      },
+      "official_url": "https://www.jfkairport.com/",
+      "source": "https://www.jfkairport.com/",
+      "sources": [
+        "https://www.jfkairport.com/"
+      ],
+      "status": "active",
+      "priority": 448,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "airport-lga",
+      "name": "拉瓜迪亚机场 LGA（地图导航）",
+      "type": "机构",
+      "region": "纽约市",
+      "map_query": "LaGuardia Airport, Queens, NY, USA",
+      "description": "机场整体导航；接送旅客前请通过机场官网确认具体航站楼。",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "keywords": [
+        "机场",
+        "接机",
+        "送机",
+        "LGA"
+      ],
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=LaGuardia%20Airport%2C%20Queens%2C%20NY%2C%20USA"
+      },
+      "official_url": "https://www.laguardiaairport.com/",
+      "source": "https://www.laguardiaairport.com/",
+      "sources": [
+        "https://www.laguardiaairport.com/"
+      ],
+      "status": "active",
+      "priority": 449,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "airport-ewr",
+      "name": "纽瓦克国际机场 EWR（地图导航）",
+      "type": "机构",
+      "region": "新泽西",
+      "service_regions": [
+        "纽约市"
+      ],
+      "map_query": "Newark Liberty International Airport, Newark, NJ, USA",
+      "description": "机场整体导航；接送旅客前请通过机场官网确认具体航站楼。",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "keywords": [
+        "机场",
+        "接机",
+        "送机",
+        "EWR"
+      ],
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Newark%20Liberty%20International%20Airport%2C%20Newark%2C%20NJ%2C%20USA"
+      },
+      "official_url": "https://www.newarkairport.com/",
+      "source": "https://www.newarkairport.com/",
+      "sources": [
+        "https://www.newarkairport.com/"
+      ],
+      "status": "active",
+      "priority": 450,
       "updated_at": "2026-12-14"
     }
   ]

@@ -4,7 +4,7 @@
 
 Nav 使用原有 OpenAA UI（openaa-ui），固定版本由 ui.lock.json 管理，公共资源同步至 assets/openaa-ui/，本站不修改同步文件。src/ui-shell.mjs 仅适配公共模板；Nav 专用布局、搜索、资料、定位和离线功能继续由本站维护。保持现有页面结构和交互，原公共仓库及其它站点不改动。
 
-升级：更新已批准的固定版本，执行 npm run sync、npm run check:ui、npm run build、npm run check。静态发布须包含本地公共资源与新生成页面及 Service Worker。旧 UI Kit 文件暂留作迁移兼容，不再用于新生成页面；新版本通过实际显示及离线验收后清除旧副本。
+升级：更新已批准的固定版本，执行 npm run sync、npm run check:ui、npm run build、npm run check。静态发布须包含本地公共资源与新生成页面及 Service Worker。旧 UI Kit 本地副本及旧锁定文件已移除，不再维护两套公共组件；真实设备离线升级仍须验收。
 
 ## 本地资料管理（NAV-006）
 

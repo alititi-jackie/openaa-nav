@@ -11972,5 +11972,95 @@
     "status": "active",
     "priority": 447,
     "updated_at": "2026-12-14"
+  },
+  {
+    "id": "airport-jfk",
+    "name": "肯尼迪国际机场 JFK（地图导航）",
+    "type": "机构",
+    "region": "纽约市",
+    "map_query": "John F. Kennedy International Airport, Queens, NY, USA",
+    "description": "机场整体导航；接送旅客前请通过机场官网确认具体航站楼。",
+    "categories": [
+      "纽约地址",
+      "实用"
+    ],
+    "keywords": [
+      "机场",
+      "接机",
+      "送机",
+      "JFK"
+    ],
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=John%20F.%20Kennedy%20International%20Airport%2C%20Queens%2C%20NY%2C%20USA"
+    },
+    "official_url": "https://www.jfkairport.com/",
+    "source": "https://www.jfkairport.com/",
+    "sources": [
+      "https://www.jfkairport.com/"
+    ],
+    "status": "active",
+    "priority": 448,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "airport-lga",
+    "name": "拉瓜迪亚机场 LGA（地图导航）",
+    "type": "机构",
+    "region": "纽约市",
+    "map_query": "LaGuardia Airport, Queens, NY, USA",
+    "description": "机场整体导航；接送旅客前请通过机场官网确认具体航站楼。",
+    "categories": [
+      "纽约地址",
+      "实用"
+    ],
+    "keywords": [
+      "机场",
+      "接机",
+      "送机",
+      "LGA"
+    ],
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=LaGuardia%20Airport%2C%20Queens%2C%20NY%2C%20USA"
+    },
+    "official_url": "https://www.laguardiaairport.com/",
+    "source": "https://www.laguardiaairport.com/",
+    "sources": [
+      "https://www.laguardiaairport.com/"
+    ],
+    "status": "active",
+    "priority": 449,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "airport-ewr",
+    "name": "纽瓦克国际机场 EWR（地图导航）",
+    "type": "机构",
+    "region": "新泽西",
+    "service_regions": [
+      "纽约市"
+    ],
+    "map_query": "Newark Liberty International Airport, Newark, NJ, USA",
+    "description": "机场整体导航；接送旅客前请通过机场官网确认具体航站楼。",
+    "categories": [
+      "纽约地址",
+      "实用"
+    ],
+    "keywords": [
+      "机场",
+      "接机",
+      "送机",
+      "EWR"
+    ],
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Newark%20Liberty%20International%20Airport%2C%20Newark%2C%20NJ%2C%20USA"
+    },
+    "official_url": "https://www.newarkairport.com/",
+    "source": "https://www.newarkairport.com/",
+    "sources": [
+      "https://www.newarkairport.com/"
+    ],
+    "status": "active",
+    "priority": 450,
+    "updated_at": "2026-12-14"
   }
 ]

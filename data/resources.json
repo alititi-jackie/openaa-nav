@@ -295,7 +295,8 @@
       "购物"
     ],
     "aliases": [],
-    "description": "亚洲超市"
+    "description": "亚洲超市",
+    "brand_id": "hmart"
   },
   {
     "id": "ranch",
@@ -11033,6 +11034,696 @@
     "updated_at": "2026-12-14",
     "address": "156-40 Northern Blvd, Flushing, NY 11354",
     "postal_code": "11354",
-    "official_url": "https://www.hmart.jp/flushing-northern156"
+    "official_url": "https://www.hmart.jp/flushing-northern156",
+    "brand_id": "hmart"
+  },
+  {
+    "id": "nyc-hmart-northern144",
+    "name": "H Mart 法拉盛 Northern 144 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Northern%20144%20%E5%BA%97%20144-74%20Northern%20Blvd%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "144-74 Northern Blvd, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "144-74 Northern Blvd, Flushing, NY 11354"
+    ],
+    "source": "https://www.hmart.jp/flushing-northern144",
+    "sources": [
+      "https://www.hmart.jp/flushing-northern144"
+    ],
+    "official_url": "https://www.hmart.jp/flushing-northern144",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 403,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-hmart-roosevelt",
+    "name": "H Mart 法拉盛 Roosevelt 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Roosevelt%20%E5%BA%97%20142-41%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "142-41 Roosevelt Ave, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "142-41 Roosevelt Ave, Flushing, NY 11354"
+    ],
+    "source": "https://www.hmart.jp/flushing-roosevelt",
+    "sources": [
+      "https://www.hmart.jp/flushing-roosevelt"
+    ],
+    "official_url": "https://www.hmart.jp/flushing-roosevelt",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 404,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-hmart-bayside",
+    "name": "H Mart Bayside 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20Bayside%20%E5%BA%97%2046-40%20Francis%20Lewis%20Blvd%2C%20Bayside%2C%20NY%2011361"
+    },
+    "address": "46-40 Francis Lewis Blvd, Bayside, NY 11361",
+    "postal_code": "11361",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "46-40 Francis Lewis Blvd, Bayside, NY 11361"
+    ],
+    "source": "https://www.hmart.jp/bayside",
+    "sources": [
+      "https://www.hmart.jp/bayside"
+    ],
+    "official_url": "https://www.hmart.jp/bayside",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 405,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-hmart-fortlee",
+    "name": "H Mart Fort Lee 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20Fort%20Lee%20%E5%BA%97%20112%20Linwood%20Plaza%20%23130%2C%20Fort%20Lee%2C%20NJ%2007024"
+    },
+    "address": "112 Linwood Plaza #130, Fort Lee, NJ 07024",
+    "postal_code": "07024",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "112 Linwood Plaza #130, Fort Lee, NJ 07024"
+    ],
+    "source": "https://www.hmart.jp/fortlee",
+    "sources": [
+      "https://www.hmart.jp/fortlee"
+    ],
+    "official_url": "https://www.hmart.jp/fortlee",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 406,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-hmart-ridgefield",
+    "name": "H Mart Ridgefield 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20Ridgefield%20%E5%BA%97%20321%20Broad%20Ave%2C%20Ridgefield%2C%20NJ%2007657"
+    },
+    "address": "321 Broad Ave, Ridgefield, NJ 07657",
+    "postal_code": "07657",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "321 Broad Ave, Ridgefield, NJ 07657"
+    ],
+    "source": "https://www.hmart.jp/ridgefield",
+    "sources": [
+      "https://www.hmart.jp/ridgefield"
+    ],
+    "official_url": "https://www.hmart.jp/ridgefield",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 407,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-jmart-flushing",
+    "name": "J Mart 新世界超市",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=J%20Mart%20%E6%96%B0%E4%B8%96%E7%95%8C%E8%B6%85%E5%B8%82%20136-20%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "136-20 Roosevelt Ave, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "法拉盛新世界商城内亚洲食品超市",
+    "keywords": [
+      "华人超市",
+      "法拉盛",
+      "Jmart",
+      "136-20 Roosevelt Ave, Flushing, NY 11354"
+    ],
+    "source": "https://www.newworldmallnyc.com/j-mart-supermarket",
+    "sources": [
+      "https://www.newworldmallnyc.com/j-mart-supermarket"
+    ],
+    "official_url": "https://www.newworldmallnyc.com/j-mart-supermarket",
+    "status": "active",
+    "priority": 408,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-newworld-foodcourt",
+    "name": "新世界商城美食广场",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E4%B8%96%E7%95%8C%E5%95%86%E5%9F%8E%E7%BE%8E%E9%A3%9F%E5%B9%BF%E5%9C%BA%20136-20%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "136-20 Roosevelt Ave, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "法拉盛亚洲美食广场",
+    "keywords": [
+      "餐饮",
+      "美食广场",
+      "法拉盛",
+      "Food Court",
+      "136-20 Roosevelt Ave, Flushing, NY 11354"
+    ],
+    "source": "https://www.newworldmallnyc.com/food-court",
+    "sources": [
+      "https://www.newworldmallnyc.com/food-court"
+    ],
+    "official_url": "https://www.newworldmallnyc.com/food-court",
+    "status": "active",
+    "priority": 409,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nanxiang-flushing",
+    "name": "南翔小笼包 法拉盛店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E6%B3%95%E6%8B%89%E7%9B%9B%E5%BA%97%2039-16%20Prince%20Street%20%23104%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "39-16 Prince Street #104, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "39-16 Prince Street #104, Flushing, NY 11354"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 410,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nanxiang-koreatown",
+    "name": "南翔小笼包 曼哈顿韩国城店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E6%9B%BC%E5%93%88%E9%A1%BF%E9%9F%A9%E5%9B%BD%E5%9F%8E%E5%BA%97%2024%20W%2033rd%20Street%2C%20New%20York%2C%20NY%2010001"
+    },
+    "address": "24 W 33rd Street, New York, NY 10001",
+    "postal_code": "10001",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "24 W 33rd Street, New York, NY 10001"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 411,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nanxiang-eastvillage",
+    "name": "南翔小笼包 东村店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E4%B8%9C%E6%9D%91%E5%BA%97%2015%20St.%20Marks%20Place%2C%20New%20York%2C%20NY%2010003"
+    },
+    "address": "15 St. Marks Place, New York, NY 10003",
+    "postal_code": "10003",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "15 St. Marks Place, New York, NY 10003"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 412,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ny-nanxiang-westbury",
+    "name": "南翔小笼包 长岛 Westbury 店",
+    "type": "商家",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E9%95%BF%E5%B2%9B%20Westbury%20%E5%BA%97%201500%20Old%20Country%20Road%2C%20Westbury%2C%20NY%2011590"
+    },
+    "address": "1500 Old Country Road, Westbury, NY 11590",
+    "postal_code": "11590",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "1500 Old Country Road, Westbury, NY 11590"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 413,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ny-nanxiang-whiteplains",
+    "name": "南翔小笼包 White Plains 店",
+    "type": "商家",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20White%20Plains%20%E5%BA%97%2027%20Mamaroneck%20Ave%20Ste%202%2C%20White%20Plains%2C%20NY%2010601"
+    },
+    "address": "27 Mamaroneck Ave Ste 2, White Plains, NY 10601",
+    "postal_code": "10601",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "27 Mamaroneck Ave Ste 2, White Plains, NY 10601"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 414,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-nanxiang-americandream",
+    "name": "南翔小笼包 美国梦商场店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E7%BE%8E%E5%9B%BD%E6%A2%A6%E5%95%86%E5%9C%BA%E5%BA%97%201%20American%20Dream%20Way%20A316%2C%20East%20Rutherford%2C%20NJ%2007073"
+    },
+    "address": "1 American Dream Way A316, East Rutherford, NJ 07073",
+    "postal_code": "07073",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "1 American Dream Way A316, East Rutherford, NJ 07073"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 415,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-nanxiang-southplainfield",
+    "name": "南翔小笼包 South Plainfield 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20South%20Plainfield%20%E5%BA%97%204901%20Stelton%20Road%2C%20South%20Plainfield%2C%20NJ%2007080"
+    },
+    "address": "4901 Stelton Road, South Plainfield, NJ 07080",
+    "postal_code": "07080",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "4901 Stelton Road, South Plainfield, NJ 07080"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 416,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-nanxiang-cherryhill",
+    "name": "南翔小笼包 Cherry Hill 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20Cherry%20Hill%20%E5%BA%97%20901%20Haddonfield%20Rd%2C%20Cherry%20Hill%2C%20NJ%2008002"
+    },
+    "address": "901 Haddonfield Rd, Cherry Hill, NJ 08002",
+    "postal_code": "08002",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "901 Haddonfield Rd, Cherry Hill, NJ 08002"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 417,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "pa-nanxiang-kop",
+    "name": "南翔小笼包 King of Prussia 店",
+    "type": "商家",
+    "region": "宾州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20King%20of%20Prussia%20%E5%BA%97%20160%20N%20Gulph%20Rd%20Suite%204220%2C%20King%20of%20Prussia%2C%20PA%2019406"
+    },
+    "address": "160 N Gulph Rd Suite 4220, King of Prussia, PA 19406",
+    "postal_code": "19406",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "160 N Gulph Rd Suite 4220, King of Prussia, PA 19406"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 418,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ct-nanxiang-stamford",
+    "name": "南翔小笼包 Stamford 店",
+    "type": "商家",
+    "region": "康涅狄格州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20Stamford%20%E5%BA%97%20230%20Tresser%20Blvd%20H003%2C%20Stamford%2C%20CT%2006901"
+    },
+    "address": "230 Tresser Blvd H003, Stamford, CT 06901",
+    "postal_code": "06901",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "230 Tresser Blvd H003, Stamford, CT 06901"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 419,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ct-nanxiang-orange",
+    "name": "南翔小笼包 Orange 店",
+    "type": "商家",
+    "region": "康涅狄格州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20Orange%20%E5%BA%97%20348%20Boston%20Post%20Rd%2C%20Orange%2C%20CT%2006477"
+    },
+    "address": "348 Boston Post Rd, Orange, CT 06477",
+    "postal_code": "06477",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "348 Boston Post Rd, Orange, CT 06477"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 420,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-jingfong-chinatown",
+    "name": "金丰酒楼 Jing Fong",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E4%B8%B0%E9%85%92%E6%A5%BC%20Jing%20Fong%20202%20Centre%20Street%2C%20New%20York%2C%20NY%2010013"
+    },
+    "address": "202 Centre Street, New York, NY 10013",
+    "postal_code": "10013",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "曼哈顿华埠粤式点心及餐饮",
+    "keywords": [
+      "华埠",
+      "中餐",
+      "餐厅",
+      "早茶",
+      "点心",
+      "202 Centre Street, New York, NY 10013"
+    ],
+    "source": "https://jingfongny.com/location.html",
+    "sources": [
+      "https://jingfongny.com/location.html"
+    ],
+    "official_url": "https://jingfongny.com/location.html",
+    "status": "active",
+    "priority": 421,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nomwah-chinatown",
+    "name": "南华茶室 Nom Wah Tea Parlor",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E5%8D%8E%E8%8C%B6%E5%AE%A4%20Nom%20Wah%20Tea%20Parlor%2013%20Doyers%20St%2C%20New%20York%2C%20NY%2010013"
+    },
+    "address": "13 Doyers St, New York, NY 10013",
+    "postal_code": "10013",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "曼哈顿华埠中式点心餐厅",
+    "keywords": [
+      "华埠",
+      "中餐",
+      "餐厅",
+      "早茶",
+      "点心",
+      "13 Doyers St, New York, NY 10013"
+    ],
+    "source": "https://www.nomwah.com/chinatown",
+    "sources": [
+      "https://www.nomwah.com/chinatown"
+    ],
+    "official_url": "https://www.nomwah.com/chinatown",
+    "status": "active",
+    "priority": 422,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-eastharbor",
+    "name": "East Harbor Seafood Palace 东海海鲜酒家",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=East%20Harbor%20Seafood%20Palace%20%E4%B8%9C%E6%B5%B7%E6%B5%B7%E9%B2%9C%E9%85%92%E5%AE%B6%20714%2065th%20St%2C%20Brooklyn%2C%20NY%2011220"
+    },
+    "address": "714 65th St, Brooklyn, NY 11220",
+    "postal_code": "11220",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "布鲁克林日落公园粤式点心及海鲜餐厅",
+    "keywords": [
+      "布鲁克林",
+      "八大道",
+      "中餐",
+      "餐厅",
+      "点心",
+      "714 65th St, Brooklyn, NY 11220"
+    ],
+    "source": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/east-harbor-seafood-palace",
+    "sources": [
+      "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/east-harbor-seafood-palace"
+    ],
+    "status": "active",
+    "priority": 423,
+    "updated_at": "2026-12-14"
   }
 ]

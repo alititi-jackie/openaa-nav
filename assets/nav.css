@@ -28,3 +28,8 @@
 @media(min-width:768px){.nav-main .oa-chips-scroll,.nav-main .oa-chips-bar,.oa-sitenav-in,.nav-website-stack .oa-subnav-in{flex-wrap:wrap;overflow-x:visible;overflow-y:visible}.oa-sitenav-in{box-sizing:border-box}}
 
 .nav-search .nav-clear-search{background:transparent;color:var(--oa-muted);padding:0;width:32px;font-size:22px;font-weight:400}.nav-search .nav-clear-search:hover{background:var(--oa-hover);color:var(--oa-text)}.nav-search input::-webkit-search-cancel-button{display:none}
+
+/* Nav-only layout: short pages fill the viewport; reserve space beside floating controls on narrow screens. */
+html.oa-layout body{display:flex;flex-direction:column}.nav-main{flex:1 0 auto}.oa-footer{flex-shrink:0}
+@media(min-width:1200px){.oa-floating-navigation{right:max(12px,calc((100vw - var(--oa-page))/2 - 56px))}}
+@media(max-width:1199px){.nav-main{padding-bottom:120px}.oa-footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}

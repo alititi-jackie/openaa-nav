@@ -295,7 +295,8 @@
       "购物"
     ],
     "aliases": [],
-    "description": "亚洲超市"
+    "description": "亚洲超市",
+    "brand_id": "hmart"
   },
   {
     "id": "ranch",
@@ -646,7 +647,9 @@
     "source": "https://www.mta.info/",
     "updated_at": "2026-12-13",
     "categories": [
-      "政府办事"
+      "政府办事",
+      "生活服务",
+      "交通出行"
     ],
     "sources": [
       "https://www.mta.info/"
@@ -8532,29 +8535,6 @@
     ]
   },
   {
-    "name": "纽约景点地址",
-    "description": "纽约及周边华人常去景点 · 地址 · 导航",
-    "type": "工具",
-    "region": "全国",
-    "links": {
-      "web": "https://tools.openaa.com/usa/nyc-attractions/"
-    },
-    "categories": [
-      "热门"
-    ],
-    "keywords": [
-      "热门"
-    ],
-    "source": "https://openaa.com/navigation",
-    "id": "main-纽约景点地址",
-    "status": "active",
-    "priority": 300,
-    "updated_at": "2026-12-13",
-    "sources": [
-      "https://openaa.com/navigation"
-    ]
-  },
-  {
     "name": "手机靓号",
     "description": "美国手机靓号查询",
     "type": "工具",
@@ -10211,7 +10191,7 @@
     "links": {
       "web": "https://openaa.com/profile/ledger"
     },
-    "description": "记录日常收入与支出（按目标站要求登录）",
+    "description": "记录日常收入与支出",
     "priority": 19.3,
     "categories": [
       "工具",
@@ -10415,5 +10395,1335 @@
     "official_verified": true,
     "official_verified_at": "2026-12-14",
     "official_source": "https://www.nps.gov/stli/planyourvisit/basicinfo.htm"
+  },
+  {
+    "id": "shop-aldi",
+    "name": "ALDI 超市",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.aldi.us/"
+    },
+    "categories": [
+      "购物",
+      "超市食品"
+    ],
+    "description": "美国折扣食品超市",
+    "keywords": [
+      "超市",
+      "食品"
+    ],
+    "source": "https://www.aldi.us/",
+    "sources": [
+      "https://www.aldi.us/"
+    ],
+    "status": "active",
+    "priority": 380,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "shop-traderjoes",
+    "name": "Trader Joe’s 超市",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.traderjoes.com/home"
+    },
+    "categories": [
+      "购物",
+      "超市食品"
+    ],
+    "description": "食品及自有品牌商品",
+    "keywords": [
+      "超市",
+      "食品",
+      "缺德舅"
+    ],
+    "source": "https://www.traderjoes.com/home",
+    "sources": [
+      "https://www.traderjoes.com/home"
+    ],
+    "status": "active",
+    "priority": 381,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "shop-shoprite",
+    "name": "ShopRite 超市",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.shoprite.com/"
+    },
+    "categories": [
+      "购物",
+      "超市食品"
+    ],
+    "description": "纽约及周边常见食品超市",
+    "keywords": [
+      "超市",
+      "食品"
+    ],
+    "source": "https://www.shoprite.com/",
+    "sources": [
+      "https://www.shoprite.com/"
+    ],
+    "status": "active",
+    "priority": 382,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "telecom-xfinity",
+    "name": "Xfinity",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.xfinity.com/"
+    },
+    "categories": [
+      "通讯",
+      "家庭宽带"
+    ],
+    "description": "家庭宽带及通讯服务",
+    "keywords": [
+      "宽带",
+      "网络",
+      "Internet",
+      "WiFi"
+    ],
+    "source": "https://www.xfinity.com/",
+    "sources": [
+      "https://www.xfinity.com/"
+    ],
+    "status": "active",
+    "priority": 383,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "telecom-spectrum",
+    "name": "Spectrum",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.spectrum.com/"
+    },
+    "categories": [
+      "通讯",
+      "家庭宽带"
+    ],
+    "description": "家庭宽带及通讯服务",
+    "keywords": [
+      "宽带",
+      "网络",
+      "Internet",
+      "WiFi"
+    ],
+    "source": "https://www.spectrum.com/",
+    "sources": [
+      "https://www.spectrum.com/"
+    ],
+    "status": "active",
+    "priority": 384,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "telecom-optimum",
+    "name": "Optimum",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.optimum.com/"
+    },
+    "categories": [
+      "通讯",
+      "家庭宽带"
+    ],
+    "description": "家庭宽带及通讯服务",
+    "keywords": [
+      "宽带",
+      "网络",
+      "Internet",
+      "WiFi"
+    ],
+    "source": "https://www.optimum.com/",
+    "sources": [
+      "https://www.optimum.com/"
+    ],
+    "status": "active",
+    "priority": 385,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "transport-jfk",
+    "name": "肯尼迪国际机场 JFK",
+    "type": "网站",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.jfkairport.com/"
+    },
+    "categories": [
+      "生活服务",
+      "交通出行"
+    ],
+    "description": "官方交通、出行及服务信息",
+    "keywords": [
+      "机场",
+      "航班",
+      "肯尼迪"
+    ],
+    "source": "https://www.jfkairport.com/",
+    "sources": [
+      "https://www.jfkairport.com/"
+    ],
+    "status": "active",
+    "priority": 386,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "transport-lga",
+    "name": "拉瓜迪亚机场 LGA",
+    "type": "网站",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.laguardiaairport.com/"
+    },
+    "categories": [
+      "生活服务",
+      "交通出行"
+    ],
+    "description": "官方交通、出行及服务信息",
+    "keywords": [
+      "机场",
+      "航班",
+      "拉瓜迪亚"
+    ],
+    "source": "https://www.laguardiaairport.com/",
+    "sources": [
+      "https://www.laguardiaairport.com/"
+    ],
+    "status": "active",
+    "priority": 387,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "transport-ewr",
+    "name": "纽瓦克国际机场 EWR",
+    "type": "网站",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.newarkairport.com/"
+    },
+    "categories": [
+      "生活服务",
+      "交通出行"
+    ],
+    "description": "官方交通、出行及服务信息",
+    "keywords": [
+      "机场",
+      "航班",
+      "纽瓦克"
+    ],
+    "source": "https://www.newarkairport.com/",
+    "sources": [
+      "https://www.newarkairport.com/"
+    ],
+    "status": "active",
+    "priority": 388,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "transport-path",
+    "name": "PATH 纽约新泽西跨河铁路",
+    "type": "网站",
+    "region": "全国",
+    "links": {
+      "web": "https://www.panynj.gov/path/en/index.html"
+    },
+    "categories": [
+      "生活服务",
+      "交通出行"
+    ],
+    "description": "官方交通、出行及服务信息",
+    "keywords": [
+      "交通",
+      "铁路",
+      "纽约",
+      "新泽西"
+    ],
+    "source": "https://www.panynj.gov/path/en/index.html",
+    "sources": [
+      "https://www.panynj.gov/path/en/index.html"
+    ],
+    "status": "active",
+    "priority": 389,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "transport-lirr",
+    "name": "长岛铁路 LIRR",
+    "type": "网站",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.mta.info/agency/long-island-rail-road"
+    },
+    "categories": [
+      "生活服务",
+      "交通出行"
+    ],
+    "description": "官方交通、出行及服务信息",
+    "keywords": [
+      "交通",
+      "铁路",
+      "火车",
+      "长岛"
+    ],
+    "source": "https://www.mta.info/agency/long-island-rail-road",
+    "sources": [
+      "https://www.mta.info/agency/long-island-rail-road"
+    ],
+    "status": "active",
+    "priority": 390,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "transport-njtransit",
+    "name": "NJ TRANSIT 新泽西公共交通",
+    "type": "网站",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.njtransit.com/"
+    },
+    "categories": [
+      "生活服务",
+      "交通出行"
+    ],
+    "description": "官方交通、出行及服务信息",
+    "keywords": [
+      "交通",
+      "铁路",
+      "巴士",
+      "新泽西"
+    ],
+    "source": "https://www.njtransit.com/",
+    "sources": [
+      "https://www.njtransit.com/"
+    ],
+    "status": "active",
+    "priority": 391,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "gov-nyc311",
+    "name": "纽约市 NYC311",
+    "type": "机构",
+    "region": "纽约市",
+    "links": {
+      "web": "https://portal.311.nyc.gov/about-nyc-311/"
+    },
+    "categories": [
+      "政府办事",
+      "公共服务"
+    ],
+    "description": "纽约市非紧急政府服务及投诉咨询",
+    "keywords": [
+      "311",
+      "纽约",
+      "市政",
+      "投诉"
+    ],
+    "source": "https://portal.311.nyc.gov/about-nyc-311/",
+    "sources": [
+      "https://portal.311.nyc.gov/about-nyc-311/"
+    ],
+    "status": "active",
+    "priority": 392,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "gov-nyc-parking",
+    "name": "纽约停车罚单查询及缴费",
+    "type": "机构",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.nyc.gov/site/finance/vehicles/services.page"
+    },
+    "categories": [
+      "政府办事",
+      "公共服务"
+    ],
+    "description": "纽约市财政局官方停车与摄像头罚单办理入口",
+    "keywords": [
+      "停车",
+      "罚单",
+      "缴费",
+      "parking ticket"
+    ],
+    "source": "https://www.nyc.gov/site/finance/vehicles/services.page",
+    "sources": [
+      "https://www.nyc.gov/site/finance/vehicles/services.page"
+    ],
+    "status": "active",
+    "priority": 393,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "apps-mta-traintime",
+    "name": "MTA TrainTime 长岛及北方铁路",
+    "type": "APP",
+    "region": "纽约州",
+    "links": {
+      "ios": "https://apps.apple.com/us/app/mta-traintime/id1104885987",
+      "android": "https://play.google.com/store/apps/details?id=com.mta.mobileapp"
+    },
+    "categories": [
+      "常用APP",
+      "地图出行"
+    ],
+    "description": "长岛铁路和 Metro-North 查车、购票",
+    "keywords": [
+      "铁路",
+      "火车",
+      "LIRR",
+      "Metro-North"
+    ],
+    "source": "https://apps.apple.com/us/app/mta-traintime/id1104885987",
+    "sources": [
+      "https://apps.apple.com/us/app/mta-traintime/id1104885987"
+    ],
+    "status": "active",
+    "priority": 394,
+    "updated_at": "2026-12-14",
+    "official_url": "https://apps.apple.com/us/app/mta-traintime/id1104885987"
+  },
+  {
+    "id": "apps-nyc311",
+    "name": "NYC311 纽约市服务",
+    "type": "APP",
+    "region": "纽约市",
+    "links": {
+      "ios": "https://apps.apple.com/us/app/nyc-311/id324897619",
+      "android": "https://play.google.com/store/apps/details?id=gov.nyc.doitt.ThreeOneOne"
+    },
+    "categories": [
+      "常用APP",
+      "生活服务"
+    ],
+    "description": "纽约市非紧急政府服务",
+    "keywords": [
+      "311",
+      "纽约",
+      "市政"
+    ],
+    "source": "https://portal.311.nyc.gov/article/?kanumber=ka-01025",
+    "sources": [
+      "https://portal.311.nyc.gov/article/?kanumber=ka-01025"
+    ],
+    "status": "active",
+    "priority": 395,
+    "updated_at": "2026-12-14",
+    "official_url": "https://portal.311.nyc.gov/article/?kanumber=ka-01025"
+  },
+  {
+    "id": "apps-njtransit",
+    "name": "NJ TRANSIT 新泽西交通",
+    "type": "APP",
+    "region": "新泽西",
+    "links": {
+      "ios": "https://apps.apple.com/us/app/nj-transit/id589549928",
+      "android": "https://play.google.com/store/apps/details?id=com.njtransit.njtapp"
+    },
+    "categories": [
+      "常用APP",
+      "地图出行"
+    ],
+    "description": "新泽西公交、铁路出行及购票",
+    "keywords": [
+      "交通",
+      "巴士",
+      "火车"
+    ],
+    "source": "https://www.njtransit.com/app",
+    "sources": [
+      "https://www.njtransit.com/app"
+    ],
+    "status": "active",
+    "priority": 396,
+    "updated_at": "2026-12-14",
+    "official_url": "https://www.njtransit.com/app"
+  },
+  {
+    "id": "nyc-costco-queens",
+    "name": "Costco 好市多 长岛市店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=3250%20Vernon%20Blvd%2C%20Long%20Island%20City%2C%20NY%2011106"
+    },
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "购物",
+      "3250 Vernon Blvd, Long Island City, NY 11106"
+    ],
+    "source": "https://www.costco.com/w/-/ny/queens-long-island-city/243",
+    "sources": [
+      "https://www.costco.com/w/-/ny/queens-long-island-city/243"
+    ],
+    "status": "active",
+    "priority": 397,
+    "updated_at": "2026-12-14",
+    "address": "3250 Vernon Blvd, Long Island City, NY 11106",
+    "postal_code": "11106",
+    "official_url": "https://www.costco.com/w/-/ny/queens-long-island-city/243",
+    "brand_id": "costco"
+  },
+  {
+    "id": "nyc-costco-regopark",
+    "name": "Costco 好市多 Rego Park 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=6135%20Junction%20Blvd%2C%20Rego%20Park%2C%20NY%2011374"
+    },
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "购物",
+      "6135 Junction Blvd, Rego Park, NY 11374"
+    ],
+    "source": "https://www.costco.com/w/-/NY/rego-park/1070",
+    "sources": [
+      "https://www.costco.com/w/-/NY/rego-park/1070"
+    ],
+    "status": "active",
+    "priority": 398,
+    "updated_at": "2026-12-14",
+    "address": "6135 Junction Blvd, Rego Park, NY 11374",
+    "postal_code": "11374",
+    "official_url": "https://www.costco.com/w/-/NY/rego-park/1070",
+    "brand_id": "costco"
+  },
+  {
+    "id": "nyc-costco-manhattan",
+    "name": "Costco 好市多 曼哈顿店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=517%20E%20117th%20St%2C%20New%20York%2C%20NY%2010035"
+    },
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "购物",
+      "517 E 117th St, New York, NY 10035"
+    ],
+    "source": "https://www.costco.com/w/-/NY/new-york/1062",
+    "sources": [
+      "https://www.costco.com/w/-/NY/new-york/1062"
+    ],
+    "status": "active",
+    "priority": 399,
+    "updated_at": "2026-12-14",
+    "address": "517 E 117th St, New York, NY 10035",
+    "postal_code": "10035",
+    "official_url": "https://www.costco.com/w/-/NY/new-york/1062",
+    "brand_id": "costco"
+  },
+  {
+    "id": "nyc-costco-statenisland",
+    "name": "Costco 好市多 史坦顿岛店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=2975%20Richmond%20Ave%2C%20Staten%20Island%2C%20NY%2010314"
+    },
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "购物",
+      "2975 Richmond Ave, Staten Island, NY 10314"
+    ],
+    "source": "https://www.costco.com/w/-/ny/staten-island/316",
+    "sources": [
+      "https://www.costco.com/w/-/ny/staten-island/316"
+    ],
+    "status": "active",
+    "priority": 400,
+    "updated_at": "2026-12-14",
+    "address": "2975 Richmond Ave, Staten Island, NY 10314",
+    "postal_code": "10314",
+    "official_url": "https://www.costco.com/w/-/ny/staten-island/316",
+    "brand_id": "costco"
+  },
+  {
+    "id": "ny-costco-lawrence",
+    "name": "Costco 好市多 Lawrence 店",
+    "type": "商家",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=605%20Rockaway%20Tpke%2C%20Lawrence%2C%20NY%2011559"
+    },
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "购物",
+      "605 Rockaway Tpke, Lawrence, NY 11559"
+    ],
+    "source": "https://www.costco.com/mobile/warehouse-locations/lawrence-ny-310.html",
+    "sources": [
+      "https://www.costco.com/mobile/warehouse-locations/lawrence-ny-310.html"
+    ],
+    "status": "active",
+    "priority": 401,
+    "updated_at": "2026-12-14",
+    "address": "605 Rockaway Tpke, Lawrence, NY 11559",
+    "postal_code": "11559",
+    "official_url": "https://www.costco.com/mobile/warehouse-locations/lawrence-ny-310.html",
+    "brand_id": "costco"
+  },
+  {
+    "id": "nyc-hmart-northern156",
+    "name": "H Mart 法拉盛 Northern 156 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=156-40%20Northern%20Blvd%2C%20Flushing%2C%20NY%2011354"
+    },
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "购物",
+      "156-40 Northern Blvd, Flushing, NY 11354"
+    ],
+    "source": "https://www.hmart.jp/flushing-northern156",
+    "sources": [
+      "https://www.hmart.jp/flushing-northern156"
+    ],
+    "status": "active",
+    "priority": 402,
+    "updated_at": "2026-12-14",
+    "address": "156-40 Northern Blvd, Flushing, NY 11354",
+    "postal_code": "11354",
+    "official_url": "https://www.hmart.jp/flushing-northern156",
+    "brand_id": "hmart"
+  },
+  {
+    "id": "nyc-hmart-northern144",
+    "name": "H Mart 法拉盛 Northern 144 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Northern%20144%20%E5%BA%97%20144-74%20Northern%20Blvd%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "144-74 Northern Blvd, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "144-74 Northern Blvd, Flushing, NY 11354"
+    ],
+    "source": "https://www.hmart.jp/flushing-northern144",
+    "sources": [
+      "https://www.hmart.jp/flushing-northern144"
+    ],
+    "official_url": "https://www.hmart.jp/flushing-northern144",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 403,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-hmart-roosevelt",
+    "name": "H Mart 法拉盛 Roosevelt 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Roosevelt%20%E5%BA%97%20142-41%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "142-41 Roosevelt Ave, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "142-41 Roosevelt Ave, Flushing, NY 11354"
+    ],
+    "source": "https://www.hmart.jp/flushing-roosevelt",
+    "sources": [
+      "https://www.hmart.jp/flushing-roosevelt"
+    ],
+    "official_url": "https://www.hmart.jp/flushing-roosevelt",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 404,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-hmart-bayside",
+    "name": "H Mart Bayside 店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20Bayside%20%E5%BA%97%2046-40%20Francis%20Lewis%20Blvd%2C%20Bayside%2C%20NY%2011361"
+    },
+    "address": "46-40 Francis Lewis Blvd, Bayside, NY 11361",
+    "postal_code": "11361",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "46-40 Francis Lewis Blvd, Bayside, NY 11361"
+    ],
+    "source": "https://www.hmart.jp/bayside",
+    "sources": [
+      "https://www.hmart.jp/bayside"
+    ],
+    "official_url": "https://www.hmart.jp/bayside",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 405,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-hmart-fortlee",
+    "name": "H Mart Fort Lee 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20Fort%20Lee%20%E5%BA%97%20112%20Linwood%20Plaza%20%23130%2C%20Fort%20Lee%2C%20NJ%2007024"
+    },
+    "address": "112 Linwood Plaza #130, Fort Lee, NJ 07024",
+    "postal_code": "07024",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "112 Linwood Plaza #130, Fort Lee, NJ 07024"
+    ],
+    "source": "https://www.hmart.jp/fortlee",
+    "sources": [
+      "https://www.hmart.jp/fortlee"
+    ],
+    "official_url": "https://www.hmart.jp/fortlee",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 406,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-hmart-ridgefield",
+    "name": "H Mart Ridgefield 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=H%20Mart%20Ridgefield%20%E5%BA%97%20321%20Broad%20Ave%2C%20Ridgefield%2C%20NJ%2007657"
+    },
+    "address": "321 Broad Ave, Ridgefield, NJ 07657",
+    "postal_code": "07657",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "亚洲食品及日常用品超市",
+    "keywords": [
+      "超市",
+      "亚洲食品",
+      "H Mart",
+      "韩亚龙",
+      "321 Broad Ave, Ridgefield, NJ 07657"
+    ],
+    "source": "https://www.hmart.jp/ridgefield",
+    "sources": [
+      "https://www.hmart.jp/ridgefield"
+    ],
+    "official_url": "https://www.hmart.jp/ridgefield",
+    "brand_id": "hmart",
+    "status": "active",
+    "priority": 407,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-jmart-flushing",
+    "name": "J Mart 新世界超市",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=J%20Mart%20%E6%96%B0%E4%B8%96%E7%95%8C%E8%B6%85%E5%B8%82%20136-20%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "136-20 Roosevelt Ave, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "购物",
+      "超市"
+    ],
+    "description": "法拉盛新世界商城内亚洲食品超市",
+    "keywords": [
+      "华人超市",
+      "法拉盛",
+      "Jmart",
+      "136-20 Roosevelt Ave, Flushing, NY 11354"
+    ],
+    "source": "https://www.newworldmallnyc.com/j-mart-supermarket",
+    "sources": [
+      "https://www.newworldmallnyc.com/j-mart-supermarket"
+    ],
+    "official_url": "https://www.newworldmallnyc.com/j-mart-supermarket",
+    "status": "active",
+    "priority": 408,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-newworld-foodcourt",
+    "name": "新世界商城美食广场",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E4%B8%96%E7%95%8C%E5%95%86%E5%9F%8E%E7%BE%8E%E9%A3%9F%E5%B9%BF%E5%9C%BA%20136-20%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "136-20 Roosevelt Ave, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "法拉盛亚洲美食广场",
+    "keywords": [
+      "餐饮",
+      "美食广场",
+      "法拉盛",
+      "Food Court",
+      "136-20 Roosevelt Ave, Flushing, NY 11354"
+    ],
+    "source": "https://www.newworldmallnyc.com/food-court",
+    "sources": [
+      "https://www.newworldmallnyc.com/food-court"
+    ],
+    "official_url": "https://www.newworldmallnyc.com/food-court",
+    "status": "active",
+    "priority": 409,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nanxiang-flushing",
+    "name": "南翔小笼包 法拉盛店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E6%B3%95%E6%8B%89%E7%9B%9B%E5%BA%97%2039-16%20Prince%20Street%20%23104%2C%20Flushing%2C%20NY%2011354"
+    },
+    "address": "39-16 Prince Street #104, Flushing, NY 11354",
+    "postal_code": "11354",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "39-16 Prince Street #104, Flushing, NY 11354"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 410,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nanxiang-koreatown",
+    "name": "南翔小笼包 曼哈顿韩国城店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E6%9B%BC%E5%93%88%E9%A1%BF%E9%9F%A9%E5%9B%BD%E5%9F%8E%E5%BA%97%2024%20W%2033rd%20Street%2C%20New%20York%2C%20NY%2010001"
+    },
+    "address": "24 W 33rd Street, New York, NY 10001",
+    "postal_code": "10001",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "24 W 33rd Street, New York, NY 10001"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 411,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nanxiang-eastvillage",
+    "name": "南翔小笼包 东村店",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E4%B8%9C%E6%9D%91%E5%BA%97%2015%20St.%20Marks%20Place%2C%20New%20York%2C%20NY%2010003"
+    },
+    "address": "15 St. Marks Place, New York, NY 10003",
+    "postal_code": "10003",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "15 St. Marks Place, New York, NY 10003"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 412,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ny-nanxiang-westbury",
+    "name": "南翔小笼包 长岛 Westbury 店",
+    "type": "商家",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E9%95%BF%E5%B2%9B%20Westbury%20%E5%BA%97%201500%20Old%20Country%20Road%2C%20Westbury%2C%20NY%2011590"
+    },
+    "address": "1500 Old Country Road, Westbury, NY 11590",
+    "postal_code": "11590",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "1500 Old Country Road, Westbury, NY 11590"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 413,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ny-nanxiang-whiteplains",
+    "name": "南翔小笼包 White Plains 店",
+    "type": "商家",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20White%20Plains%20%E5%BA%97%2027%20Mamaroneck%20Ave%20Ste%202%2C%20White%20Plains%2C%20NY%2010601"
+    },
+    "address": "27 Mamaroneck Ave Ste 2, White Plains, NY 10601",
+    "postal_code": "10601",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "27 Mamaroneck Ave Ste 2, White Plains, NY 10601"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 414,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-nanxiang-americandream",
+    "name": "南翔小笼包 美国梦商场店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20%E7%BE%8E%E5%9B%BD%E6%A2%A6%E5%95%86%E5%9C%BA%E5%BA%97%201%20American%20Dream%20Way%20A316%2C%20East%20Rutherford%2C%20NJ%2007073"
+    },
+    "address": "1 American Dream Way A316, East Rutherford, NJ 07073",
+    "postal_code": "07073",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "1 American Dream Way A316, East Rutherford, NJ 07073"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 415,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-nanxiang-southplainfield",
+    "name": "南翔小笼包 South Plainfield 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20South%20Plainfield%20%E5%BA%97%204901%20Stelton%20Road%2C%20South%20Plainfield%2C%20NJ%2007080"
+    },
+    "address": "4901 Stelton Road, South Plainfield, NJ 07080",
+    "postal_code": "07080",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "4901 Stelton Road, South Plainfield, NJ 07080"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 416,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nj-nanxiang-cherryhill",
+    "name": "南翔小笼包 Cherry Hill 店",
+    "type": "商家",
+    "region": "新泽西",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20Cherry%20Hill%20%E5%BA%97%20901%20Haddonfield%20Rd%2C%20Cherry%20Hill%2C%20NJ%2008002"
+    },
+    "address": "901 Haddonfield Rd, Cherry Hill, NJ 08002",
+    "postal_code": "08002",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "901 Haddonfield Rd, Cherry Hill, NJ 08002"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 417,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "pa-nanxiang-kop",
+    "name": "南翔小笼包 King of Prussia 店",
+    "type": "商家",
+    "region": "宾州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20King%20of%20Prussia%20%E5%BA%97%20160%20N%20Gulph%20Rd%20Suite%204220%2C%20King%20of%20Prussia%2C%20PA%2019406"
+    },
+    "address": "160 N Gulph Rd Suite 4220, King of Prussia, PA 19406",
+    "postal_code": "19406",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "160 N Gulph Rd Suite 4220, King of Prussia, PA 19406"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 418,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ct-nanxiang-stamford",
+    "name": "南翔小笼包 Stamford 店",
+    "type": "商家",
+    "region": "康涅狄格州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20Stamford%20%E5%BA%97%20230%20Tresser%20Blvd%20H003%2C%20Stamford%2C%20CT%2006901"
+    },
+    "address": "230 Tresser Blvd H003, Stamford, CT 06901",
+    "postal_code": "06901",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "230 Tresser Blvd H003, Stamford, CT 06901"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 419,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "ct-nanxiang-orange",
+    "name": "南翔小笼包 Orange 店",
+    "type": "商家",
+    "region": "康涅狄格州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%BF%94%E5%B0%8F%E7%AC%BC%E5%8C%85%20Orange%20%E5%BA%97%20348%20Boston%20Post%20Rd%2C%20Orange%2C%20CT%2006477"
+    },
+    "address": "348 Boston Post Rd, Orange, CT 06477",
+    "postal_code": "06477",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "中式小笼包及江南餐饮",
+    "keywords": [
+      "餐厅",
+      "餐饮",
+      "小笼包",
+      "Nan Xiang",
+      "348 Boston Post Rd, Orange, CT 06477"
+    ],
+    "source": "https://nanxiangxiaolongbao.com/locations/",
+    "sources": [
+      "https://nanxiangxiaolongbao.com/locations/"
+    ],
+    "official_url": "https://nanxiangxiaolongbao.com/locations/",
+    "brand_id": "nanxiang",
+    "status": "active",
+    "priority": 420,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-jingfong-chinatown",
+    "name": "金丰酒楼 Jing Fong",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E4%B8%B0%E9%85%92%E6%A5%BC%20Jing%20Fong%20202%20Centre%20Street%2C%20New%20York%2C%20NY%2010013"
+    },
+    "address": "202 Centre Street, New York, NY 10013",
+    "postal_code": "10013",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "曼哈顿华埠粤式点心及餐饮",
+    "keywords": [
+      "华埠",
+      "中餐",
+      "餐厅",
+      "早茶",
+      "点心",
+      "202 Centre Street, New York, NY 10013"
+    ],
+    "source": "https://jingfongny.com/location.html",
+    "sources": [
+      "https://jingfongny.com/location.html"
+    ],
+    "official_url": "https://jingfongny.com/location.html",
+    "status": "active",
+    "priority": 421,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-nomwah-chinatown",
+    "name": "南华茶室 Nom Wah Tea Parlor",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E5%8D%8E%E8%8C%B6%E5%AE%A4%20Nom%20Wah%20Tea%20Parlor%2013%20Doyers%20St%2C%20New%20York%2C%20NY%2010013"
+    },
+    "address": "13 Doyers St, New York, NY 10013",
+    "postal_code": "10013",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "曼哈顿华埠中式点心餐厅",
+    "keywords": [
+      "华埠",
+      "中餐",
+      "餐厅",
+      "早茶",
+      "点心",
+      "13 Doyers St, New York, NY 10013"
+    ],
+    "source": "https://www.nomwah.com/chinatown",
+    "sources": [
+      "https://www.nomwah.com/chinatown"
+    ],
+    "official_url": "https://www.nomwah.com/chinatown",
+    "status": "active",
+    "priority": 422,
+    "updated_at": "2026-12-14"
+  },
+  {
+    "id": "nyc-eastharbor",
+    "name": "East Harbor Seafood Palace 东海海鲜酒家",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=East%20Harbor%20Seafood%20Palace%20%E4%B8%9C%E6%B5%B7%E6%B5%B7%E9%B2%9C%E9%85%92%E5%AE%B6%20714%2065th%20St%2C%20Brooklyn%2C%20NY%2011220"
+    },
+    "address": "714 65th St, Brooklyn, NY 11220",
+    "postal_code": "11220",
+    "categories": [
+      "纽约地址",
+      "实用",
+      "餐饮"
+    ],
+    "description": "布鲁克林日落公园粤式点心及海鲜餐厅",
+    "keywords": [
+      "布鲁克林",
+      "八大道",
+      "中餐",
+      "餐厅",
+      "点心",
+      "714 65th St, Brooklyn, NY 11220"
+    ],
+    "source": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/east-harbor-seafood-palace",
+    "sources": [
+      "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/east-harbor-seafood-palace"
+    ],
+    "status": "active",
+    "priority": 423,
+    "updated_at": "2026-12-14"
   }
 ]

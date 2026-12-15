@@ -49,3 +49,5 @@ test('QA-002 abbreviation boundaries and phonetic concept isolation',()=>{
  assert.ok(all('银行金融').some(r=>r.id==='bank-fidelity'));
  assert.ok(all('投资').some(r=>r.id==='bank-fidelity'));
 });
+
+test('dictionary pinyin concepts use same scope as Chinese and initials',()=>{const ids=q=>all(q).map(r=>r.id).sort();for(const q of ['yinhang','yh','銀行'])assert.deepEqual(ids(q),ids('银行'),q);assert.deepEqual(ids('jiazhao'),ids('驾照'));assert.ok(all('weixin').some(r=>r.id==='wechat'));});

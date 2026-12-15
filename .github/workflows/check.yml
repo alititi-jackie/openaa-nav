@@ -1,4 +1,4 @@
-name: Nav build and Kit checks
+name: Nav build and shared UI checks
 on:
   push:
   pull_request:
@@ -13,6 +13,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --ignore-scripts --no-audit --no-fund
-      - run: npm run check:kit
+      - run: npm run sync
+      - run: npm run check:ui
       - run: npm run build
       - run: npm run check

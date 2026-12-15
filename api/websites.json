@@ -6689,6 +6689,33 @@
       "status": "active",
       "priority": 441,
       "updated_at": "2026-12-14"
+    },
+    {
+      "id": "government-uscis-office-locator",
+      "name": "移民局 USCIS 办事处查询",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.uscis.gov/about-us/find-uscis-office"
+      },
+      "categories": [
+        "生活服务",
+        "政府机构"
+      ],
+      "description": "官方办事及查询入口；前往实体办事处前确认预约通知及地址。",
+      "keywords": [
+        "移民局",
+        "USCIS",
+        "预约",
+        "办事处"
+      ],
+      "source": "https://www.uscis.gov/about-us/find-uscis-office",
+      "sources": [
+        "https://www.uscis.gov/about-us/find-uscis-office"
+      ],
+      "status": "active",
+      "priority": 447,
+      "updated_at": "2026-12-14"
     }
   ]
 }

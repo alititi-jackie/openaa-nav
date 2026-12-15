@@ -12339,6 +12339,151 @@
       "status": "active",
       "priority": 443,
       "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-ssa-card-brooklyn",
+      "name": "布鲁克林社会安全卡中心 SSA",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=154%20Pierrepont%20Street%2C%20Brooklyn%2C%20NY%2011201"
+      },
+      "address": "154 Pierrepont Street, Brooklyn, NY 11201",
+      "postal_code": "11201",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "description": "社会安全卡业务；六楼，前往前请通过 SSA 确认预约及服务范围。",
+      "aliases": [
+        "SSN",
+        "社安卡",
+        "社会安全局",
+        "Social Security Card Center"
+      ],
+      "keywords": [
+        "实用",
+        "SSN",
+        "社安卡",
+        "社会安全局",
+        "Social Security Card Center",
+        "154 Pierrepont Street, Brooklyn, NY 11201"
+      ],
+      "source": "https://www.ssa.gov/ny/services-fo.htm",
+      "sources": [
+        "https://www.ssa.gov/ny/services-fo.htm"
+      ],
+      "official_url": "https://www.ssa.gov/ny/services-fo.htm",
+      "status": "active",
+      "priority": 444,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-cbwchc-canal",
+      "name": "王嘉廉社区医疗中心（曼哈顿 Canal Street）",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=268%20Canal%20Street%2C%20New%20York%2C%20NY%2010013"
+      },
+      "address": "268 Canal Street, New York, NY 10013",
+      "postal_code": "10013",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "description": "社区医疗服务；就诊前请确认科室及预约。",
+      "aliases": [
+        "王嘉廉",
+        "Charles B. Wang",
+        "诊所",
+        "社区医疗",
+        "Chinatown"
+      ],
+      "keywords": [
+        "实用",
+        "王嘉廉",
+        "Charles B. Wang",
+        "诊所",
+        "社区医疗",
+        "Chinatown",
+        "268 Canal Street, New York, NY 10013"
+      ],
+      "source": "https://www.cbwchc.org/locations/268-canal",
+      "sources": [
+        "https://www.cbwchc.org/locations/268-canal"
+      ],
+      "official_url": "https://www.cbwchc.org/locations/268-canal",
+      "status": "active",
+      "priority": 445,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-cbwchc-flushing40",
+      "name": "王嘉廉社区医疗中心（法拉盛 40th Road）",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=131-72%2040th%20Road%2C%20Flushing%2C%20NY%2011354"
+      },
+      "address": "131-72 40th Road, Flushing, NY 11354",
+      "postal_code": "11354",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "description": "社区医疗服务；就诊前请确认科室及预约。",
+      "aliases": [
+        "王嘉廉",
+        "Charles B. Wang",
+        "诊所",
+        "社区医疗",
+        "Flushing"
+      ],
+      "keywords": [
+        "实用",
+        "王嘉廉",
+        "Charles B. Wang",
+        "诊所",
+        "社区医疗",
+        "Flushing",
+        "131-72 40th Road, Flushing, NY 11354"
+      ],
+      "source": "https://www.cbwchc.org/locations/40th-road",
+      "sources": [
+        "https://www.cbwchc.org/locations/40th-road"
+      ],
+      "official_url": "https://www.cbwchc.org/locations/40th-road",
+      "status": "active",
+      "priority": 446,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "government-uscis-office-locator",
+      "name": "移民局 USCIS 办事处查询",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.uscis.gov/about-us/find-uscis-office"
+      },
+      "categories": [
+        "生活服务",
+        "政府机构"
+      ],
+      "description": "官方办事及查询入口；前往实体办事处前确认预约通知及地址。",
+      "keywords": [
+        "移民局",
+        "USCIS",
+        "预约",
+        "办事处"
+      ],
+      "source": "https://www.uscis.gov/about-us/find-uscis-office",
+      "sources": [
+        "https://www.uscis.gov/about-us/find-uscis-office"
+      ],
+      "status": "active",
+      "priority": 447,
+      "updated_at": "2026-12-14"
     }
   ]
 }

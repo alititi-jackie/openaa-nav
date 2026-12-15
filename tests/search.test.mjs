@@ -23,9 +23,10 @@ test('QA-001 app store platform hosts do not pollute brand search',()=>{
   assert.ok(hits.some(r=>r.id==='apple-support'),q);
   assert.ok(hits.some(r=>r.id==='apps-苹果地图applemaps'),q);
   assert.ok(!hits.some(r=>r.id==='wechat'),q);
-  assert.ok(hits.every(r=>/apple|苹果|蘋果/i.test(r.name)||r.brand_id==='apple'),JSON.stringify(hits.map(r=>r.id)));
+  assert.ok(hits.every(r=>/apple|苹果|蘋果/i.test(r.name)||r.brand_id==='apple'||/\bapple\b/i.test(r.address||'')),JSON.stringify(hits.map(r=>r.id)));
  }
  assert.ok(idx.items.every(e=>!(e.domains||[]).some(s=>/apps\.apple\.com|play\.google\.com/.test(s))));
+ assert.ok(all('Red Apple Ct').some(r=>r.id==='nyc-woodburycommon名牌折扣村'));
 });
 test('QA-002 abbreviation boundaries and phonetic concept isolation',()=>{
  assert.ok(all('SSA').some(r=>r.id==='main-ssa'));

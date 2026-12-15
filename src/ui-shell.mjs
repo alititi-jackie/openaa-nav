@@ -3,15 +3,18 @@ import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../assets/openaa-ui/',import.meta.url));
-const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+// Public resources are immutable for one build; avoid rereading them for each page.
+const resources=new Map();
+const read=p=>{if(!resources.has(p))resources.set(p,fs.readFileSync(path.join(root,p),'utf8'));return resources.get(p)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const versioned=(c,p)=>c.uiBase+p+'?v='+createHash('sha256').update(read(p)).digest('hex').slice(0,12);
+const versions=new Map();
+const versioned=(c,p)=>{if(!versions.has(p))versions.set(p,createHash('sha256').update(read(p)).digest('hex').slice(0,12));return c.uiBase+p+'?v='+versions.get(p)};
 const css=['tokens.css','layout.css','header.css','footer.css','navigation.css','controls.css','content.css','feedback.css','subnav.css','install.css','floating-navigation.css','progress.css','themes/theme.css'];
 const js=['scripts/actions.js','toast.js','scripts/install.js','floating-navigation.js','progress.js'];
 function config(c){if(!c||typeof c.siteName!=='string'||!c.siteName.trim()||typeof c.siteId!=='string'||!c.siteId.trim())throw Error('siteId and siteName required');const base=c.uiBase||'/assets/openaa-ui/';if(!/^\/(?!\/)[A-Za-z0-9/_-]*\/$/.test(base))throw Error('uiBase must be a same-site absolute directory');return {...c,uiBase:base,home:c.home||'/',label:c.label||c.siteName}}
 function url(v){if(typeof v!=='string'||!(/^(\/(?!\/)|https:\/\/)/.test(v))||/[\s<>\\]/.test(v))throw Error('Invalid link: '+v);return esc(v)}
-function link(x,c,external=false){const current=x.id===c.siteId;return '<a href="'+url(x.url)+'"'+(current?' aria-current="page"':external?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(x.label)+'</a>'}
-function family(c){const s=JSON.parse(read('sites.json'));return s.map(x=>link(x,c,true)).join('')}
+function link(x,c){const current=x.id===c.siteId;return '<a href="'+url(x.url)+'"'+(current?' aria-current="page"':' target="_blank" rel="noopener noreferrer"')+'>'+esc(x.label)+'</a>'}
+function family(c){const s=JSON.parse(read('sites.json'));return s.map(x=>link(x,c)).join('')}
 function header(c){const h=read('templates/header.html');return h.replace('<a class="oa-brand">','<a class="oa-brand" href="'+url(c.home)+'">').replace('src="/logo.png"','src="'+c.uiBase+'assets/brand/logo.png"').replace('<small></small>','<small>'+esc(c.label)+'</small>').replace('aria-label="OpenAA 家族站点"></button>','aria-label="OpenAA 家族站点">'+read('icons/grid.svg')+'</button>').replace('id="sitesMenu" hidden></nav>','id="sitesMenu" hidden>'+family(c)+'</nav>').replace('aria-label="分享当前页面"></button>','aria-label="分享当前页面">'+read('icons/share.svg')+'</button>')}
 function footer(c){return read('templates/footer.html').replace('aria-label="页脚导航"></nav>','aria-label="页脚导航">'+'<a href="/about/">关于本站</a><a href="/privacy/">隐私政策</a><a href="https://go.openaa.com/feedback/?site='+esc(encodeURIComponent(c.siteId))+'" target="_blank" rel="noopener noreferrer">联系与反馈</a><button type="button" data-install>添加到桌面</button>'+'</nav>').replace('aria-label="OpenAA 家族站点"></nav>','aria-label="OpenAA 家族站点">'+family(c)+'</nav>').replace('<p class="oa-footer-copy"></p>','<p class="oa-footer-copy">© '+esc(c.year||new Date().getUTCFullYear())+' OpenAA · '+esc(c.siteName)+(c.description?' · '+esc(c.description):'')+'</p>')}
 function head(c){const theme=JSON.stringify(JSON.parse(read('themes/config.json'))).replace(/</g,'\\u003c');return '<meta name="theme-color" content="#1a73e8"><link rel="icon" href="'+c.uiBase+'assets/brand/favicon.ico">'+css.map(p=>'<link rel="stylesheet" href="'+versioned(c,p)+'">').join('')+'<script>window.OpenAAThemeConfig='+theme+';</script><script src="'+c.uiBase+'themes/theme.js"></script>'}

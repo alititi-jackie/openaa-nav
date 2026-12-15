@@ -13,7 +13,7 @@ const rules={
 '视频':[['视频平台',r=>id(r,/^main-(youtube|tiktok|b站|今日头条)$/)],['影视',r=>id(r,/^main-(netflix|disney|hulu|红果短剧)$/)],['电视直播',r=>/直播|电视/.test(text(r))],['音乐娱乐',r=>/音乐/.test(text(r))]],
 '社交':[['即时通讯',r=>id(r,/^main-(微信网页版|whatsapp)$/)],['社交平台',r=>id(r,/^main-(facebook|instagram|小红书|x|linkedin|微博)$/)],['社区论坛',r=>id(r,/^main-reddit$/)]],
 '生活服务':[['交通出行',r=>/巴士|铁路|航班|收费|交通/.test(text(r))],['快递邮寄',r=>/邮政|包裹|寄件/.test(text(r))],['住房',r=>/租房|买房/.test(text(r))],['商家与优惠',r=>/商家|团购|外卖/.test(text(r))],['保险',r=>/保险/.test(text(r))]],
-'政府办事':[['DMV官网',r=>Boolean(r.state)||/DMV/.test(r.name)],['移民领事',r=>/移民|领事|国务院|海关/.test(text(r))],['税务社保',r=>/税|社保/.test(text(r))],['公共服务',r=>true]],
+'政府办事':[['DMV官网',r=>Boolean(r.state)||/DMV/.test(r.name)],['移民领事',r=>/移民|领事|国务院|海关/.test(text(r))],['税务社保',r=>/税|社保|社会安全|社安卡|\bSSA\b|Social Security/i.test(text(r))],['公共服务',r=>true]],
 '其它':[['邮箱',r=>/邮箱|Outlook/.test(text(r))],['搜索与知识',r=>/搜索|知乎|百度/.test(text(r))],['新闻娱乐',r=>/日报|游戏/.test(text(r))]]
 };
 const general=[['常用APP',r=>r.type==='APP'],['纽约地址',r=>Boolean(r.address)||r.type==='景点'],['DMV官网',r=>Boolean(r.state)],['购物导航',r=>has(r,'购物')],['AI工具',r=>has(r,'AI')],['银行金融',r=>has(r,'银行金融')],['政府办事',r=>has(r,'政府办事')||r.type==='机构'],['生活商家',r=>r.type==='商家'],['实用工具',r=>r.type==='工具'],['通讯网络',r=>has(r,'通讯')],['视频娱乐',r=>has(r,'视频')],['社交媒体',r=>has(r,'社交')],['生活服务',r=>has(r,'生活服务')],['热门',r=>has(r,'热门')]];
@@ -22,5 +22,7 @@ function key(mode,type,category){if(mode==='dmv')return 'DMV';if(mode==='address
 function classify(r,k){return (rules[k]||general).find(x=>x[1](r))?.[0]||'其它'}
 function groups(rows,k){const buckets=new Map();for(const r of rows){const label=classify(r,k);if(!buckets.has(label))buckets.set(label,[]);buckets.get(label).push(r)}const order=[...(rules[k]||general).map(x=>x[0]),'其它'];return [...new Set(order)].filter(x=>buckets.has(x)).map(x=>({name:x,rows:buckets.get(x)}))}
 function filter(rows,k,sub){if(!sub||sub==='全部')return rows;return rows.filter(r=>classify(r,k)===sub||has(r,sub))}
-return {key,classify,groups,filter,isWebsite};
+function matchesSub(r,k,sub){return !sub||sub==='全部'||classify(r,k)===sub||has(r,sub)}
+function prioritize(rows,k,sub,place){const selected=r=>(!place||place==='全部'||has(r,place))&&matchesSub(r,k,sub);return rows.filter(selected).concat(rows.filter(r=>!selected(r)))}
+return {key,classify,groups,filter,isWebsite,prioritize};
 });

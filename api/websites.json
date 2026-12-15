@@ -298,7 +298,8 @@
         "购物"
       ],
       "aliases": [],
-      "description": "亚洲超市"
+      "description": "亚洲超市",
+      "brand_id": "hmart"
     },
     {
       "id": "ranch",
@@ -595,7 +596,9 @@
       "source": "https://www.mta.info/",
       "updated_at": "2026-12-13",
       "categories": [
-        "政府办事"
+        "政府办事",
+        "生活服务",
+        "交通出行"
       ],
       "sources": [
         "https://www.mta.info/"
@@ -4522,29 +4525,6 @@
       ]
     },
     {
-      "name": "纽约景点地址",
-      "description": "纽约及周边华人常去景点 · 地址 · 导航",
-      "type": "工具",
-      "region": "全国",
-      "links": {
-        "web": "https://tools.openaa.com/usa/nyc-attractions/"
-      },
-      "categories": [
-        "热门"
-      ],
-      "keywords": [
-        "热门"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-纽约景点地址",
-      "status": "active",
-      "priority": 300,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
       "name": "手机靓号",
       "description": "美国手机靓号查询",
       "type": "工具",
@@ -6179,7 +6159,7 @@
       "links": {
         "web": "https://openaa.com/profile/ledger"
       },
-      "description": "记录日常收入与支出（按目标站要求登录）",
+      "description": "记录日常收入与支出",
       "priority": 19.3,
       "categories": [
         "工具",
@@ -6293,6 +6273,376 @@
         "格式转换",
         "image converter"
       ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "shop-aldi",
+      "name": "ALDI 超市",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.aldi.us/"
+      },
+      "categories": [
+        "购物",
+        "超市食品"
+      ],
+      "description": "美国折扣食品超市",
+      "keywords": [
+        "超市",
+        "食品"
+      ],
+      "source": "https://www.aldi.us/",
+      "sources": [
+        "https://www.aldi.us/"
+      ],
+      "status": "active",
+      "priority": 380,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "shop-traderjoes",
+      "name": "Trader Joe’s 超市",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.traderjoes.com/home"
+      },
+      "categories": [
+        "购物",
+        "超市食品"
+      ],
+      "description": "食品及自有品牌商品",
+      "keywords": [
+        "超市",
+        "食品",
+        "缺德舅"
+      ],
+      "source": "https://www.traderjoes.com/home",
+      "sources": [
+        "https://www.traderjoes.com/home"
+      ],
+      "status": "active",
+      "priority": 381,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "shop-shoprite",
+      "name": "ShopRite 超市",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.shoprite.com/"
+      },
+      "categories": [
+        "购物",
+        "超市食品"
+      ],
+      "description": "纽约及周边常见食品超市",
+      "keywords": [
+        "超市",
+        "食品"
+      ],
+      "source": "https://www.shoprite.com/",
+      "sources": [
+        "https://www.shoprite.com/"
+      ],
+      "status": "active",
+      "priority": 382,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "telecom-xfinity",
+      "name": "Xfinity",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.xfinity.com/"
+      },
+      "categories": [
+        "通讯",
+        "家庭宽带"
+      ],
+      "description": "家庭宽带及通讯服务",
+      "keywords": [
+        "宽带",
+        "网络",
+        "Internet",
+        "WiFi"
+      ],
+      "source": "https://www.xfinity.com/",
+      "sources": [
+        "https://www.xfinity.com/"
+      ],
+      "status": "active",
+      "priority": 383,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "telecom-spectrum",
+      "name": "Spectrum",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.spectrum.com/"
+      },
+      "categories": [
+        "通讯",
+        "家庭宽带"
+      ],
+      "description": "家庭宽带及通讯服务",
+      "keywords": [
+        "宽带",
+        "网络",
+        "Internet",
+        "WiFi"
+      ],
+      "source": "https://www.spectrum.com/",
+      "sources": [
+        "https://www.spectrum.com/"
+      ],
+      "status": "active",
+      "priority": 384,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "telecom-optimum",
+      "name": "Optimum",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.optimum.com/"
+      },
+      "categories": [
+        "通讯",
+        "家庭宽带"
+      ],
+      "description": "家庭宽带及通讯服务",
+      "keywords": [
+        "宽带",
+        "网络",
+        "Internet",
+        "WiFi"
+      ],
+      "source": "https://www.optimum.com/",
+      "sources": [
+        "https://www.optimum.com/"
+      ],
+      "status": "active",
+      "priority": 385,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-jfk",
+      "name": "肯尼迪国际机场 JFK",
+      "type": "网站",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.jfkairport.com/"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "官方交通、出行及服务信息",
+      "keywords": [
+        "机场",
+        "航班",
+        "肯尼迪"
+      ],
+      "source": "https://www.jfkairport.com/",
+      "sources": [
+        "https://www.jfkairport.com/"
+      ],
+      "status": "active",
+      "priority": 386,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-lga",
+      "name": "拉瓜迪亚机场 LGA",
+      "type": "网站",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.laguardiaairport.com/"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "官方交通、出行及服务信息",
+      "keywords": [
+        "机场",
+        "航班",
+        "拉瓜迪亚"
+      ],
+      "source": "https://www.laguardiaairport.com/",
+      "sources": [
+        "https://www.laguardiaairport.com/"
+      ],
+      "status": "active",
+      "priority": 387,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-ewr",
+      "name": "纽瓦克国际机场 EWR",
+      "type": "网站",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.newarkairport.com/"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "官方交通、出行及服务信息",
+      "keywords": [
+        "机场",
+        "航班",
+        "纽瓦克"
+      ],
+      "source": "https://www.newarkairport.com/",
+      "sources": [
+        "https://www.newarkairport.com/"
+      ],
+      "status": "active",
+      "priority": 388,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-path",
+      "name": "PATH 纽约新泽西跨河铁路",
+      "type": "网站",
+      "region": "全国",
+      "links": {
+        "web": "https://www.panynj.gov/path/en/index.html"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "官方交通、出行及服务信息",
+      "keywords": [
+        "交通",
+        "铁路",
+        "纽约",
+        "新泽西"
+      ],
+      "source": "https://www.panynj.gov/path/en/index.html",
+      "sources": [
+        "https://www.panynj.gov/path/en/index.html"
+      ],
+      "status": "active",
+      "priority": 389,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-lirr",
+      "name": "长岛铁路 LIRR",
+      "type": "网站",
+      "region": "纽约州",
+      "links": {
+        "web": "https://www.mta.info/agency/long-island-rail-road"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "官方交通、出行及服务信息",
+      "keywords": [
+        "交通",
+        "铁路",
+        "火车",
+        "长岛"
+      ],
+      "source": "https://www.mta.info/agency/long-island-rail-road",
+      "sources": [
+        "https://www.mta.info/agency/long-island-rail-road"
+      ],
+      "status": "active",
+      "priority": 390,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-njtransit",
+      "name": "NJ TRANSIT 新泽西公共交通",
+      "type": "网站",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.njtransit.com/"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "官方交通、出行及服务信息",
+      "keywords": [
+        "交通",
+        "铁路",
+        "巴士",
+        "新泽西"
+      ],
+      "source": "https://www.njtransit.com/",
+      "sources": [
+        "https://www.njtransit.com/"
+      ],
+      "status": "active",
+      "priority": 391,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "gov-nyc311",
+      "name": "纽约市 NYC311",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://portal.311.nyc.gov/about-nyc-311/"
+      },
+      "categories": [
+        "政府办事",
+        "公共服务"
+      ],
+      "description": "纽约市非紧急政府服务及投诉咨询",
+      "keywords": [
+        "311",
+        "纽约",
+        "市政",
+        "投诉"
+      ],
+      "source": "https://portal.311.nyc.gov/about-nyc-311/",
+      "sources": [
+        "https://portal.311.nyc.gov/about-nyc-311/"
+      ],
+      "status": "active",
+      "priority": 392,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "gov-nyc-parking",
+      "name": "纽约停车罚单查询及缴费",
+      "type": "机构",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.nyc.gov/site/finance/vehicles/services.page"
+      },
+      "categories": [
+        "政府办事",
+        "公共服务"
+      ],
+      "description": "纽约市财政局官方停车与摄像头罚单办理入口",
+      "keywords": [
+        "停车",
+        "罚单",
+        "缴费",
+        "parking ticket"
+      ],
+      "source": "https://www.nyc.gov/site/finance/vehicles/services.page",
+      "sources": [
+        "https://www.nyc.gov/site/finance/vehicles/services.page"
+      ],
+      "status": "active",
+      "priority": 393,
       "updated_at": "2026-12-14"
     }
   ]

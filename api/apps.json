@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "items": [
     {
       "id": "wechat",
@@ -1878,6 +1878,91 @@
       "sources": [
         "https://go.openaa.com/nav/apps.html"
       ]
+    },
+    {
+      "id": "apps-mta-traintime",
+      "name": "MTA TrainTime 长岛及北方铁路",
+      "type": "APP",
+      "region": "纽约州",
+      "links": {
+        "ios": "https://apps.apple.com/us/app/mta-traintime/id1104885987",
+        "android": "https://play.google.com/store/apps/details?id=com.mta.mobileapp"
+      },
+      "categories": [
+        "常用APP",
+        "地图出行"
+      ],
+      "description": "长岛铁路和 Metro-North 查车、购票",
+      "keywords": [
+        "铁路",
+        "火车",
+        "LIRR",
+        "Metro-North"
+      ],
+      "source": "https://apps.apple.com/us/app/mta-traintime/id1104885987",
+      "sources": [
+        "https://apps.apple.com/us/app/mta-traintime/id1104885987"
+      ],
+      "status": "active",
+      "priority": 394,
+      "updated_at": "2026-12-14",
+      "official_url": "https://apps.apple.com/us/app/mta-traintime/id1104885987"
+    },
+    {
+      "id": "apps-nyc311",
+      "name": "NYC311 纽约市服务",
+      "type": "APP",
+      "region": "纽约市",
+      "links": {
+        "ios": "https://apps.apple.com/us/app/nyc-311/id324897619",
+        "android": "https://play.google.com/store/apps/details?id=gov.nyc.doitt.ThreeOneOne"
+      },
+      "categories": [
+        "常用APP",
+        "生活服务"
+      ],
+      "description": "纽约市非紧急政府服务",
+      "keywords": [
+        "311",
+        "纽约",
+        "市政"
+      ],
+      "source": "https://portal.311.nyc.gov/article/?kanumber=ka-01025",
+      "sources": [
+        "https://portal.311.nyc.gov/article/?kanumber=ka-01025"
+      ],
+      "status": "active",
+      "priority": 395,
+      "updated_at": "2026-12-14",
+      "official_url": "https://portal.311.nyc.gov/article/?kanumber=ka-01025"
+    },
+    {
+      "id": "apps-njtransit",
+      "name": "NJ TRANSIT 新泽西交通",
+      "type": "APP",
+      "region": "新泽西",
+      "links": {
+        "ios": "https://apps.apple.com/us/app/nj-transit/id589549928",
+        "android": "https://play.google.com/store/apps/details?id=com.njtransit.njtapp"
+      },
+      "categories": [
+        "常用APP",
+        "地图出行"
+      ],
+      "description": "新泽西公交、铁路出行及购票",
+      "keywords": [
+        "交通",
+        "巴士",
+        "火车"
+      ],
+      "source": "https://www.njtransit.com/app",
+      "sources": [
+        "https://www.njtransit.com/app"
+      ],
+      "status": "active",
+      "priority": 396,
+      "updated_at": "2026-12-14",
+      "official_url": "https://www.njtransit.com/app"
     }
   ]
 }

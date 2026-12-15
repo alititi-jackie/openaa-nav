@@ -42,6 +42,24 @@
         "微信",
         "WeChat"
       ]
+    },
+    {
+      "id": "hmart",
+      "name": "H Mart 韩亚龙超市",
+      "aliases": [
+        "H Mart",
+        "韩亚龙",
+        "韩国超市"
+      ]
+    },
+    {
+      "id": "nanxiang",
+      "name": "南翔小笼包 Nan Xiang Xiao Long Bao",
+      "aliases": [
+        "南翔小笼包",
+        "Nan Xiang Xiao Long Bao",
+        "Nan Xiang"
+      ]
     }
   ]
 }

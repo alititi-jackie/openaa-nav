@@ -1,4 +1,4 @@
-const CACHE='openaa-nav-v-'+ '__CACHE_VERSION__';
+const CACHE='openaa-nav-v-__CACHE_VERSION__';
 const URLS=__PRECACHE_URLS__;
 const allowed=new Set(URLS.map(u=>new URL(u,self.location.origin).pathname));
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(URLS.map(u=>new Request(u,{cache:'reload'})));})()));

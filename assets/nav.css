@@ -25,3 +25,6 @@
 /* Keep local controls inside narrow viewports without changing shared Kit. */
 .nav-region{flex-wrap:wrap;min-width:0;max-width:100%}.nav-region select{min-width:0;max-width:min(100%,18rem)}.nav-home-region .nav-region select{min-width:0;max-width:min(100%,18rem)}.nav-place-related a{min-width:0;max-width:100%;overflow-wrap:anywhere}.nav-brand-places{min-width:0}.nav-website-stack .oa-subnav a{flex-shrink:0;white-space:nowrap}
 @media(max-width:359px){.nav-place-title{flex-wrap:wrap}.nav-place-title>.oa-card-desc{max-width:100%}.nav-place-actions{gap:6px}}
+
+/* Nav directory layout: preserve the existing desktop wrapping after shared UI migration. */
+@media(min-width:768px){.nav-main .oa-chips-scroll,.nav-main .oa-chips-bar,.oa-sitenav-in,.nav-website-stack .oa-subnav-in{flex-wrap:wrap;overflow-x:visible;overflow-y:visible}.oa-sitenav-in{box-sizing:border-box}}

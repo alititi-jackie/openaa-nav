@@ -1,13 +1,13 @@
 import fs from 'node:fs';
 import pngjs from 'pngjs';
 const {PNG}=pngjs;
-function resizeLogo(size){const src=PNG.sync.read(fs.readFileSync('openaa-ui-kit/assets/brand/logo.png'));const dst=new PNG({width:size,height:size});for(let y=0;y<size;y++)for(let x=0;x<size;x++){const i=(Math.floor(y*src.height/size)*src.width+Math.floor(x*src.width/size))*4;src.data.copy(dst.data,(y*size+x)*4,i,i+4)}return PNG.sync.write(dst)}
+function resizeLogo(size){const src=PNG.sync.read(fs.readFileSync('assets/openaa-ui/assets/brand/logo.png'));const dst=new PNG({width:size,height:size});for(let y=0;y<size;y++)for(let x=0;x<size;x++){const i=(Math.floor(y*src.height/size)*src.width+Math.floor(x*src.width/size))*4;src.data.copy(dst.data,(y*size+x)*4,i,i+4)}return PNG.sync.write(dst)}
 import {createHash} from 'node:crypto';
 export function pwaFiles(out){
  const paths=Object.keys(out).filter(p=>p.endsWith('index.html')||/^api\/(resources|search-index|brands|regions|region-boundaries)\.json$/.test(p));
  const urls=new Set(paths.map(p=>'/'+p.replace(/index\.html$/,'')));
  for(const h of Object.values(out).filter(x=>x.startsWith('<!doctype html')||x.startsWith('<!DOCTYPE html'))){
-  for(const m of h.matchAll(/(?:src|href)="(\/(?:assets|openaa-ui-kit)\/[^"#]+)"/g))urls.add(m[1]);
+  for(const m of h.matchAll(/(?:src|href)="(\/assets\/[^"#]+)"/g))urls.add(m[1]);
  }
  urls.add('/assets/pwa-register.js');urls.add('/manifest.webmanifest');urls.add('/offline.html');urls.add('/assets/pwa-icon-192.png');urls.add('/assets/pwa-icon-512.png');
  // Use the unmodified shared logo for iOS and generate genuine PNG install icons in build.

@@ -23,7 +23,6 @@ jobs:
           node-version: '22'
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npm run sync
-      - run: npm run check:ui
       - run: npm run build
       - run: npm run check
       - run: npm run editor

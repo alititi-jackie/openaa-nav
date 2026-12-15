@@ -6324,7 +6324,8 @@
       ],
       "status": "active",
       "priority": 381,
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "brand_id": "traderjoes"
     },
     {
       "id": "shop-shoprite",

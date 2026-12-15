@@ -10401,7 +10401,8 @@
       ],
       "status": "active",
       "priority": 381,
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "brand_id": "traderjoes"
     },
     {
       "id": "shop-shoprite",
@@ -11680,6 +11681,438 @@
       ],
       "status": "active",
       "priority": 423,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-costco-teterboro",
+      "name": "Costco 好市多 Teterboro 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Costco%20%E5%A5%BD%E5%B8%82%E5%A4%9A%20Teterboro%20%E5%BA%97%202%20Teterboro%20Landing%20Dr%2C%20Teterboro%2C%20NJ%2007608"
+      },
+      "address": "2 Teterboro Landing Dr, Teterboro, NJ 07608",
+      "postal_code": "07608",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "2 Teterboro Landing Dr, Teterboro, NJ 07608"
+      ],
+      "source": "https://www.costco.com/w/-/nj/teterboro-teterboro/1214",
+      "sources": [
+        "https://www.costco.com/w/-/nj/teterboro-teterboro/1214"
+      ],
+      "official_url": "https://www.costco.com/w/-/nj/teterboro-teterboro/1214",
+      "brand_id": "costco",
+      "status": "active",
+      "priority": 424,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-costco-clifton",
+      "name": "Costco 好市多 Clifton 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Costco%20%E5%A5%BD%E5%B8%82%E5%A4%9A%20Clifton%20%E5%BA%97%2020%20Bridewell%20Pl%2C%20Clifton%2C%20NJ%2007014"
+      },
+      "address": "20 Bridewell Pl, Clifton, NJ 07014",
+      "postal_code": "07014",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "20 Bridewell Pl, Clifton, NJ 07014"
+      ],
+      "source": "https://www.costco.com/w/-/nj/clifton/306",
+      "sources": [
+        "https://www.costco.com/w/-/nj/clifton/306"
+      ],
+      "official_url": "https://www.costco.com/w/-/nj/clifton/306",
+      "brand_id": "costco",
+      "status": "active",
+      "priority": 425,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-costco-edison",
+      "name": "Costco 好市多 Edison 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Costco%20%E5%A5%BD%E5%B8%82%E5%A4%9A%20Edison%20%E5%BA%97%20205%20Vineyard%20Rd%2C%20Edison%2C%20NJ%2008817"
+      },
+      "address": "205 Vineyard Rd, Edison, NJ 08817",
+      "postal_code": "08817",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "205 Vineyard Rd, Edison, NJ 08817"
+      ],
+      "source": "https://www.costco.com/w/-/NJ/edison/323",
+      "sources": [
+        "https://www.costco.com/w/-/NJ/edison/323"
+      ],
+      "official_url": "https://www.costco.com/w/-/NJ/edison/323",
+      "brand_id": "costco",
+      "status": "active",
+      "priority": 426,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-costco-east-hanover",
+      "name": "Costco 好市多 East Hanover 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Costco%20%E5%A5%BD%E5%B8%82%E5%A4%9A%20East%20Hanover%20%E5%BA%97%20156%20SR-10%20West%2C%20East%20Hanover%2C%20NJ%2007936"
+      },
+      "address": "156 SR-10 West, East Hanover, NJ 07936",
+      "postal_code": "07936",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "156 SR-10 West, East Hanover, NJ 07936"
+      ],
+      "source": "https://www.costco.com/w/-/nj/east%20hanover/244",
+      "sources": [
+        "https://www.costco.com/w/-/nj/east%20hanover/244"
+      ],
+      "official_url": "https://www.costco.com/w/-/nj/east%20hanover/244",
+      "brand_id": "costco",
+      "status": "active",
+      "priority": 427,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-walmart-secaucus",
+      "name": "Walmart 沃尔玛 Secaucus 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Walmart%20%E6%B2%83%E5%B0%94%E7%8E%9B%20Secaucus%20%E5%BA%97%20400%20Park%20Pl%2C%20Secaucus%2C%20NJ%2007094"
+      },
+      "address": "400 Park Pl, Secaucus, NJ 07094",
+      "postal_code": "07094",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "400 Park Pl, Secaucus, NJ 07094"
+      ],
+      "source": "https://www.walmart.com/store/3520-secaucus-nj",
+      "sources": [
+        "https://www.walmart.com/store/3520-secaucus-nj"
+      ],
+      "official_url": "https://www.walmart.com/store/3520-secaucus-nj",
+      "brand_id": "walmart",
+      "status": "active",
+      "priority": 428,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-walmart-northbergen",
+      "name": "Walmart 沃尔玛 North Bergen 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Walmart%20%E6%B2%83%E5%B0%94%E7%8E%9B%20North%20Bergen%20%E5%BA%97%202100%2088th%20St%2C%20North%20Bergen%2C%20NJ%2007047"
+      },
+      "address": "2100 88th St, North Bergen, NJ 07047",
+      "postal_code": "07047",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "2100 88th St, North Bergen, NJ 07047"
+      ],
+      "source": "https://www.walmart.com/store/3795-north-bergen-nj",
+      "sources": [
+        "https://www.walmart.com/store/3795-north-bergen-nj"
+      ],
+      "official_url": "https://www.walmart.com/store/3795-north-bergen-nj",
+      "brand_id": "walmart",
+      "status": "active",
+      "priority": 429,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-walmart-teterboro",
+      "name": "Walmart 沃尔玛 Teterboro 店",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Walmart%20%E6%B2%83%E5%B0%94%E7%8E%9B%20Teterboro%20%E5%BA%97%201%20Teterboro%20Landing%20Dr%2C%20Teterboro%2C%20NJ%2007608"
+      },
+      "address": "1 Teterboro Landing Dr, Teterboro, NJ 07608",
+      "postal_code": "07608",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "1 Teterboro Landing Dr, Teterboro, NJ 07608"
+      ],
+      "source": "https://www.walmart.com/store/3159-teterboro-nj",
+      "sources": [
+        "https://www.walmart.com/store/3159-teterboro-nj"
+      ],
+      "official_url": "https://www.walmart.com/store/3159-teterboro-nj",
+      "brand_id": "walmart",
+      "status": "active",
+      "priority": 430,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-traderjoes-lic",
+      "name": "Trader Joe's 长岛市 店",
+      "type": "商家",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Trader%20Joe's%20%E9%95%BF%E5%B2%9B%E5%B8%82%20%E5%BA%97%2022-43%20Jackson%20Ave%2C%20Queens%2C%20NY%2011101"
+      },
+      "address": "22-43 Jackson Ave, Queens, NY 11101",
+      "postal_code": "11101",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "22-43 Jackson Ave, Queens, NY 11101"
+      ],
+      "source": "https://locations.traderjoes.com/ny/queens/565/",
+      "sources": [
+        "https://locations.traderjoes.com/ny/queens/565/"
+      ],
+      "official_url": "https://locations.traderjoes.com/ny/queens/565/",
+      "brand_id": "traderjoes",
+      "status": "active",
+      "priority": 431,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-traderjoes-foresthills",
+      "name": "Trader Joe's Forest Hills 店",
+      "type": "商家",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Trader%20Joe's%20Forest%20Hills%20%E5%BA%97%2069-65%20Yellowstone%20Blvd%2C%20Queens%2C%20NY%2011375"
+      },
+      "address": "69-65 Yellowstone Blvd, Queens, NY 11375",
+      "postal_code": "11375",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "69-65 Yellowstone Blvd, Queens, NY 11375"
+      ],
+      "source": "https://locations.traderjoes.com/ny/queens/578/",
+      "sources": [
+        "https://locations.traderjoes.com/ny/queens/578/"
+      ],
+      "official_url": "https://locations.traderjoes.com/ny/queens/578/",
+      "brand_id": "traderjoes",
+      "status": "active",
+      "priority": 432,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-traderjoes-citypoint",
+      "name": "Trader Joe's 布鲁克林 City Point 店",
+      "type": "商家",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Trader%20Joe's%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%20City%20Point%20%E5%BA%97%20445%20Gold%20St%2C%20Brooklyn%2C%20NY%2011201"
+      },
+      "address": "445 Gold St, Brooklyn, NY 11201",
+      "postal_code": "11201",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "445 Gold St, Brooklyn, NY 11201"
+      ],
+      "source": "https://locations.traderjoes.com/ny/brooklyn/",
+      "sources": [
+        "https://locations.traderjoes.com/ny/brooklyn/"
+      ],
+      "official_url": "https://locations.traderjoes.com/ny/brooklyn/",
+      "brand_id": "traderjoes",
+      "status": "active",
+      "priority": 433,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-traderjoes-williamsburg",
+      "name": "Trader Joe's 布鲁克林 Williamsburg 店",
+      "type": "商家",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Trader%20Joe's%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%20Williamsburg%20%E5%BA%97%20200%20Kent%20Ave%2C%20Brooklyn%2C%20NY%2011249"
+      },
+      "address": "200 Kent Ave, Brooklyn, NY 11249",
+      "postal_code": "11249",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "200 Kent Ave, Brooklyn, NY 11249"
+      ],
+      "source": "https://locations.traderjoes.com/ny/brooklyn/",
+      "sources": [
+        "https://locations.traderjoes.com/ny/brooklyn/"
+      ],
+      "official_url": "https://locations.traderjoes.com/ny/brooklyn/",
+      "brand_id": "traderjoes",
+      "status": "active",
+      "priority": 434,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-traderjoes-courtstreet",
+      "name": "Trader Joe's 布鲁克林 Court Street 店",
+      "type": "商家",
+      "region": "纽约市",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Trader%20Joe's%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%20Court%20Street%20%E5%BA%97%20130%20Court%20St%2C%20Brooklyn%2C%20NY%2011201"
+      },
+      "address": "130 Court St, Brooklyn, NY 11201",
+      "postal_code": "11201",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "超市"
+      ],
+      "description": "食品及日常购物门店",
+      "keywords": [
+        "超市",
+        "购物",
+        "130 Court St, Brooklyn, NY 11201"
+      ],
+      "source": "https://locations.traderjoes.com/ny/brooklyn/",
+      "sources": [
+        "https://locations.traderjoes.com/ny/brooklyn/"
+      ],
+      "official_url": "https://locations.traderjoes.com/ny/brooklyn/",
+      "brand_id": "traderjoes",
+      "status": "active",
+      "priority": 435,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nj-newport-centre",
+      "name": "Newport Centre 购物中心",
+      "type": "商家",
+      "region": "新泽西",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=Newport%20Centre%20%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%2030%20Mall%20Dr%20W%2C%20Jersey%20City%2C%20NJ%2007310"
+      },
+      "address": "30 Mall Dr W, Jersey City, NJ 07310",
+      "postal_code": "07310",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "购物商场"
+      ],
+      "description": "大型购物中心",
+      "keywords": [
+        "购物商场",
+        "购物",
+        "30 Mall Dr W, Jersey City, NJ 07310"
+      ],
+      "source": "https://www.simon.com/mall/newport-centre/about",
+      "sources": [
+        "https://www.simon.com/mall/newport-centre/about"
+      ],
+      "official_url": "https://www.simon.com/mall/newport-centre/about",
+      "status": "active",
+      "priority": 436,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "pa-kingofprussia-mall",
+      "name": "King of Prussia 购物中心",
+      "type": "商家",
+      "region": "宾州",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=King%20of%20Prussia%20%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%20160%20N%20Gulph%20Rd%2C%20King%20of%20Prussia%2C%20PA%2019406"
+      },
+      "address": "160 N Gulph Rd, King of Prussia, PA 19406",
+      "postal_code": "19406",
+      "categories": [
+        "纽约地址",
+        "购物",
+        "购物商场"
+      ],
+      "description": "大型购物中心",
+      "keywords": [
+        "购物商场",
+        "购物",
+        "160 N Gulph Rd, King of Prussia, PA 19406"
+      ],
+      "source": "https://www.simon.com/mall/king-of-prussia/about",
+      "sources": [
+        "https://www.simon.com/mall/king-of-prussia/about"
+      ],
+      "official_url": "https://www.simon.com/mall/king-of-prussia/about",
+      "status": "active",
+      "priority": 437,
       "updated_at": "2026-12-14"
     }
   ]

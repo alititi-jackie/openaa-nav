@@ -26,3 +26,5 @@
 
 /* Nav directory layout: preserve the existing desktop wrapping after shared UI migration. */
 @media(min-width:768px){.nav-main .oa-chips-scroll,.nav-main .oa-chips-bar,.oa-sitenav-in,.nav-website-stack .oa-subnav-in{flex-wrap:wrap;overflow-x:visible;overflow-y:visible}.oa-sitenav-in{box-sizing:border-box}}
+
+.nav-search .nav-clear-search{background:transparent;color:var(--oa-muted);padding:0;width:32px;font-size:22px;font-weight:400}.nav-search .nav-clear-search:hover{background:var(--oa-hover);color:var(--oa-text)}.nav-search input::-webkit-search-cancel-button{display:none}

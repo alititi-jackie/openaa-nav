@@ -3,7 +3,7 @@
   "siteName": "OpenAA Nav",
   "label": "综合导航",
   "home": "/",
-  "kitBase": "/openaa-ui-kit/",
+  "uiBase": "/assets/openaa-ui/",
   "description": "美国华人综合导航平台",
   "year": 2026
 }

@@ -8257,6 +8257,12 @@
     "updated_at": "2026-12-13",
     "sources": [
       "https://openaa.com/navigation"
+    ],
+    "aliases": [
+      "社会安全局",
+      "社安局",
+      "Social Security Administration",
+      "SSN"
     ]
   },
   {
@@ -11906,8 +11912,7 @@
       "web": "https://www.uscis.gov/about-us/find-uscis-office"
     },
     "categories": [
-      "生活服务",
-      "政府机构"
+      "政府办事"
     ],
     "description": "官方办事及查询入口；前往实体办事处前确认预约通知及地址。",
     "keywords": [

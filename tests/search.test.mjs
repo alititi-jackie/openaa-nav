@@ -15,3 +15,36 @@ test('Statue of Liberty search returns exactly two ferry departures instead of t
 
 test('selected subcategory prioritizes results without dropping other matches',()=>{const selected={id:'a',categories:['超市食品']},other={id:'b',categories:['购物']};assert.deepEqual(Groups.prioritize([other,selected],'购物','超市食品','全部'),[selected,other]);assert.deepEqual(Groups.prioritize([other,selected],'购物','全部','全部'),[other,selected]);assert.deepEqual(Groups.prioritize([other,selected],'地址','全部','超市食品'),[selected,other]);});
 test('government directory and SSA appear in correct groups',()=>{const u=rows.find(r=>r.id==='government-uscis-office-locator'),s=rows.find(r=>r.id==='main-ssa');assert.ok(u.categories.includes('政府办事'));assert.equal(Groups.classify(u,'政府办事'),'移民领事');assert.equal(Groups.classify(s,'政府办事'),'税务社保');assert.ok(all('社会安全局').some(r=>r.id==='main-ssa'));});
+
+test('QA-001 app store platform hosts do not pollute brand search',()=>{
+ for(const q of ['苹果','蘋果','Apple']){
+  const hits=all(q);
+  assert.ok(hits.some(r=>r.id==='shop-apple'),q);
+  assert.ok(hits.some(r=>r.id==='apple-support'),q);
+  assert.ok(hits.some(r=>r.id==='apps-苹果地图applemaps'),q);
+  assert.ok(!hits.some(r=>r.id==='wechat'),q);
+  assert.ok(hits.every(r=>/apple|苹果|蘋果/i.test(r.name)||r.brand_id==='apple'),JSON.stringify(hits.map(r=>r.id)));
+ }
+ assert.ok(idx.items.every(e=>!(e.domains||[]).some(s=>/apps\.apple\.com|play\.google\.com/.test(s))));
+});
+test('QA-002 abbreviation boundaries and phonetic concept isolation',()=>{
+ assert.ok(all('SSA').some(r=>r.id==='main-ssa'));
+ assert.ok(!all('SSA').some(r=>r.id==='dmv-麻州rmv'));
+ assert.doesNotMatch(Search.highlighter('SSA',idx)('Massachusetts'),/<mark/);
+ for(const q of ['驾照','DMV','licencia de conducir']){
+  const ids=all(q).map(r=>r.id);
+  assert.ok(ids.includes('main-dmv各州模拟考试'),q);
+  assert.ok(!ids.includes('tool-ledger'),q);
+  assert.ok(!ids.includes('tool-life-english'),q);
+ }
+ for(const q of ['银行','bank','banco']){
+  const ids=all(q).map(r=>r.id);
+  assert.ok(ids.includes('bank-chase'),q);
+  assert.ok(!ids.includes('bank-fidelity'),q);
+  assert.ok(!ids.includes('bank-vanguard'),q);
+  assert.ok(!ids.includes('bank-experian'),q);
+ }
+ assert.ok(all('地铁').some(r=>r.id==='mta'));
+ assert.ok(all('银行金融').some(r=>r.id==='bank-fidelity'));
+ assert.ok(all('投资').some(r=>r.id==='bank-fidelity'));
+});

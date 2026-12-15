@@ -83,8 +83,7 @@
       "source": "https://dmv.ny.gov/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://dmv.ny.gov/",
-        "https://go.openaa.com/nav/dmv.html"
+        "https://dmv.ny.gov/"
       ],
       "categories": [
         "政府办事"
@@ -113,8 +112,7 @@
       "source": "https://www.pa.gov/agencies/penndot.html",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.pa.gov/agencies/penndot.html",
-        "https://go.openaa.com/nav/dmv.html"
+        "https://www.pa.gov/agencies/penndot.html"
       ],
       "categories": [
         "政府办事"
@@ -143,8 +141,7 @@
       "source": "https://www.nj.gov/mvc/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.nj.gov/mvc/",
-        "https://go.openaa.com/nav/dmv.html"
+        "https://www.nj.gov/mvc/"
       ],
       "categories": [
         "政府办事"
@@ -172,7 +169,6 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://www.amazon.com/",
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "categories": [
@@ -202,7 +198,6 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://www.walmart.com/",
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "categories": [
@@ -232,7 +227,6 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://www.target.com/",
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "categories": [
@@ -260,7 +254,6 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://www.costco.com/",
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "categories": [
@@ -291,8 +284,7 @@
       "source": "https://www.hmart.com/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.hmart.com/",
-        "https://go.openaa.com/nav/shop.html"
+        "https://www.hmart.com/"
       ],
       "categories": [
         "购物"
@@ -320,8 +312,7 @@
       "source": "https://www.99ranch.com/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.99ranch.com/",
-        "https://go.openaa.com/nav/shop.html"
+        "https://www.99ranch.com/"
       ],
       "categories": [
         "购物"
@@ -350,8 +341,7 @@
       "source": "https://www.sayweee.com/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.sayweee.com/",
-        "https://go.openaa.com/nav/shop.html"
+        "https://www.sayweee.com/"
       ],
       "categories": [
         "购物"
@@ -377,7 +367,6 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://www.ebay.com/",
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "categories": [
@@ -407,7 +396,6 @@
       "updated_at": "2026-12-13",
       "sources": [
         "https://www.bestbuy.com/",
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "categories": [
@@ -436,8 +424,7 @@
       "source": "https://www.cvs.com/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.cvs.com/",
-        "https://go.openaa.com/nav/shop.html"
+        "https://www.cvs.com/"
       ],
       "categories": [
         "购物"
@@ -463,8 +450,7 @@
       "source": "https://www.walgreens.com/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.walgreens.com/",
-        "https://go.openaa.com/nav/shop.html"
+        "https://www.walgreens.com/"
       ],
       "categories": [
         "购物"
@@ -491,8 +477,7 @@
       "source": "https://www.homedepot.com/",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://www.homedepot.com/",
-        "https://go.openaa.com/nav/shop.html"
+        "https://www.homedepot.com/"
       ],
       "categories": [
         "购物"
@@ -619,14 +604,12 @@
         "仓储会员店"
       ],
       "description": "仓储会员店",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-samsclub",
       "status": "active",
       "priority": 83,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Temu",
@@ -643,14 +626,12 @@
         "低价综合购物"
       ],
       "description": "低价综合购物",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-temu",
       "status": "active",
       "priority": 84,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Macy's",
@@ -667,14 +648,12 @@
         "梅西百货"
       ],
       "description": "梅西百货",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-macys",
       "status": "active",
       "priority": 85,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Kohl's",
@@ -691,14 +670,12 @@
         "百货折扣"
       ],
       "description": "百货折扣",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-kohls",
       "status": "active",
       "priority": 86,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Nordstrom",
@@ -715,14 +692,12 @@
         "高端百货"
       ],
       "description": "高端百货",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-nordstrom",
       "status": "active",
       "priority": 87,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "BJ's",
@@ -739,14 +714,12 @@
         "仓储会员店"
       ],
       "description": "仓储会员店",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-bjs",
       "status": "active",
       "priority": 88,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Yamibuy",
@@ -763,14 +736,12 @@
         "亚洲食品美妆"
       ],
       "description": "亚洲食品美妆",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-yamibuy",
       "status": "active",
       "priority": 89,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "淘宝 Taobao",
@@ -787,14 +758,12 @@
         "综合电商"
       ],
       "description": "综合电商",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-淘宝taobao",
       "status": "active",
       "priority": 90,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "天猫 Tmall",
@@ -811,14 +780,12 @@
         "品牌购物"
       ],
       "description": "品牌购物",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-天猫tmall",
       "status": "active",
       "priority": 91,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "京东 JD",
@@ -835,14 +802,12 @@
         "综合电商"
       ],
       "description": "综合电商",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-京东jd",
       "status": "active",
       "priority": 92,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "拼多多",
@@ -859,14 +824,12 @@
         "综合购物"
       ],
       "description": "综合购物",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-拼多多",
       "status": "active",
       "priority": 93,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "1688",
@@ -883,14 +846,12 @@
         "批发采购"
       ],
       "description": "批发采购",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-1688",
       "status": "active",
       "priority": 94,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "唯品会",
@@ -907,14 +868,12 @@
         "品牌特卖"
       ],
       "description": "品牌特卖",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-唯品会",
       "status": "active",
       "priority": 95,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "SHEIN",
@@ -931,14 +890,12 @@
         "服装时尚"
       ],
       "description": "服装时尚",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-shein",
       "status": "active",
       "priority": 96,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Nike",
@@ -955,14 +912,12 @@
         "运动鞋服"
       ],
       "description": "运动鞋服",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-nike",
       "status": "active",
       "priority": 97,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "adidas",
@@ -979,14 +934,12 @@
         "运动鞋服"
       ],
       "description": "运动鞋服",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-adidas",
       "status": "active",
       "priority": 98,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Zara",
@@ -1003,14 +956,12 @@
         "时尚服装"
       ],
       "description": "时尚服装",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-zara",
       "status": "active",
       "priority": 99,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "H&M",
@@ -1027,14 +978,12 @@
         "服装配饰"
       ],
       "description": "服装配饰",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-hm",
       "status": "active",
       "priority": 100,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "UNIQLO",
@@ -1051,14 +1000,12 @@
         "优衣库"
       ],
       "description": "优衣库",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-uniqlo",
       "status": "active",
       "priority": 101,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Coach",
@@ -1075,14 +1022,12 @@
         "轻奢箱包"
       ],
       "description": "轻奢箱包",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-coach",
       "status": "active",
       "priority": 102,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "TJ Maxx",
@@ -1099,14 +1044,12 @@
         "品牌折扣"
       ],
       "description": "品牌折扣",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-tjmaxx",
       "status": "active",
       "priority": 103,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Ross",
@@ -1123,14 +1066,12 @@
         "折扣百货"
       ],
       "description": "折扣百货",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-ross",
       "status": "active",
       "priority": 104,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "lululemon",
@@ -1147,14 +1088,12 @@
         "瑜伽运动"
       ],
       "description": "瑜伽运动",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-lululemon",
       "status": "active",
       "priority": 105,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Sephora",
@@ -1171,14 +1110,12 @@
         "美妆护肤"
       ],
       "description": "美妆护肤",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-sephora",
       "status": "active",
       "priority": 106,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Ulta Beauty",
@@ -1195,14 +1132,12 @@
         "美妆护理"
       ],
       "description": "美妆护理",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-ultabeauty",
       "status": "active",
       "priority": 107,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Estée Lauder",
@@ -1219,14 +1154,12 @@
         "雅诗兰黛"
       ],
       "description": "雅诗兰黛",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-estéelauder",
       "status": "active",
       "priority": 108,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Lancôme",
@@ -1243,14 +1176,12 @@
         "兰蔻"
       ],
       "description": "兰蔻",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-lancôme",
       "status": "active",
       "priority": 109,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Apple",
@@ -1267,14 +1198,12 @@
         "苹果官网"
       ],
       "description": "苹果官网",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-apple",
       "status": "active",
       "priority": 110,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ],
+      "sources": [],
       "brand_id": "apple"
     },
     {
@@ -1292,14 +1221,12 @@
         "三星美国"
       ],
       "description": "三星美国",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-samsung",
       "status": "active",
       "priority": 111,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ],
+      "sources": [],
       "brand_id": "samsung"
     },
     {
@@ -1317,13 +1244,12 @@
         "电脑数码"
       ],
       "description": "电脑数码",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "https://openaa.com/navigation",
       "id": "shop-newegg",
       "status": "active",
       "priority": 112,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/shop.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1343,14 +1269,12 @@
         "摄影数码"
       ],
       "description": "摄影数码",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-bh",
       "status": "active",
       "priority": 113,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Lowe's",
@@ -1367,14 +1291,12 @@
         "家装家居"
       ],
       "description": "家装家居",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-lowes",
       "status": "active",
       "priority": 114,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "IKEA",
@@ -1391,14 +1313,12 @@
         "宜家家居"
       ],
       "description": "宜家家居",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-ikea",
       "status": "active",
       "priority": 115,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "Wayfair",
@@ -1415,14 +1335,12 @@
         "家具家居"
       ],
       "description": "家具家居",
-      "source": "https://go.openaa.com/nav/shop.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "shop-wayfair",
       "status": "active",
       "priority": 116,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/shop.html"
-      ]
+      "sources": []
     },
     {
       "name": "ChatGPT",
@@ -1446,13 +1364,12 @@
         "上下文翻译 · 润色"
       ],
       "description": "综合 AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-chatgpt",
       "status": "active",
       "priority": 117,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": [
@@ -1479,13 +1396,12 @@
         "Google 视频生成"
       ],
       "description": "Google AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-gemini",
       "status": "active",
       "priority": 118,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": [
@@ -1508,13 +1424,12 @@
         "Microsoft AI"
       ],
       "description": "Microsoft AI",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-copilot",
       "status": "active",
       "priority": 119,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1541,13 +1456,12 @@
         "长文分析 · 研究"
       ],
       "description": "写作 · 长文 · 编程",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-claude",
       "status": "active",
       "priority": 120,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1572,13 +1486,12 @@
         "联网研究 · 来源引用"
       ],
       "description": "AI 搜索与研究",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-perplexity",
       "status": "active",
       "priority": 121,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1599,13 +1512,12 @@
         "xAI 通用助手"
       ],
       "description": "xAI 通用助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-grok",
       "status": "active",
       "priority": 122,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1626,14 +1538,12 @@
         "推理 · 编程 · 中文"
       ],
       "description": "推理 · 编程 · 中文",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-deepseek",
       "status": "active",
       "priority": 123,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "豆包",
@@ -1659,13 +1569,12 @@
         "学习 · 问答 · 总结"
       ],
       "description": "对话 · 创作 · 多模态",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-豆包",
       "status": "active",
       "priority": 124,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1686,13 +1595,12 @@
         "阿里通用 AI 助手"
       ],
       "description": "阿里通用 AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-千问",
       "status": "active",
       "priority": 125,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": [
@@ -1719,13 +1627,12 @@
         "长文阅读 · 资料整理"
       ],
       "description": "长文 · 搜索 · 办公",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-kimi",
       "status": "active",
       "priority": 126,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -1748,14 +1655,12 @@
         "写作 · 文件总结"
       ],
       "description": "腾讯 AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-腾讯元宝",
       "status": "active",
       "priority": 127,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ],
+      "sources": [],
       "aliases": []
     },
     {
@@ -1774,14 +1679,12 @@
         "百度 AI 助手"
       ],
       "description": "百度 AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-文心一言",
       "status": "active",
       "priority": 128,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "智谱清言",
@@ -1799,14 +1702,12 @@
         "智谱 AI 助手"
       ],
       "description": "智谱 AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-智谱清言",
       "status": "active",
       "priority": 129,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "讯飞星火",
@@ -1824,14 +1725,12 @@
         "科大讯飞 AI 助手"
       ],
       "description": "科大讯飞 AI 助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-讯飞星火",
       "status": "active",
       "priority": 130,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "纳米 AI",
@@ -1849,14 +1748,12 @@
         "AI 搜索 · 智能体"
       ],
       "description": "AI 搜索 · 智能体",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-纳米ai",
       "status": "active",
       "priority": 131,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "秘塔AI搜索",
@@ -1876,14 +1773,12 @@
         "搜索 · 学术资料"
       ],
       "description": "中文 AI 搜索",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-秘塔ai搜索",
       "status": "active",
       "priority": 132,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ],
+      "sources": [],
       "aliases": []
     },
     {
@@ -1902,14 +1797,12 @@
         "搜索 · 总结 · 学习"
       ],
       "description": "搜索 · 总结 · 学习",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-夸克ai",
       "status": "active",
       "priority": 133,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "WPS AI",
@@ -1927,14 +1820,12 @@
         "文档 · PPT · 表格"
       ],
       "description": "文档 · PPT · 表格",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-wpsai",
       "status": "active",
       "priority": 134,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Notion AI",
@@ -1952,14 +1843,12 @@
         "笔记 · 知识库"
       ],
       "description": "笔记 · 知识库",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-notionai",
       "status": "active",
       "priority": 135,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Grammarly",
@@ -1977,14 +1866,12 @@
         "英文写作辅助"
       ],
       "description": "英文写作辅助",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-grammarly",
       "status": "active",
       "priority": 136,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "通义灵码",
@@ -2002,14 +1889,12 @@
         "阿里 AI 编程助手"
       ],
       "description": "阿里 AI 编程助手",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-通义灵码",
       "status": "active",
       "priority": 137,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "TRAE",
@@ -2027,14 +1912,12 @@
         "AI IDE · Agent 编程"
       ],
       "description": "AI IDE · Agent 编程",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-trae",
       "status": "active",
       "priority": 138,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Muse",
@@ -2052,13 +1935,12 @@
         "AI IDE · Agent 编程"
       ],
       "description": "AI IDE · Agent 编程",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-muse",
       "status": "active",
       "priority": 139,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2079,14 +1961,12 @@
         "腾讯 AI 编程"
       ],
       "description": "腾讯 AI 编程",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-codebuddy",
       "status": "active",
       "priority": 140,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "GitHub Copilot",
@@ -2104,14 +1984,12 @@
         "代码补全 · Agent"
       ],
       "description": "代码补全 · Agent",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-githubcopilot",
       "status": "active",
       "priority": 141,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Cursor",
@@ -2129,14 +2007,12 @@
         "AI 代码编辑器"
       ],
       "description": "AI 代码编辑器",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-cursor",
       "status": "active",
       "priority": 142,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "即梦 AI",
@@ -2156,14 +2032,12 @@
         "图片 · 视频创作"
       ],
       "description": "图片 · 设计 · 视频",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-即梦ai",
       "status": "active",
       "priority": 143,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ],
+      "sources": [],
       "aliases": []
     },
     {
@@ -2184,14 +2058,12 @@
         "文生视频 · 图生视频"
       ],
       "description": "图片 · 视频生成",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-可灵ai",
       "status": "active",
       "priority": 144,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ],
+      "sources": [],
       "aliases": []
     },
     {
@@ -2210,14 +2082,12 @@
         "高质量 AI 绘图"
       ],
       "description": "高质量 AI 绘图",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-midjourney",
       "status": "active",
       "priority": 145,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Adobe Firefly",
@@ -2235,14 +2105,12 @@
         "设计 · 商业创作"
       ],
       "description": "设计 · 商业创作",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-adobefirefly",
       "status": "active",
       "priority": 146,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "海螺 AI",
@@ -2260,14 +2128,12 @@
         "AI 视频生成"
       ],
       "description": "AI 视频生成",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-海螺ai",
       "status": "active",
       "priority": 147,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Runway",
@@ -2285,14 +2151,12 @@
         "AI 视频 · 创意制作"
       ],
       "description": "AI 视频 · 创意制作",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-runway",
       "status": "active",
       "priority": 148,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Sora",
@@ -2310,14 +2174,12 @@
         "OpenAI 视频生成"
       ],
       "description": "OpenAI 视频生成",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-sora",
       "status": "active",
       "priority": 149,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Suno",
@@ -2335,14 +2197,12 @@
         "AI 歌曲生成"
       ],
       "description": "AI 歌曲生成",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-suno",
       "status": "active",
       "priority": 150,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "ElevenLabs",
@@ -2360,14 +2220,12 @@
         "AI 语音 · 配音"
       ],
       "description": "AI 语音 · 配音",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-elevenlabs",
       "status": "active",
       "priority": 151,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Udio",
@@ -2385,14 +2243,12 @@
         "AI 音乐生成"
       ],
       "description": "AI 音乐生成",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-udio",
       "status": "active",
       "priority": 152,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "百度翻译",
@@ -2410,14 +2266,12 @@
         "中英 · 多语言"
       ],
       "description": "中英 · 多语言",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-百度翻译",
       "status": "active",
       "priority": 153,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "有道翻译",
@@ -2435,14 +2289,12 @@
         "翻译 · 词典 · 学习"
       ],
       "description": "翻译 · 词典 · 学习",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-有道翻译",
       "status": "active",
       "priority": 154,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Google 翻译",
@@ -2462,13 +2314,12 @@
         "热门"
       ],
       "description": "全球多语言翻译",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "https://openaa.com/navigation",
       "id": "ai-google翻译",
       "status": "active",
       "priority": 155,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/ai.html",
         "https://openaa.com/navigation"
       ],
       "aliases": [
@@ -2491,14 +2342,12 @@
         "自然语言翻译"
       ],
       "description": "自然语言翻译",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-deepl",
       "status": "active",
       "priority": 156,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "NotebookLM",
@@ -2516,14 +2365,12 @@
         "资料库 · 学习研究"
       ],
       "description": "资料库 · 学习研究",
-      "source": "https://go.openaa.com/nav/ai.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "ai-notebooklm",
       "status": "active",
       "priority": 157,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/ai.html"
-      ]
+      "sources": []
     },
     {
       "name": "Chase",
@@ -2540,13 +2387,12 @@
         "大通银行"
       ],
       "description": "大通银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-chase",
       "status": "active",
       "priority": 158,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2566,13 +2412,12 @@
         "美国银行"
       ],
       "description": "美国银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-bankofamerica",
       "status": "active",
       "priority": 159,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2592,13 +2437,12 @@
         "富国银行"
       ],
       "description": "富国银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-wellsfargo",
       "status": "active",
       "priority": 160,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2618,13 +2462,12 @@
         "花旗银行"
       ],
       "description": "花旗银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-citi",
       "status": "active",
       "priority": 161,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2644,13 +2487,12 @@
         "银行 · 信用卡"
       ],
       "description": "银行 · 信用卡",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-capitalone",
       "status": "active",
       "priority": 162,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2670,14 +2512,12 @@
         "美国合众银行"
       ],
       "description": "美国合众银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-usbank",
       "status": "active",
       "priority": 163,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "PNC",
@@ -2694,13 +2534,12 @@
         "银行服务"
       ],
       "description": "银行服务",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-pnc",
       "status": "active",
       "priority": 164,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2720,13 +2559,12 @@
         "美国个人银行"
       ],
       "description": "美国个人银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-tdbank",
       "status": "active",
       "priority": 165,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": [
@@ -2748,14 +2586,12 @@
         "中国银行美国官网"
       ],
       "description": "中国银行美国官网",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-中国银行",
       "status": "active",
       "priority": 166,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "华美银行",
@@ -2772,14 +2608,12 @@
         "East West Bank"
       ],
       "description": "East West Bank",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-华美银行",
       "status": "active",
       "priority": 167,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "国泰银行",
@@ -2796,14 +2630,12 @@
         "Cathay Bank"
       ],
       "description": "Cathay Bank",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-国泰银行",
       "status": "active",
       "priority": 168,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "American Express",
@@ -2820,13 +2652,12 @@
         "运通信用卡"
       ],
       "description": "运通信用卡",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-americanexpress",
       "status": "active",
       "priority": 169,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": [
@@ -2848,13 +2679,12 @@
         "信用卡 · 银行"
       ],
       "description": "信用卡 · 银行",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "https://openaa.com/navigation",
       "id": "bank-discover",
       "status": "active",
       "priority": 170,
       "updated_at": "2026-12-13",
       "sources": [
-        "https://go.openaa.com/nav/bank.html",
         "https://openaa.com/navigation"
       ],
       "aliases": []
@@ -2874,14 +2704,12 @@
         "大通信用卡"
       ],
       "description": "大通信用卡",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-chasecards",
       "status": "active",
       "priority": 171,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Capital One Cards",
@@ -2898,14 +2726,12 @@
         "Capital One 信用卡"
       ],
       "description": "Capital One 信用卡",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-capitalonecards",
       "status": "active",
       "priority": 172,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Zelle",
@@ -2922,14 +2748,12 @@
         "美国银行间转账"
       ],
       "description": "美国银行间转账",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-zelle",
       "status": "active",
       "priority": 173,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "PayPal",
@@ -2946,14 +2770,12 @@
         "在线支付"
       ],
       "description": "在线支付",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-paypal",
       "status": "active",
       "priority": 174,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Venmo",
@@ -2970,14 +2792,12 @@
         "个人转账支付"
       ],
       "description": "个人转账支付",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-venmo",
       "status": "active",
       "priority": 175,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Wise",
@@ -2994,14 +2814,12 @@
         "国际汇款"
       ],
       "description": "国际汇款",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-wise",
       "status": "active",
       "priority": 176,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Cash App",
@@ -3018,14 +2836,12 @@
         "手机支付转账"
       ],
       "description": "手机支付转账",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-cashapp",
       "status": "active",
       "priority": 177,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Fidelity",
@@ -3042,14 +2858,12 @@
         "投资 · 退休账户"
       ],
       "description": "投资 · 退休账户",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-fidelity",
       "status": "active",
       "priority": 178,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Charles Schwab",
@@ -3066,14 +2880,12 @@
         "证券 · 投资"
       ],
       "description": "证券 · 投资",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-charlesschwab",
       "status": "active",
       "priority": 179,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Vanguard",
@@ -3090,14 +2902,12 @@
         "基金 · 长期投资"
       ],
       "description": "基金 · 长期投资",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-vanguard",
       "status": "active",
       "priority": 180,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Robinhood",
@@ -3114,14 +2924,12 @@
         "股票投资平台"
       ],
       "description": "股票投资平台",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-robinhood",
       "status": "active",
       "priority": 181,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "AnnualCreditReport",
@@ -3138,14 +2946,12 @@
         "官方免费信用报告入口"
       ],
       "description": "官方免费信用报告入口",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-annualcreditreport",
       "status": "active",
       "priority": 182,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Experian",
@@ -3162,14 +2968,12 @@
         "信用报告机构"
       ],
       "description": "信用报告机构",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-experian",
       "status": "active",
       "priority": 183,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Equifax",
@@ -3186,14 +2990,12 @@
         "信用报告机构"
       ],
       "description": "信用报告机构",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-equifax",
       "status": "active",
       "priority": 184,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "TransUnion",
@@ -3210,14 +3012,12 @@
         "信用报告机构"
       ],
       "description": "信用报告机构",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-transunion",
       "status": "active",
       "priority": 185,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "Credit Karma",
@@ -3234,14 +3034,12 @@
         "免费信用分查询"
       ],
       "description": "免费信用分查询",
-      "source": "https://go.openaa.com/nav/bank.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "bank-creditkarma",
       "status": "active",
       "priority": 186,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/bank.html"
-      ]
+      "sources": []
     },
     {
       "name": "加州 DMV",
@@ -3260,14 +3058,12 @@
         "California"
       ],
       "description": "California",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-加州dmv",
       "status": "active",
       "priority": 187,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "佛州 FLHSMV",
@@ -3286,14 +3082,12 @@
         "Florida"
       ],
       "description": "Florida",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-佛州flhsmv",
       "status": "active",
       "priority": 188,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "德州 TxDMV",
@@ -3312,14 +3106,12 @@
         "Texas"
       ],
       "description": "Texas",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-德州txdmv",
       "status": "active",
       "priority": 189,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "麻州 RMV",
@@ -3338,14 +3130,12 @@
         "Massachusetts"
       ],
       "description": "Massachusetts",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-麻州rmv",
       "status": "active",
       "priority": 190,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "康州 DMV",
@@ -3364,14 +3154,12 @@
         "Connecticut"
       ],
       "description": "Connecticut",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-康州dmv",
       "status": "active",
       "priority": 191,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "乔治亚 DDS",
@@ -3390,14 +3178,12 @@
         "Georgia"
       ],
       "description": "Georgia",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-乔治亚dds",
       "status": "active",
       "priority": 192,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "伊利诺伊州",
@@ -3417,14 +3203,12 @@
         "Illinois"
       ],
       "description": "Driver Services",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-伊利诺伊州",
       "status": "active",
       "priority": 193,
       "updated_at": "2026-12-14",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "马里兰 MVA",
@@ -3443,14 +3227,12 @@
         "Maryland"
       ],
       "description": "Maryland",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-马里兰mva",
       "status": "active",
       "priority": 194,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "华盛顿州 DOL",
@@ -3469,14 +3251,12 @@
         "Washington"
       ],
       "description": "Washington",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-华盛顿州dol",
       "status": "active",
       "priority": 195,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "俄勒冈 DMV",
@@ -3495,14 +3275,12 @@
         "Oregon"
       ],
       "description": "Oregon",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-俄勒冈dmv",
       "status": "active",
       "priority": 196,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "科罗拉多 DMV",
@@ -3521,14 +3299,12 @@
         "Colorado"
       ],
       "description": "Colorado",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-科罗拉多dmv",
       "status": "active",
       "priority": 197,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "亚利桑那 MVD",
@@ -3547,14 +3323,12 @@
         "Arizona"
       ],
       "description": "Arizona",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-亚利桑那mvd",
       "status": "active",
       "priority": 198,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "内华达 DMV",
@@ -3573,14 +3347,12 @@
         "Nevada"
       ],
       "description": "Nevada",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-内华达dmv",
       "status": "active",
       "priority": 199,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "北卡 DMV",
@@ -3599,14 +3371,12 @@
         "North Carolina"
       ],
       "description": "North Carolina",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-北卡dmv",
       "status": "active",
       "priority": 200,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "南卡 DMV",
@@ -3625,14 +3395,12 @@
         "South Carolina"
       ],
       "description": "South Carolina",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-南卡dmv",
       "status": "active",
       "priority": 201,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "田纳西州",
@@ -3652,14 +3420,12 @@
         "Tennessee"
       ],
       "description": "Driver Services",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-田纳西州",
       "status": "active",
       "priority": 202,
       "updated_at": "2026-12-14",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "俄亥俄 BMV",
@@ -3678,14 +3444,12 @@
         "Ohio"
       ],
       "description": "Ohio",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-俄亥俄bmv",
       "status": "active",
       "priority": 203,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "密歇根州 SOS",
@@ -3704,14 +3468,12 @@
         "Michigan"
       ],
       "description": "Michigan",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-密歇根州sos",
       "status": "active",
       "priority": 204,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "威斯康星 DMV",
@@ -3730,14 +3492,12 @@
         "Wisconsin"
       ],
       "description": "Wisconsin",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-威斯康星dmv",
       "status": "active",
       "priority": 205,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "明尼苏达 DVS",
@@ -3756,14 +3516,12 @@
         "Minnesota"
       ],
       "description": "Minnesota",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-明尼苏达dvs",
       "status": "active",
       "priority": 206,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "华盛顿特区 DMV",
@@ -3782,14 +3540,12 @@
         "District of Columbia"
       ],
       "description": "District of Columbia",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-华盛顿特区dmv",
       "status": "active",
       "priority": 207,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "阿拉巴马州 ALEA",
@@ -3808,14 +3564,12 @@
         "Alabama"
       ],
       "description": "Alabama",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-阿拉巴马州alea",
       "status": "active",
       "priority": 208,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "阿拉斯加 DMV",
@@ -3834,14 +3588,12 @@
         "Alaska"
       ],
       "description": "Alaska",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-阿拉斯加dmv",
       "status": "active",
       "priority": 209,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "阿肯色州 DFA",
@@ -3860,14 +3612,12 @@
         "Arkansas"
       ],
       "description": "Arkansas",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-阿肯色州dfa",
       "status": "active",
       "priority": 210,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "特拉华 DMV",
@@ -3886,14 +3636,12 @@
         "Delaware"
       ],
       "description": "Delaware",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-特拉华dmv",
       "status": "active",
       "priority": 211,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "夏威夷 DMV",
@@ -3912,14 +3660,12 @@
         "Hawaii"
       ],
       "description": "Hawaii",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-夏威夷dmv",
       "status": "active",
       "priority": 212,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "爱达荷 DMV",
@@ -3938,14 +3684,12 @@
         "Idaho"
       ],
       "description": "Idaho",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-爱达荷dmv",
       "status": "active",
       "priority": 213,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "印第安纳 BMV",
@@ -3964,14 +3708,12 @@
         "Indiana"
       ],
       "description": "Indiana",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-印第安纳bmv",
       "status": "active",
       "priority": 214,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "爱荷华 DOT",
@@ -3990,14 +3732,12 @@
         "Iowa"
       ],
       "description": "Iowa",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-爱荷华dot",
       "status": "active",
       "priority": 215,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "堪萨斯州 DOR",
@@ -4016,14 +3756,12 @@
         "Kansas"
       ],
       "description": "Kansas",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-堪萨斯州dor",
       "status": "active",
       "priority": 216,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "肯塔基州",
@@ -4042,14 +3780,12 @@
         "Kentucky"
       ],
       "description": "Kentucky",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-肯塔基州",
       "status": "active",
       "priority": 217,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "路易斯安那 OMV",
@@ -4068,14 +3804,12 @@
         "Louisiana"
       ],
       "description": "Louisiana",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-路易斯安那omv",
       "status": "active",
       "priority": 218,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "缅因 BMV",
@@ -4094,14 +3828,12 @@
         "Maine"
       ],
       "description": "Maine",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-缅因bmv",
       "status": "active",
       "priority": 219,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "密西西比州 DPS",
@@ -4120,14 +3852,12 @@
         "Mississippi"
       ],
       "description": "Mississippi",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-密西西比州dps",
       "status": "active",
       "priority": 220,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "密苏里州 DOR",
@@ -4146,14 +3876,12 @@
         "Missouri"
       ],
       "description": "Missouri",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-密苏里州dor",
       "status": "active",
       "priority": 221,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "蒙大拿 MVD",
@@ -4172,14 +3900,12 @@
         "Montana"
       ],
       "description": "Montana",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-蒙大拿mvd",
       "status": "active",
       "priority": 222,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "内布拉斯加 DMV",
@@ -4198,14 +3924,12 @@
         "Nebraska"
       ],
       "description": "Nebraska",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-内布拉斯加dmv",
       "status": "active",
       "priority": 223,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "新罕布什尔 DMV",
@@ -4224,14 +3948,12 @@
         "New Hampshire"
       ],
       "description": "New Hampshire",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-新罕布什尔dmv",
       "status": "active",
       "priority": 224,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "新墨西哥 MVD",
@@ -4250,14 +3972,12 @@
         "New Mexico"
       ],
       "description": "New Mexico",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-新墨西哥mvd",
       "status": "active",
       "priority": 225,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "北达科他 DOT",
@@ -4276,14 +3996,12 @@
         "North Dakota"
       ],
       "description": "North Dakota",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-北达科他dot",
       "status": "active",
       "priority": 226,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "俄克拉荷马州",
@@ -4303,14 +4021,12 @@
         "Oklahoma"
       ],
       "description": "Service Oklahoma",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-俄克拉荷马州",
       "status": "active",
       "priority": 227,
       "updated_at": "2026-12-14",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "罗德岛 DMV",
@@ -4329,14 +4045,12 @@
         "Rhode Island"
       ],
       "description": "Rhode Island",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-罗德岛dmv",
       "status": "active",
       "priority": 228,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "南达科他州 DPS",
@@ -4355,14 +4069,12 @@
         "South Dakota"
       ],
       "description": "South Dakota",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-南达科他州dps",
       "status": "active",
       "priority": 229,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "犹他 DMV",
@@ -4381,14 +4093,12 @@
         "Utah"
       ],
       "description": "Utah",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-犹他dmv",
       "status": "active",
       "priority": 230,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "佛蒙特 DMV",
@@ -4407,14 +4117,12 @@
         "Vermont"
       ],
       "description": "Vermont",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-佛蒙特dmv",
       "status": "active",
       "priority": 231,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "弗吉尼亚 DMV",
@@ -4433,14 +4141,12 @@
         "Virginia"
       ],
       "description": "Virginia",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-弗吉尼亚dmv",
       "status": "active",
       "priority": 232,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "西弗吉尼亚 DMV",
@@ -4459,14 +4165,12 @@
         "West Virginia"
       ],
       "description": "West Virginia",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-西弗吉尼亚dmv",
       "status": "active",
       "priority": 233,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "怀俄明州 DOT",
@@ -4485,14 +4189,12 @@
         "Wyoming"
       ],
       "description": "Wyoming",
-      "source": "https://go.openaa.com/nav/dmv.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "dmv-怀俄明州dot",
       "status": "active",
       "priority": 234,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/dmv.html"
-      ]
+      "sources": []
     },
     {
       "name": "DMV驾照题库",
@@ -4763,29 +4465,6 @@
       ]
     },
     {
-      "name": "DMV官方入口",
-      "description": "各州 DMV 官方导航入口。",
-      "type": "机构",
-      "region": "全国",
-      "links": {
-        "web": "https://go.openaa.com/nav/dmv.html"
-      },
-      "categories": [
-        "政府办事"
-      ],
-      "keywords": [
-        "政府办事"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-dmv官方入口",
-      "status": "active",
-      "priority": 311,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
       "name": "SSA",
       "description": "社保号与社保服务。",
       "type": "机构",
@@ -4918,29 +4597,6 @@
       "id": "main-中国驻纽约总领馆",
       "status": "active",
       "priority": 317,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "更多",
-      "description": "整合更多的各类银行",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://go.openaa.com/nav/bank.html"
-      },
-      "categories": [
-        "银行金融"
-      ],
-      "keywords": [
-        "银行金融"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-更多",
-      "status": "active",
-      "priority": 318,
       "updated_at": "2026-12-13",
       "sources": [
         "https://openaa.com/navigation"
@@ -5217,29 +4873,6 @@
       "id": "main-deepseek",
       "status": "active",
       "priority": 330,
-      "updated_at": "2026-12-13",
-      "sources": [
-        "https://openaa.com/navigation"
-      ]
-    },
-    {
-      "name": "更多",
-      "description": "整合更多分类购物",
-      "type": "网站",
-      "region": "全国",
-      "links": {
-        "web": "https://go.openaa.com/nav/shop.html"
-      },
-      "categories": [
-        "购物"
-      ],
-      "keywords": [
-        "购物"
-      ],
-      "source": "https://openaa.com/navigation",
-      "id": "main-更多-2",
-      "status": "active",
-      "priority": 331,
       "updated_at": "2026-12-13",
       "sources": [
         "https://openaa.com/navigation"

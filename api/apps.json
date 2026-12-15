@@ -21,8 +21,7 @@
       "source": "https://apps.apple.com/us/app/wechat/id414478124",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://apps.apple.com/us/app/wechat/id414478124",
-        "https://go.openaa.com/nav/apps.html"
+        "https://apps.apple.com/us/app/wechat/id414478124"
       ],
       "categories": [
         "常用APP",
@@ -59,8 +58,7 @@
       "source": "https://apps.apple.com/us/app/google-maps/id585027354",
       "updated_at": "2026-12-13",
       "sources": [
-        "https://apps.apple.com/us/app/google-maps/id585027354",
-        "https://go.openaa.com/nav/apps.html"
+        "https://apps.apple.com/us/app/google-maps/id585027354"
       ],
       "categories": [
         "常用APP",
@@ -125,14 +123,12 @@
       ],
       "description": "美国常用即时通讯应用。",
       "official_url": "https://www.whatsapp.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-whatsapp",
       "status": "active",
       "priority": 29,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "QQ",
@@ -158,14 +154,12 @@
       ],
       "description": "中国应用；部分功能和商店供应情况可能受地区影响。",
       "official_url": "https://im.qq.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-qq",
       "status": "active",
       "priority": 30,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Telegram",
@@ -191,14 +185,12 @@
       ],
       "description": "即时通讯应用；请从官方商店页面下载。",
       "official_url": "https://telegram.org/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-telegram",
       "status": "active",
       "priority": 31,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Facebook",
@@ -224,14 +216,12 @@
       ],
       "description": "社交网络与本地社群。",
       "official_url": "https://www.facebook.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-facebook",
       "status": "active",
       "priority": 32,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Instagram",
@@ -257,14 +247,12 @@
       ],
       "description": "照片、短视频与社交平台。",
       "official_url": "https://www.instagram.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-instagram",
       "status": "active",
       "priority": 33,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "TikTok",
@@ -290,14 +278,12 @@
       ],
       "description": "国际版短视频平台；与中国大陆版抖音不是同一个应用。",
       "official_url": "https://www.tiktok.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-tiktok",
       "status": "active",
       "priority": 34,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "小红书 REDnote",
@@ -324,14 +310,12 @@
       ],
       "description": "商店名称可能显示 REDnote；中国与美国地区供应情况可能不同。",
       "official_url": "https://www.xiaohongshu.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-小红书rednote",
       "status": "active",
       "priority": 35,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "微博 Weibo",
@@ -356,14 +340,12 @@
       ],
       "description": "中国社交媒体应用。",
       "official_url": "https://weibo.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-微博weibo",
       "status": "active",
       "priority": 36,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "YouTube",
@@ -389,14 +371,12 @@
       ],
       "description": "视频、直播与创作者内容。",
       "official_url": "https://www.youtube.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-youtube",
       "status": "active",
       "priority": 37,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "企业微信 WeCom",
@@ -422,14 +402,12 @@
       ],
       "description": "企业沟通与办公；需确认企业是否使用。",
       "official_url": "https://work.weixin.qq.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-企业微信wecom",
       "status": "active",
       "priority": 38,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "钉钉 DingTalk",
@@ -455,14 +433,12 @@
       ],
       "description": "中国企业常用协作工具。",
       "official_url": "https://www.dingtalk.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-钉钉dingtalk",
       "status": "active",
       "priority": 39,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Gmail",
@@ -488,14 +464,12 @@
       ],
       "description": "Google 邮箱服务。",
       "official_url": "https://mail.google.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-gmail",
       "status": "active",
       "priority": 40,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Google 云端硬盘 Google Drive",
@@ -521,14 +495,12 @@
       ],
       "description": "文件存储、共享与协作。",
       "official_url": "https://drive.google.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-google云端硬盘googledrive",
       "status": "active",
       "priority": 41,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "谷歌翻译 Google Translate",
@@ -554,14 +526,12 @@
       ],
       "description": "文字、语音与相机翻译。",
       "official_url": "https://translate.google.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-谷歌翻译googletranslate",
       "status": "active",
       "priority": 42,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "ChatGPT",
@@ -589,14 +559,12 @@
       ],
       "description": "OpenAI 官方应用；认准开发者 OpenAI。",
       "official_url": "https://chatgpt.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-chatgpt",
       "status": "active",
       "priority": 43,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "苹果地图 Apple Maps",
@@ -621,14 +589,12 @@
       ],
       "description": "iPhone 内置地图；Android 不提供同等官方应用。",
       "official_url": "https://www.apple.com/maps/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-苹果地图applemaps",
       "status": "active",
       "priority": 44,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ],
+      "sources": [],
       "brand_id": "apple"
     },
     {
@@ -655,14 +621,12 @@
       ],
       "description": "社区路况与驾车导航。",
       "official_url": "https://www.waze.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-waze",
       "status": "active",
       "priority": 45,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "优步 Uber",
@@ -688,14 +652,12 @@
       ],
       "description": "打车与出行服务；价格和服务范围因地区而异。",
       "official_url": "https://www.uber.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-优步uber",
       "status": "active",
       "priority": 46,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Lyft",
@@ -721,14 +683,12 @@
       ],
       "description": "美国常见网约车平台。",
       "official_url": "https://www.lyft.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-lyft",
       "status": "active",
       "priority": 47,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "爱彼迎 Airbnb",
@@ -755,14 +715,12 @@
       ],
       "description": "短租住宿与体验预订。",
       "official_url": "https://www.airbnb.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-爱彼迎airbnb",
       "status": "active",
       "priority": 48,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Expedia",
@@ -788,14 +746,12 @@
       ],
       "description": "机票、酒店和旅行预订。",
       "official_url": "https://www.expedia.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-expedia",
       "status": "active",
       "priority": 49,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "携程国际版 Trip.com",
@@ -822,14 +778,12 @@
       ],
       "description": "国际旅行预订；与中国大陆携程 App 版本有所区别。",
       "official_url": "https://www.trip.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-携程国际版tripcom",
       "status": "active",
       "priority": 50,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "铁路12306 China Railway 12306",
@@ -855,14 +809,12 @@
       ],
       "description": "中国铁路官方购票应用；主要服务中国境内铁路出行。",
       "official_url": "https://www.12306.cn/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-铁路12306chinarailway12306",
       "status": "active",
       "priority": 51,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "淘宝 Taobao",
@@ -888,14 +840,12 @@
       ],
       "description": "中国电商平台；美国区商店供应情况可能变化。",
       "official_url": "https://www.taobao.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-淘宝taobao",
       "status": "active",
       "priority": 52,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "支付宝 Alipay",
@@ -921,14 +871,12 @@
       ],
       "description": "中国支付应用；海外账户及功能可能有限制。",
       "official_url": "https://www.alipay.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-支付宝alipay",
       "status": "active",
       "priority": 53,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "亚马逊 Amazon Shopping",
@@ -954,14 +902,12 @@
       ],
       "description": "美国常用综合购物平台。",
       "official_url": "https://www.amazon.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-亚马逊amazonshopping",
       "status": "active",
       "priority": 54,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "沃尔玛 Walmart",
@@ -986,14 +932,12 @@
       ],
       "description": "购物、门店服务与订单管理。",
       "official_url": "https://www.walmart.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-沃尔玛walmart",
       "status": "active",
       "priority": 55,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ],
+      "sources": [],
       "brand_id": "walmart"
     },
     {
@@ -1019,14 +963,12 @@
       ],
       "description": "美国零售与门店自提服务。",
       "official_url": "https://www.target.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-target",
       "status": "active",
       "priority": 56,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "好市多 Costco",
@@ -1051,14 +993,12 @@
       ],
       "description": "会员制零售商；部分功能需会员。",
       "official_url": "https://www.costco.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-好市多costco",
       "status": "active",
       "priority": 57,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ],
+      "sources": [],
       "brand_id": "costco"
     },
     {
@@ -1084,14 +1024,12 @@
       ],
       "description": "跨境购物平台。",
       "official_url": "https://www.temu.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-temu",
       "status": "active",
       "priority": 58,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "DoorDash",
@@ -1116,14 +1054,12 @@
       ],
       "description": "美国外卖与本地配送服务。",
       "official_url": "https://www.doordash.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-doordash",
       "status": "active",
       "priority": 59,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Uber Eats",
@@ -1149,14 +1085,12 @@
       ],
       "description": "餐饮外卖与配送。",
       "official_url": "https://www.ubereats.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-ubereats",
       "status": "active",
       "priority": 60,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Grubhub",
@@ -1181,14 +1115,12 @@
       ],
       "description": "餐饮外卖平台。",
       "official_url": "https://www.grubhub.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-grubhub",
       "status": "active",
       "priority": 61,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Instacart",
@@ -1213,14 +1145,12 @@
       ],
       "description": "超市杂货配送与自提。",
       "official_url": "https://www.instacart.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-instacart",
       "status": "active",
       "priority": 62,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Yelp",
@@ -1246,14 +1176,12 @@
       ],
       "description": "查找餐厅、商家和用户评价。",
       "official_url": "https://www.yelp.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-yelp",
       "status": "active",
       "priority": 63,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "大通银行 Chase Mobile",
@@ -1279,14 +1207,12 @@
       ],
       "description": "银行账户、信用卡和转账服务。",
       "official_url": "https://www.chase.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-大通银行chasemobile",
       "status": "active",
       "priority": 64,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "美国银行 Bank of America",
@@ -1312,14 +1238,12 @@
       ],
       "description": "银行账户、信用卡与移动存款。",
       "official_url": "https://www.bankofamerica.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-美国银行bankofamerica",
       "status": "active",
       "priority": 65,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "富国银行 Wells Fargo Mobile",
@@ -1344,14 +1268,12 @@
       ],
       "description": "银行账户与金融服务。",
       "official_url": "https://www.wellsfargo.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-富国银行wellsfargomobile",
       "status": "active",
       "priority": 66,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Zelle",
@@ -1376,14 +1298,12 @@
       ],
       "description": "美国银行间转账网络；通常通过参与银行 App 使用。",
       "official_url": "https://www.zellepay.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-zelle",
       "status": "active",
       "priority": 67,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Venmo",
@@ -1408,14 +1328,12 @@
       ],
       "description": "个人间付款；使用前了解费用和隐私设置。",
       "official_url": "https://venmo.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-venmo",
       "status": "active",
       "priority": 68,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "PayPal",
@@ -1440,14 +1358,12 @@
       ],
       "description": "线上支付与个人转账。",
       "official_url": "https://www.paypal.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-paypal",
       "status": "active",
       "priority": 69,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Cash App",
@@ -1473,14 +1389,12 @@
       ],
       "description": "付款与金融服务；功能因资格和地区而异。",
       "official_url": "https://cash.app/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-cashapp",
       "status": "active",
       "priority": 70,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Wise",
@@ -1506,14 +1420,12 @@
       ],
       "description": "国际汇款与多币种账户。",
       "official_url": "https://wise.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-wise",
       "status": "active",
       "priority": 71,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Remitly",
@@ -1538,14 +1450,12 @@
       ],
       "description": "国际汇款服务；费用和到账时间以实际报价为准。",
       "official_url": "https://www.remitly.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-remitly",
       "status": "active",
       "priority": 72,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "美国邮政 USPS Mobile",
@@ -1572,14 +1482,12 @@
       ],
       "description": "美国邮政官方移动服务。",
       "official_url": "https://www.usps.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-美国邮政uspsmobile",
       "status": "active",
       "priority": 73,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "UPS",
@@ -1605,14 +1513,12 @@
       ],
       "description": "包裹追踪、寄件与取件管理。",
       "official_url": "https://www.ups.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-ups",
       "status": "active",
       "priority": 74,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "FedEx FedEx Mobile",
@@ -1637,14 +1543,12 @@
       ],
       "description": "包裹追踪与寄件管理。",
       "official_url": "https://www.fedex.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-fedexfedexmobile",
       "status": "active",
       "priority": 75,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Indeed Indeed Job Search",
@@ -1671,14 +1575,12 @@
       ],
       "description": "美国招聘与求职平台。",
       "official_url": "https://www.indeed.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-indeedindeedjobsearch",
       "status": "active",
       "priority": 76,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "领英 LinkedIn",
@@ -1704,14 +1606,12 @@
       ],
       "description": "职业社交、招聘与行业人脉。",
       "official_url": "https://www.linkedin.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-领英linkedin",
       "status": "active",
       "priority": 77,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "ZipRecruiter",
@@ -1737,14 +1637,12 @@
       ],
       "description": "美国求职与招聘平台。",
       "official_url": "https://www.ziprecruiter.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-ziprecruiter",
       "status": "active",
       "priority": 78,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Zillow Zillow Real Estate",
@@ -1771,14 +1669,12 @@
       ],
       "description": "房屋买卖、出租信息与估价工具。",
       "official_url": "https://www.zillow.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-zillowzillowrealestate",
       "status": "active",
       "priority": 79,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Apartments.com",
@@ -1804,14 +1700,12 @@
       ],
       "description": "美国公寓租赁搜索。",
       "official_url": "https://www.apartments.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-apartmentscom",
       "status": "active",
       "priority": 80,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Google 相册 Google Photos",
@@ -1837,14 +1731,12 @@
       ],
       "description": "照片备份、整理与分享。",
       "official_url": "https://photos.google.com/",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-google相册googlephotos",
       "status": "active",
       "priority": 81,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "name": "Google 身份验证器 Google Authenticator",
@@ -1870,14 +1762,12 @@
       ],
       "description": "两步验证动态验证码工具。",
       "official_url": "https://support.google.com/accounts/answer/1066447",
-      "source": "https://go.openaa.com/nav/apps.html",
+      "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
       "id": "apps-google身份验证器googleauthenticator",
       "status": "active",
       "priority": 82,
       "updated_at": "2026-12-13",
-      "sources": [
-        "https://go.openaa.com/nav/apps.html"
-      ]
+      "sources": []
     },
     {
       "id": "apps-mta-traintime",

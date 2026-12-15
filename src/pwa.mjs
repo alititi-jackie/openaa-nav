@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import pngjs from 'pngjs';
 const {PNG}=pngjs;
-function resizeLogo(size){const src=PNG.sync.read(fs.readFileSync('assets/openaa-ui/assets/brand/logo.png'));const dst=new PNG({width:size,height:size});for(let y=0;y<size;y++)for(let x=0;x<size;x++){const i=(Math.floor(y*src.height/size)*src.width+Math.floor(x*src.width/size))*4;src.data.copy(dst.data,(y*size+x)*4,i,i+4)}return PNG.sync.write(dst)}
+function resizeLogo(src,size){const dst=new PNG({width:size,height:size});for(let y=0;y<size;y++)for(let x=0;x<size;x++){const i=(Math.floor(y*src.height/size)*src.width+Math.floor(x*src.width/size))*4;src.data.copy(dst.data,(y*size+x)*4,i,i+4)}return PNG.sync.write(dst)}
 import {createHash} from 'node:crypto';
 export function pwaFiles(out){
  const paths=Object.keys(out).filter(p=>p.endsWith('index.html')||/^api\/(resources|search-index|brands|regions|region-boundaries)\.json$/.test(p));
@@ -16,6 +16,6 @@ export function pwaFiles(out){
  const list=[...urls].sort();
  const hash=createHash('sha256');for(const [k,v] of Object.entries(out).sort(([a],[b])=>a.localeCompare(b)))hash.update(k).update(v);for(const u of list){const p=u.split('?')[0].slice(1);if(p&&!Object.hasOwn(out,p)&&!/^assets\/pwa-icon-(192|512)\.png$/.test(p)&&!['manifest.webmanifest','offline.html'].includes(p)&&fs.existsSync(p)&&fs.statSync(p).isFile())hash.update(fs.readFileSync(p))}
  const template=fs.readFileSync('src/sw-template.js','utf8');hash.update(template).update(JSON.stringify(manifest)).update(offline);
- const icons={'assets/pwa-icon-192.png':resizeLogo(192),'assets/pwa-icon-512.png':resizeLogo(512)};for(const bytes of Object.values(icons))hash.update(bytes);
+ const logo=PNG.sync.read(fs.readFileSync('assets/openaa-ui/assets/brand/logo.png'));const icons={'assets/pwa-icon-192.png':resizeLogo(logo,192),'assets/pwa-icon-512.png':resizeLogo(logo,512)};for(const bytes of Object.values(icons))hash.update(bytes);
  return {...icons,'manifest.webmanifest':JSON.stringify(manifest,null,2)+'\n','offline.html':offline,'sw.js':template.replace('__CACHE_VERSION__',hash.digest('hex').slice(0,16)).replace('__PRECACHE_URLS__',JSON.stringify(list))};
 }

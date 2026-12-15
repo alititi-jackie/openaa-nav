@@ -8534,29 +8534,6 @@
     ]
   },
   {
-    "name": "纽约景点地址",
-    "description": "纽约及周边华人常去景点 · 地址 · 导航",
-    "type": "工具",
-    "region": "全国",
-    "links": {
-      "web": "https://tools.openaa.com/usa/nyc-attractions/"
-    },
-    "categories": [
-      "热门"
-    ],
-    "keywords": [
-      "热门"
-    ],
-    "source": "https://openaa.com/navigation",
-    "id": "main-纽约景点地址",
-    "status": "active",
-    "priority": 300,
-    "updated_at": "2026-12-13",
-    "sources": [
-      "https://openaa.com/navigation"
-    ]
-  },
-  {
     "name": "手机靓号",
     "description": "美国手机靓号查询",
     "type": "工具",

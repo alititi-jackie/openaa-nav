@@ -12,3 +12,6 @@ test('index excludes absent values and all groups partition without duplicates',
 test('multiword concepts in mixed query and exact names',()=>{assert.ok(all('new york DMV').some(r=>r.id==='nydmv'));assert.ok(all('parque central').some(r=>r.id==='central'));assert.equal(all('美国移民局 USCIS')[0].id,'uscis')});
 
 test('Statue of Liberty search returns exactly two ferry departures instead of the island record',()=>{const ids=all('自由女神像').map(r=>r.id);assert.ok(ids.includes('nyc-自由女神batterypark'));assert.ok(ids.includes('nj-statue-ferry'));assert.ok(!rows.some(r=>r.id==='statue'));});
+
+test('selected subcategory prioritizes results without dropping other matches',()=>{const selected={id:'a',categories:['超市食品']},other={id:'b',categories:['购物']};assert.deepEqual(Groups.prioritize([other,selected],'购物','超市食品','全部'),[selected,other]);assert.deepEqual(Groups.prioritize([other,selected],'购物','全部','全部'),[other,selected]);assert.deepEqual(Groups.prioritize([other,selected],'地址','全部','超市食品'),[selected,other]);});
+test('government directory and SSA appear in correct groups',()=>{const u=rows.find(r=>r.id==='government-uscis-office-locator'),s=rows.find(r=>r.id==='main-ssa');assert.ok(u.categories.includes('政府办事'));assert.equal(Groups.classify(u,'政府办事'),'移民领事');assert.equal(Groups.classify(s,'政府办事'),'税务社保');assert.ok(all('社会安全局').some(r=>r.id==='main-ssa'));});

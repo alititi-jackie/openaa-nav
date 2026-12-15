@@ -1,7 +1,7 @@
 {
   "repository": "alititi-jackie/openaa-ui",
-  "commit": "62f20ba4fe8965b36d630c849f47e44c20d94cea",
-  "version": "0.20.1",
+  "commit": "14f5320922f48588a81abff6d54fa8e8412dd8de",
+  "version": "0.20.2",
   "files": [
     "tokens.css",
     "layout.css",

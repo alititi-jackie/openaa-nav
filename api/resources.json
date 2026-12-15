@@ -10522,15 +10522,20 @@
         "生活服务",
         "交通出行"
       ],
-      "description": "官方交通、出行及服务信息",
+      "description": "机场官方网站，接送旅客前请按航班确认航站楼，不使用机场办公地址导航。",
       "keywords": [
         "机场",
         "航班",
-        "肯尼迪"
+        "肯尼迪",
+        "航站楼",
+        "接机",
+        "送机",
+        "Terminal"
       ],
       "source": "https://www.jfkairport.com/",
       "sources": [
-        "https://www.jfkairport.com/"
+        "https://www.jfkairport.com/",
+        "https://www.jfkairport.com/flights/departures"
       ],
       "status": "active",
       "priority": 386,
@@ -10548,15 +10553,20 @@
         "生活服务",
         "交通出行"
       ],
-      "description": "官方交通、出行及服务信息",
+      "description": "机场官方网站，接送旅客前请按航班确认航站楼，不使用机场办公地址导航。",
       "keywords": [
         "机场",
         "航班",
-        "拉瓜迪亚"
+        "拉瓜迪亚",
+        "航站楼",
+        "接机",
+        "送机",
+        "Terminal"
       ],
       "source": "https://www.laguardiaairport.com/",
       "sources": [
-        "https://www.laguardiaairport.com/"
+        "https://www.laguardiaairport.com/",
+        "https://www.laguardiaairport.com/flights/airlines"
       ],
       "status": "active",
       "priority": 387,
@@ -10574,15 +10584,20 @@
         "生活服务",
         "交通出行"
       ],
-      "description": "官方交通、出行及服务信息",
+      "description": "机场官方网站，接送旅客前请按航班确认航站楼，不使用机场办公地址导航。",
       "keywords": [
         "机场",
         "航班",
-        "纽瓦克"
+        "纽瓦克",
+        "航站楼",
+        "接机",
+        "送机",
+        "Terminal"
       ],
       "source": "https://www.newarkairport.com/",
       "sources": [
-        "https://www.newarkairport.com/"
+        "https://www.newarkairport.com/",
+        "https://www.newarkairport.com/flights/airlines"
       ],
       "status": "active",
       "priority": 388,
@@ -12230,6 +12245,99 @@
       "official_url": "https://www.amtrak.com/stations/phl",
       "status": "active",
       "priority": 440,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-phl",
+      "name": "费城国际机场 PHL",
+      "type": "网站",
+      "region": "宾州",
+      "links": {
+        "web": "https://www.phl.org/"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "机场官方网站，出发及接机前确认航站楼。",
+      "keywords": [
+        "机场",
+        "航班",
+        "费城",
+        "PHL",
+        "航站楼"
+      ],
+      "source": "https://www.phl.org/",
+      "sources": [
+        "https://www.phl.org/",
+        "https://www.phl.org/getting-around/driving-directions"
+      ],
+      "status": "active",
+      "priority": 441,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "pa-phl-airport",
+      "name": "费城国际机场 PHL（驾车入口）",
+      "type": "机构",
+      "region": "宾州",
+      "address": "8000 Essington Avenue, Philadelphia, PA 19153",
+      "postal_code": "19153",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "description": "机场官方推荐的驾车导航地址，接送旅客请再确认航站楼。",
+      "keywords": [
+        "机场",
+        "费城",
+        "PHL",
+        "Philadelphia International Airport",
+        "接机",
+        "送机"
+      ],
+      "source": "https://www.phl.org/getting-around/driving-directions",
+      "sources": [
+        "https://www.phl.org/getting-around/driving-directions"
+      ],
+      "official_url": "https://www.phl.org/getting-around/driving-directions",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=8000%20Essington%20Avenue%2C%20Philadelphia%2C%20PA%2019153"
+      },
+      "status": "active",
+      "priority": 442,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "nyc-midtown-bus-terminal",
+      "name": "曼哈顿长途汽车总站 Midtown Bus Terminal",
+      "type": "机构",
+      "region": "纽约市",
+      "address": "625 8th Avenue, New York, NY 10018",
+      "postal_code": "10018",
+      "categories": [
+        "纽约地址",
+        "实用"
+      ],
+      "description": "曼哈顿第40至42街、第八至第九大道之间的巴士总站，具体登车位置请查运营商。",
+      "keywords": [
+        "长途汽车站",
+        "巴士总站",
+        "Port Authority Bus Terminal",
+        "PABT",
+        "Midtown Bus Terminal"
+      ],
+      "source": "https://www.panynj.gov/bus-terminals/en/port-authority.html",
+      "sources": [
+        "https://www.panynj.gov/bus-terminals/en/port-authority.html",
+        "https://www.panynj.gov/port-authority/en/help-center/contact-us.html"
+      ],
+      "official_url": "https://www.panynj.gov/bus-terminals/en/port-authority.html",
+      "links": {
+        "web": "https://www.google.com/maps/search/?api=1&query=625%208th%20Avenue%2C%20New%20York%2C%20NY%2010018"
+      },
+      "status": "active",
+      "priority": 443,
       "updated_at": "2026-12-14"
     }
   ]

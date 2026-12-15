@@ -6445,15 +6445,20 @@
         "生活服务",
         "交通出行"
       ],
-      "description": "官方交通、出行及服务信息",
+      "description": "机场官方网站，接送旅客前请按航班确认航站楼，不使用机场办公地址导航。",
       "keywords": [
         "机场",
         "航班",
-        "肯尼迪"
+        "肯尼迪",
+        "航站楼",
+        "接机",
+        "送机",
+        "Terminal"
       ],
       "source": "https://www.jfkairport.com/",
       "sources": [
-        "https://www.jfkairport.com/"
+        "https://www.jfkairport.com/",
+        "https://www.jfkairport.com/flights/departures"
       ],
       "status": "active",
       "priority": 386,
@@ -6471,15 +6476,20 @@
         "生活服务",
         "交通出行"
       ],
-      "description": "官方交通、出行及服务信息",
+      "description": "机场官方网站，接送旅客前请按航班确认航站楼，不使用机场办公地址导航。",
       "keywords": [
         "机场",
         "航班",
-        "拉瓜迪亚"
+        "拉瓜迪亚",
+        "航站楼",
+        "接机",
+        "送机",
+        "Terminal"
       ],
       "source": "https://www.laguardiaairport.com/",
       "sources": [
-        "https://www.laguardiaairport.com/"
+        "https://www.laguardiaairport.com/",
+        "https://www.laguardiaairport.com/flights/airlines"
       ],
       "status": "active",
       "priority": 387,
@@ -6497,15 +6507,20 @@
         "生活服务",
         "交通出行"
       ],
-      "description": "官方交通、出行及服务信息",
+      "description": "机场官方网站，接送旅客前请按航班确认航站楼，不使用机场办公地址导航。",
       "keywords": [
         "机场",
         "航班",
-        "纽瓦克"
+        "纽瓦克",
+        "航站楼",
+        "接机",
+        "送机",
+        "Terminal"
       ],
       "source": "https://www.newarkairport.com/",
       "sources": [
-        "https://www.newarkairport.com/"
+        "https://www.newarkairport.com/",
+        "https://www.newarkairport.com/flights/airlines"
       ],
       "status": "active",
       "priority": 388,
@@ -6644,6 +6659,35 @@
       ],
       "status": "active",
       "priority": 393,
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": "transport-phl",
+      "name": "费城国际机场 PHL",
+      "type": "网站",
+      "region": "宾州",
+      "links": {
+        "web": "https://www.phl.org/"
+      },
+      "categories": [
+        "生活服务",
+        "交通出行"
+      ],
+      "description": "机场官方网站，出发及接机前确认航站楼。",
+      "keywords": [
+        "机场",
+        "航班",
+        "费城",
+        "PHL",
+        "航站楼"
+      ],
+      "source": "https://www.phl.org/",
+      "sources": [
+        "https://www.phl.org/",
+        "https://www.phl.org/getting-around/driving-directions"
+      ],
+      "status": "active",
+      "priority": 441,
       "updated_at": "2026-12-14"
     }
   ]

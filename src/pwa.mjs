@@ -9,6 +9,8 @@ export function pwaFiles(out){
  for(const h of Object.values(out).filter(x=>x.startsWith('<!doctype html')||x.startsWith('<!DOCTYPE html'))){
   for(const m of h.matchAll(/(?:src|href)="(\/assets\/[^"#]+)"/g))urls.add(m[1]);
  }
+ const policyImport = out['assets/nav-family.mjs']?.match(/["'](\.\/openaa-ui\/scripts\/family-links\.mjs\?v=[a-f0-9]+)["']/);
+ if (policyImport) urls.add('/assets/' + policyImport[1].slice(2));
  urls.add('/assets/pwa-register.js');urls.add('/manifest.webmanifest');urls.add('/offline.html');urls.add('/assets/pwa-icon-192.png');urls.add('/assets/pwa-icon-512.png');
  // Use the unmodified shared logo for iOS and generate genuine PNG install icons in build.
  const manifest={id:'/',name:'OpenAA Nav · 综合导航',short_name:'OpenAA Nav',lang:'zh-CN',start_url:'/',scope:'/',display:'standalone',background_color:'#ffffff',theme_color:'#1a73e8',icons:[{src:'/assets/pwa-icon-192.png',sizes:'192x192',type:'image/png',purpose:'any'},{src:'/assets/pwa-icon-512.png',sizes:'512x512',type:'image/png',purpose:'any'}]};

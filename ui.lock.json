@@ -1,7 +1,7 @@
 {
   "repository": "alititi-jackie/openaa-ui",
-  "commit": "46a13df88ac7d1eea596dbc8388f55a56f94e7b4",
-  "version": "0.24.0",
+  "commit": "78ab4aec02c18c3bc46161b0d58d45519c1eaec2",
+  "version": "0.24.1",
   "files": [
     "tokens.css",
     "layout.css",
@@ -32,6 +32,10 @@
     "assets/brand/logo.png",
     "assets/brand/favicon.ico",
     "scripts/family-html.mjs",
-    "scripts/family-links.mjs"
+    "scripts/family-links.mjs",
+    "dialog.css",
+    "dialog.js",
+    "lightbox.css",
+    "lightbox.js"
   ]
 }

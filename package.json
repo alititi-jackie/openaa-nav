@@ -16,6 +16,7 @@
     "exceljs": "4.4.0",
     "us-atlas": "3.0.1",
     "topojson-client": "3.1.0",
-    "pngjs": "7.0.0"
+    "pngjs": "7.0.0",
+    "parse5": "7.3.0"
   }
 }

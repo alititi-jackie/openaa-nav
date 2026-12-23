@@ -26,5 +26,5 @@ test('P1 nav wiring: explicit filters drop other results, bars stay clearable, s
  assert.match(nav,/el\.hidden=searching&&mode==='search'&&id==='sub-categories'/);
  assert.match(nav,/store:type==='APP'\?store:null/);
  assert.match(nav,/if\(\['ios','android'\]\.includes\(p\.get\('store'\)\)\)store=p\.get\('store'\)/);
- assert.doesNotMatch(nav,/NavGroups\.prioritize\(found\.current/);
+ assert.match(nav,/NavGroups\.matchesType\(r,type\)/);
 });

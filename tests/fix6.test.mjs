@@ -8,7 +8,7 @@ test('website overview includes government agencies',()=>{
  for(const name of ['美国国税局 IRS','美国移民局 USCIS','SSA','USA.gov'])assert.match(web,new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));
  const gov=web.match(/政府办事<\/h2>([\s\S]*?)<\/section>/)?.[1]||'';
  assert.ok((gov.match(/nav-resource/g)||[]).length>=13,'government group should list non-DMV agencies');
- assert.match(fs.readFileSync('assets/nav.js','utf8'),/mode==='website'&&type==='网站'&&r\.type==='机构'/);
+ assert.match(fs.readFileSync('assets/nav.js','utf8'),/NavGroups\.matchesType\(r,type\)/);
 });
 test('APP subcategories have no empty group on either store',()=>{
  const apps=active.filter(r=>r.type==='APP');

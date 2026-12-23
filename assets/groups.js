@@ -24,6 +24,6 @@ function groups(rows,k){const buckets=new Map();for(const r of rows){const label
 function filter(rows,k,sub){if(!sub||sub==='全部')return rows;return rows.filter(r=>classify(r,k)===sub||has(r,sub))}
 function matchesSub(r,k,sub){return !sub||sub==='全部'||classify(r,k)===sub||has(r,sub)}
 function matches(r,k,sub,place){return(!place||place==='全部'||has(r,place))&&matchesSub(r,k,sub)}
-function prioritize(rows,k,sub,place){return rows.filter(r=>matches(r,k,sub,place)).concat(rows.filter(r=>!matches(r,k,sub,place)))}
-return {key,classify,groups,filter,isWebsite,prioritize,matches,matchesSub};
+function matchesType(r,type){if(!type||type==='全部')return true;if(type==='网站')return isWebsite(r);if(type==='景点')return Boolean(r.address||r.map_query)||r.type==='景点'||(r.type==='商家'&&r.region!=='全国');return r.type===type}
+return {key,classify,groups,filter,isWebsite,matchesType,matches,matchesSub};
 });

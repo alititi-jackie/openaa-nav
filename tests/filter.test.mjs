@@ -20,7 +20,7 @@ test('P1 APP platform filter drops apps missing the selected store',()=>{
 });
 test('P1 nav wiring: explicit filters drop other results, bars stay clearable, store in URL',()=>{
  const nav=fs.readFileSync('assets/nav.js','utf8');
- assert.match(nav,/const explicit=\(mode==='search'/);
+ assert.match(nav,/const explicit=mode!=='search'/);
  assert.match(nav,/rows=found\.current\.filter\(r=>NavGroups\.matches\(r,groupKey,sub,place\)\);other=\[\]/);
  assert.match(nav,/stores\.hidden=type!=='APP'/);
  assert.match(nav,/el\.hidden=searching&&mode==='search'&&id==='sub-categories'/);

@@ -174,7 +174,7 @@
     "aliases": [
       "Amazon"
     ],
-    "description": "亚马逊"
+    "description": "美国综合电商，网购、日用品与 Prime 会员服务。"
   },
   {
     "id": "walmart",
@@ -203,7 +203,7 @@
     "aliases": [
       "Walmart"
     ],
-    "description": "沃尔玛",
+    "description": "美国大型零售超市，网购与到店取货。",
     "brand_id": "walmart"
   },
   {
@@ -317,7 +317,7 @@
     "aliases": [
       "99 Ranch"
     ],
-    "description": "大华超市"
+    "description": "华人超市，亚洲食品与生鲜杂货。"
   },
   {
     "id": "weee",
@@ -540,7 +540,8 @@
     ],
     "sources": [
       "https://box.openaa.com/"
-    ]
+    ],
+    "description": "OpenAA 百宝箱，汇集常用小工具。"
   },
   {
     "id": "central",
@@ -625,7 +626,8 @@
     ],
     "sources": [
       "https://www.nypl.org/"
-    ]
+    ],
+    "description": "纽约公共图书馆官网，借书、活动与分馆查询。"
   },
   {
     "id": "mta",
@@ -651,7 +653,8 @@
     ],
     "sources": [
       "https://www.mta.info/"
-    ]
+    ],
+    "description": "纽约大都会运输署，地铁、公交与通勤铁路信息。"
   },
   {
     "id": "costco-bk",
@@ -806,7 +809,8 @@
     "sources": [
       "https://apps.apple.com/us/app/apple-support/id1130498044"
     ],
-    "brand_id": "apple"
+    "brand_id": "apple",
+    "description": "苹果官方支持，设备维修与使用帮助。"
   },
   {
     "name": "WhatsApp",
@@ -2888,7 +2892,7 @@
       "购物",
       "优衣库"
     ],
-    "description": "优衣库",
+    "description": "优衣库美国官网，服装网购。",
     "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
     "id": "shop-uniqlo",
     "status": "active",
@@ -3064,7 +3068,7 @@
       "购物",
       "兰蔻"
     ],
-    "description": "兰蔻",
+    "description": "兰蔻美国官网，美妆护肤网购。",
     "source": "旧版 OpenAA 导入资料（原入口已停用，来源待复核）",
     "id": "shop-lancôme",
     "status": "active",
@@ -8116,7 +8120,7 @@
   },
   {
     "name": "OpenAA站内搜索",
-    "description": "OpenAA站内搜索",
+    "description": "搜索 OpenAA 站内招聘、房屋、二手与本地服务。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -8185,7 +8189,7 @@
   },
   {
     "name": "微信传输助手",
-    "description": "",
+    "description": "在电脑与手机之间传输文件和消息。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -8195,7 +8199,9 @@
       "热门"
     ],
     "keywords": [
-      "热门"
+      "微信",
+      "文件传输",
+      "传输助手"
     ],
     "source": "https://openaa.com/navigation",
     "id": "main-微信传输助手",
@@ -8208,7 +8214,7 @@
   },
   {
     "name": "Greyhound长途巴士",
-    "description": "",
+    "description": "美国长途巴士订票与线路查询。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -8769,17 +8775,19 @@
   },
   {
     "name": "今日头条",
-    "description": "",
+    "description": "中文新闻资讯与短视频平台。",
     "type": "网站",
     "region": "全国",
     "links": {
       "web": "https://www.toutiao.com"
     },
     "categories": [
-      "视频"
+      "其它"
     ],
     "keywords": [
-      "视频"
+      "新闻",
+      "资讯",
+      "头条"
     ],
     "source": "https://openaa.com/navigation",
     "id": "main-今日头条",
@@ -9115,7 +9123,7 @@
   },
   {
     "name": "微博",
-    "description": "微博。",
+    "description": "新浪微博，中文社交与资讯平台。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -9184,7 +9192,7 @@
   },
   {
     "name": "GEICO保险",
-    "description": "GEICO",
+    "description": "美国汽车保险报价与保单管理。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -9414,7 +9422,7 @@
   },
   {
     "name": "QQ邮箱",
-    "description": "",
+    "description": "腾讯 QQ 邮箱网页版。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -9424,7 +9432,9 @@
       "其它"
     ],
     "keywords": [
-      "其它"
+      "邮箱",
+      "QQ",
+      "邮件"
     ],
     "source": "https://openaa.com/navigation",
     "id": "main-qq邮箱",
@@ -9483,7 +9493,7 @@
   },
   {
     "name": "知乎",
-    "description": "知乎。",
+    "description": "中文问答与知识分享社区。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -9493,7 +9503,9 @@
       "其它"
     ],
     "keywords": [
-      "其它"
+      "问答",
+      "知乎",
+      "知识"
     ],
     "source": "https://openaa.com/navigation",
     "id": "main-知乎",
@@ -9552,7 +9564,7 @@
   },
   {
     "name": "OpenAA 指南",
-    "description": "",
+    "description": "OpenAA 美国生活实用指南合集。",
     "type": "网站",
     "region": "全国",
     "links": {
@@ -9562,7 +9574,9 @@
       "其它"
     ],
     "keywords": [
-      "其它"
+      "指南",
+      "OpenAA",
+      "攻略"
     ],
     "source": "https://openaa.com/navigation",
     "id": "main-openaa指南",

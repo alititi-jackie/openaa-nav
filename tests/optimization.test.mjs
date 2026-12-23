@@ -4,5 +4,5 @@ test('CSP, slim api, precache and lockfile',()=>{
  const api=fs.readFileSync('api/resources.json','utf8');assert.ok(!api.includes('\n'));assert.doesNotMatch(api,/"sources"|official_source/);
  assert.doesNotMatch(fs.readFileSync('sw.js','utf8'),/region-boundaries/);
  assert.ok(fs.existsSync('package-lock.json'));
- // Workflow npm ci/audit is applied via GitHub web edit (integration cannot push workflow files); do not assert it here or CI fails until that edit lands.
+ // workflow npm ci/audit 走 GitHub 网页编辑，落地前不断言 workflow 内容
 });

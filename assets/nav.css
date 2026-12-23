@@ -37,3 +37,5 @@ html.oa-layout body{display:flex;flex-direction:column}.nav-main{flex:1 0 auto}.
 .nav-region-tag{flex:none;margin-left:auto;color:#8a94a6;font-size:12px;line-height:1.4;white-space:nowrap}
 .nav-resource-heading{justify-content:space-between}
 .nav-resource-heading>.oa-card-title{min-width:0;overflow-wrap:anywhere}
+
+.nav-chip-label{flex:none;align-self:center;color:var(--oa-muted,#667085);font-size:13px;font-weight:600;margin-right:2px}

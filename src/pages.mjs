@@ -37,7 +37,7 @@ return shell(title,content,' data-mode="'+mode+'" data-type="'+type+'" data-regi
 }
 out['search/index.html']=page('全部导航','全部','全美国','全部','search');
 out['dmv/index.html']=page('美国各州 DMV 官网','机构','全美国','政府办事','dmv');
-for(const [t,p] of Object.entries(types))if(p)out[p+'/index.html']=page({'APP':'常用APP','商家':'生活商家','工具':'实用工具','景点':'地址导航','网站':'网站导航','机构':'机构导航'}[t]||t+'导航',t,'全美国','全部',t==='景点'?'address':t==='网站'||t==='机构'?'website':'topic');
+for(const [t,p] of Object.entries(types))if(p)out[p+'/index.html']=t==='景点'?page('地址导航','全部','全美国','纽约地址','address'):page({'APP':'常用APP','商家':'生活商家','工具':'实用工具','网站':'网站导航','机构':'机构导航'}[t]||t+'导航',t,'全美国','全部',t==='网站'||t==='机构'?'website':'topic');
 for(const [r,p] of Object.entries(regions))out['region/'+p+'/index.html']=page(r+'导航','全部',r,'全部','region');
 for(const [c,p] of Object.entries(categories))if(p)out['category/'+p+'/index.html']=page(c==='纽约地址'?'地址导航':c+'导航','全部','全美国',c,c==='纽约地址'?'address':'website');
 out["about/index.html"]=shell("关于本站",'<article class="oa-content"><h1>关于本站</h1><p class="oa-lead">OpenAA Nav 是 OpenAA 旗下的美国华人综合导航平台，让美国华人的生活更简单。</p><h2>我们提供什么</h2><p>汇集购物网站、常用 APP、AI 工具、银行金融、各州 DMV 官网、各地景点及地址、生活商家、实用工具、通讯网络、视频娱乐和社交媒体等公开资源。通过分类入口和综合搜索，方便查找常用网站、应用与地点。</p><h2>使用方式</h2><p>普通导航卡片直达相应网站或应用商店；地址卡片提供地址、地图导航、复制地址及已有的官方信息。首页常用推荐可换一批，无需注册或登录即可浏览。</p><h2>资料来源与维护</h2><p>资料主要整合自 OpenAA 主站、Go 导航及 Tools 纽约地址导航，保留原始来源并逐步整理、去重和核查。本站持续更新和维护导航资料。链接、地址、营业状态及应用供应情况可能变化。请以相关官方网站或实际服务方公布的信息为准。</p><h2>平台定位</h2><p>本站提供信息整理与导航，不代表政府机关、银行、应用商店或所列商家，不经办相关业务，也不保证第三方服务的持续可用性。涉及金融、移民、驾照等事项，请直接通过相关官方渠道办理。</p><h2>联系我们</h2><p>如发现错误链接、地址有误、资料遗漏或涉及权益的问题，欢迎通过 <a href="https://go.openaa.com/feedback/?site=nav" target="_blank" rel="noopener noreferrer">联系与反馈</a> 提出建议。</p><p><a href="/">返回首页</a></p></article>');

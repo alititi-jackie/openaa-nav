@@ -33,3 +33,7 @@
 html.oa-layout body{display:flex;flex-direction:column}.nav-main{flex:1 0 auto}.oa-footer{flex-shrink:0}
 @media(min-width:1200px){.oa-floating-navigation{right:max(12px,calc((100vw - var(--oa-page))/2 - 56px))}}
 @media(max-width:1199px){.nav-main{padding-bottom:120px}.oa-footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}
+
+.nav-region-tag{flex:none;margin-left:auto;color:#8a94a6;font-size:12px;line-height:1.4;white-space:nowrap}
+.nav-resource-heading{justify-content:space-between}
+.nav-resource-heading>.oa-card-title{min-width:0;overflow-wrap:anywhere}

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 const brands=JSON.parse(fs.readFileSync(new URL('../data/brands.json',import.meta.url),'utf8'));
+const regionData=JSON.parse(fs.readFileSync(new URL('../data/regions.json',import.meta.url),'utf8'));
 import * as OpenCC from 'opencc-js';
 import {pinyin} from 'pinyin-pro';
 import Search from '../assets/search.js';
@@ -15,7 +16,23 @@ const categories=variants([r.type,...(r.categories||[])]),keywords=variants(r.ke
 const domains=variants([r.links?.web].map(u=>{try{const host=new URL(u).hostname;return /^(apps\.apple\.com|play\.google\.com|maps\.apple\.com)$/.test(host)||(/(^|\.)google\.com$/.test(host)&&r.address)?'':host}catch{return ''}}));
 const fields=variants([r.description,r.address,r.map_query,r.state,r.region]);
 const phonetic=uniq([r.name,r.description,...(r.aliases||[]),...(r.keywords||[])].filter(x=>/[\u3400-\u9fff]/.test(x)).flatMap(x=>{const s=t2s(x);return [pinyin(s,{toneType:'none',type:'array',nonZh:'removed'}).join(''),pinyin(s,{pattern:'first',toneType:'none',type:'array',nonZh:'removed'}).join('')]}));
-return {id:r.id,names,aliases,keywords,categories,domains,fields,phonetic};
+const stateName=regionData.find(x=>x.kind==='state'&&x.state===r.state)?.name;
+const actual=r.region==='全国'&&stateName?stateName:r.region;
+const regionNames=[...new Set([actual,stateName,...(r.service_regions||[])].filter(Boolean))];
+return {id:r.id,names,aliases,keywords,categories,domains,fields,phonetic,regionNames,serviceRegions:r.service_regions||[]};
 });
-return {schema_version:'2.0',dictionary:{concepts,variants:variantsMap},items};
+const py=x=>[pinyin(x,{toneType:'none',type:'array',nonZh:'removed'}).join(''),pinyin(x,{pattern:'first',toneType:'none',type:'array',nonZh:'removed'}).join('')];
+const communities=[['法拉盛','Flushing'],['布鲁克林','Brooklyn'],['曼哈顿','Manhattan'],['皇后区','Queens'],['布朗克斯','Bronx'],['史坦顿岛','Staten Island'],['长岛','Long Island'],['八大道','8th Avenue'],['唐人街','Chinatown']];
+const regionTerms=[];
+for(const reg of regionData){if(reg.id==='us')continue;
+ const names=reg.id==='ny'?['纽约州','纽约市']:reg.kind==='state'?[reg.name,...regionData.filter(x=>x.parent===reg.id).map(x=>x.name)]:[reg.name];
+ const base=[reg.name,reg.name.replace(/州$|市$/,''),reg.state,reg.code,...py(reg.name)];
+ if(reg.id==='ny')base.push('纽约','New York','NY','niuyue');
+ if(reg.id==='nyc')base.push('NYC','New York City','niuyueshi');
+ if(reg.id==='nj')base.push('新泽西州','xinzexi');
+ if(reg.id==='pa')base.push('宾夕法尼亚','宾夕法尼亚州','Pennsylvania');
+ for(const term of variants(base))if(term.length>=2)regionTerms.push({term,names,code:term===(reg.code||'').toLowerCase()});
+}
+for(const [zh,en] of communities)for(const term of variants([zh,en,...py(zh)]))if(term.length>=2)regionTerms.push({term,names:[],text:variants([zh,en])});
+return {schema_version:'2.0',dictionary:{concepts,variants:variantsMap,regions:regionTerms},items};
 }

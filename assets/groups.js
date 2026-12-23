@@ -23,6 +23,7 @@ function classify(r,k){return (rules[k]||general).find(x=>x[1](r))?.[0]||'其它
 function groups(rows,k){const buckets=new Map();for(const r of rows){const label=classify(r,k);if(!buckets.has(label))buckets.set(label,[]);buckets.get(label).push(r)}const order=[...(rules[k]||general).map(x=>x[0]),'其它'];return [...new Set(order)].filter(x=>buckets.has(x)).map(x=>({name:x,rows:buckets.get(x)}))}
 function filter(rows,k,sub){if(!sub||sub==='全部')return rows;return rows.filter(r=>classify(r,k)===sub||has(r,sub))}
 function matchesSub(r,k,sub){return !sub||sub==='全部'||classify(r,k)===sub||has(r,sub)}
-function prioritize(rows,k,sub,place){const selected=r=>(!place||place==='全部'||has(r,place))&&matchesSub(r,k,sub);return rows.filter(selected).concat(rows.filter(r=>!selected(r)))}
-return {key,classify,groups,filter,isWebsite,prioritize};
+function matches(r,k,sub,place){return(!place||place==='全部'||has(r,place))&&matchesSub(r,k,sub)}
+function prioritize(rows,k,sub,place){return rows.filter(r=>matches(r,k,sub,place)).concat(rows.filter(r=>!matches(r,k,sub,place)))}
+return {key,classify,groups,filter,isWebsite,prioritize,matches,matchesSub};
 });

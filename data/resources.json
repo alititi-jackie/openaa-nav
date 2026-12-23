@@ -571,7 +571,8 @@
     "aliases": [],
     "description": "纽约最著名的大型城市公园，适合散步、拍照和休闲。",
     "address": "Columbus Circle, New York, NY 10019",
-    "postal_code": "10019"
+    "postal_code": "10019",
+    "official_url": "https://www.centralparknyc.org/"
   },
   {
     "id": "liberty",
@@ -688,7 +689,8 @@
     "description": "布鲁克林 36 街附近 Costco 大型会员制超市。",
     "address": "976 3rd Ave Brooklyn, NY 11232",
     "brand_id": "costco",
-    "postal_code": "11232"
+    "postal_code": "11232",
+    "official_url": "https://www.costco.com/warehouse-locations"
   },
   {
     "id": "costco-queens",
@@ -805,7 +807,8 @@
     "source": "https://apps.apple.com/us/app/apple-support/id1130498044",
     "updated_at": "2026-12-13",
     "categories": [
-      "常用APP"
+      "常用APP",
+      "生活服务"
     ],
     "sources": [
       "https://apps.apple.com/us/app/apple-support/id1130498044"
@@ -6135,7 +6138,8 @@
     "priority": 235,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10036"
+    "postal_code": "10036",
+    "official_url": "https://www.timessquarenyc.org/"
   },
   {
     "name": "华尔街铜牛 Charging Bull",
@@ -6161,7 +6165,8 @@
     "priority": 237,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10004"
+    "postal_code": "10004",
+    "official_url": "https://www.arturodimodica.com/"
   },
   {
     "name": "世贸中心 / 9·11 纪念馆",
@@ -6187,7 +6192,8 @@
     "priority": 238,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10007"
+    "postal_code": "10007",
+    "official_url": "https://www.911memorial.org/"
   },
   {
     "name": "布鲁克林大桥 Brooklyn Bridge",
@@ -6213,7 +6219,8 @@
     "priority": 239,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10038"
+    "postal_code": "10038",
+    "official_url": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
   },
   {
     "name": "DUMBO 经典拍照点",
@@ -6239,7 +6246,8 @@
     "priority": 240,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11201"
+    "postal_code": "11201",
+    "official_url": "https://www.brooklynbridgepark.org/"
   },
   {
     "name": "法拉盛草原可乐娜公园",
@@ -6265,7 +6273,8 @@
     "priority": 241,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11368"
+    "postal_code": "11368",
+    "official_url": "https://www.nycgovparks.org/"
   },
   {
     "name": "罗斯福岛 Roosevelt Island",
@@ -6291,7 +6300,8 @@
     "priority": 242,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10044"
+    "postal_code": "10044",
+    "official_url": "https://rioc.ny.gov/"
   },
   {
     "name": "康尼岛 Coney Island",
@@ -6317,7 +6327,8 @@
     "priority": 243,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11224"
+    "postal_code": "11224",
+    "official_url": "https://www.nycgovparks.org/"
   },
   {
     "name": "American Dream 美国梦购物中心",
@@ -6343,7 +6354,8 @@
     "priority": 244,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "07073"
+    "postal_code": "07073",
+    "official_url": "https://www.americandream.com/"
   },
   {
     "name": "Roosevelt Field 罗斯福购物中心",
@@ -6369,7 +6381,8 @@
     "priority": 245,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11530"
+    "postal_code": "11530",
+    "official_url": "https://www.simon.com/mall/roosevelt-field"
   },
   {
     "name": "Queens Center 皇后中心商场",
@@ -6395,7 +6408,8 @@
     "priority": 246,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11373"
+    "postal_code": "11373",
+    "official_url": "https://www.shopqueenscenter.com/"
   },
   {
     "name": "The Shops at Hudson Yards 哈德逊园区商场",
@@ -6421,7 +6435,8 @@
     "priority": 247,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10001"
+    "postal_code": "10001",
+    "official_url": "https://www.hudsonyardsnewyork.com/"
   },
   {
     "name": "Westfield World Trade Center 世贸购物中心",
@@ -6447,7 +6462,8 @@
     "priority": 248,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10007"
+    "postal_code": "10007",
+    "official_url": "https://www.westfield.com/westfieldworldtradecenter"
   },
   {
     "name": "Woodbury Common 名牌折扣村",
@@ -6473,7 +6489,8 @@
     "priority": 249,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10917"
+    "postal_code": "10917",
+    "official_url": "https://www.premiumoutlets.com/outlet/woodbury-common"
   },
   {
     "name": "Jersey Gardens 泽西花园奥特莱斯",
@@ -6499,7 +6516,8 @@
     "priority": 250,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "07201"
+    "postal_code": "07201",
+    "official_url": "https://www.simon.com/mall/the-mills-at-jersey-gardens"
   },
   {
     "name": "Gucci Fifth Avenue 古驰第五大道店",
@@ -6525,7 +6543,8 @@
     "priority": 251,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10022"
+    "postal_code": "10022",
+    "official_url": "https://www.gucci.com/"
   },
   {
     "name": "Tiffany & Co. The Landmark 蒂芙尼旗舰店",
@@ -6551,7 +6570,8 @@
     "priority": 252,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10022"
+    "postal_code": "10022",
+    "official_url": "https://www.tiffany.com/"
   },
   {
     "name": "Cartier Fifth Avenue Mansion 卡地亚",
@@ -6577,7 +6597,8 @@
     "priority": 253,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10022"
+    "postal_code": "10022",
+    "official_url": "https://www.cartier.com/"
   },
   {
     "name": "Hermès Madison Avenue 爱马仕",
@@ -6603,7 +6624,8 @@
     "priority": 254,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10065"
+    "postal_code": "10065",
+    "official_url": "https://www.hermes.com/"
   },
   {
     "name": "Prada Fifth Avenue 普拉达",
@@ -6629,7 +6651,8 @@
     "priority": 255,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10019"
+    "postal_code": "10019",
+    "official_url": "https://www.prada.com/"
   },
   {
     "name": "CHANEL 57th Street 香奈儿",
@@ -6655,7 +6678,8 @@
     "priority": 256,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10022"
+    "postal_code": "10022",
+    "official_url": "https://www.chanel.com/us/"
   },
   {
     "name": "7大道地铁口",
@@ -6681,7 +6705,8 @@
     "priority": 257,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11220"
+    "postal_code": "11220",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "36街地铁口",
@@ -6707,7 +6732,8 @@
     "priority": 258,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11232"
+    "postal_code": "11232",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "Macy's Herald Square 梅西百货旗舰店",
@@ -7187,7 +7213,8 @@
     "priority": 272,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10022"
+    "postal_code": "10022",
+    "official_url": "https://www.bloomingdales.com/"
   },
   {
     "name": "Saks Fifth Avenue 萨克斯第五大道百货",
@@ -7218,7 +7245,8 @@
     "priority": 273,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10022"
+    "postal_code": "10022",
+    "official_url": "https://www.saksfifthavenue.com/"
   },
   {
     "name": "Bergdorf Goodman 伯格多夫古德曼百货",
@@ -7249,7 +7277,8 @@
     "priority": 274,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10019"
+    "postal_code": "10019",
+    "official_url": "https://www.bergdorfgoodman.com/"
   },
   {
     "name": "Nintendo NY 任天堂纽约店",
@@ -7280,7 +7309,8 @@
     "priority": 275,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10020"
+    "postal_code": "10020",
+    "official_url": "https://www.nintendo.com/"
   },
   {
     "name": "LEGO Store Rockefeller Center 乐高洛克菲勒中心店",
@@ -7311,7 +7341,8 @@
     "priority": 276,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10020"
+    "postal_code": "10020",
+    "official_url": "https://www.lego.com/"
   },
   {
     "name": "Nike House of Innovation 耐克第五大道旗舰店",
@@ -7342,7 +7373,8 @@
     "priority": 277,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10019"
+    "postal_code": "10019",
+    "official_url": "https://www.nike.com/"
   },
   {
     "name": "帝国大厦 Empire State Building",
@@ -7373,7 +7405,8 @@
     "priority": 278,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10001"
+    "postal_code": "10001",
+    "official_url": "https://www.esbnyc.com/"
   },
   {
     "name": "洛克菲勒中心 Rockefeller Center",
@@ -7404,7 +7437,8 @@
     "priority": 279,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10111"
+    "postal_code": "10111",
+    "official_url": "https://www.rockefellercenter.com/"
   },
   {
     "name": "中央车站 Grand Central Terminal",
@@ -7435,7 +7469,8 @@
     "priority": 280,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10017"
+    "postal_code": "10017",
+    "official_url": "https://grandcentralterminal.com/"
   },
   {
     "name": "纽约公共图书馆主馆 NYPL",
@@ -7468,7 +7503,8 @@
     "priority": 281,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10018"
+    "postal_code": "10018",
+    "official_url": "https://www.nypl.org/locations/schwarzman"
   },
   {
     "name": "布莱恩特公园 Bryant Park",
@@ -7499,7 +7535,8 @@
     "priority": 282,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10018"
+    "postal_code": "10018",
+    "official_url": "https://bryantpark.org/"
   },
   {
     "name": "高线公园 The High Line",
@@ -7530,7 +7567,8 @@
     "priority": 283,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10014"
+    "postal_code": "10014",
+    "official_url": "https://www.thehighline.org/"
   },
   {
     "name": "Vessel 哈德逊园区 Vessel",
@@ -7561,7 +7599,8 @@
     "priority": 284,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10001"
+    "postal_code": "10001",
+    "official_url": "https://www.vesselnyc.com/"
   },
   {
     "name": "Edge NYC 哈德逊园区观景台",
@@ -7594,7 +7633,8 @@
     "priority": 285,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10001"
+    "postal_code": "10001",
+    "official_url": "https://www.edgenyc.com/"
   },
   {
     "name": "现代艺术博物馆 MoMA",
@@ -7625,7 +7665,8 @@
     "priority": 286,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10019"
+    "postal_code": "10019",
+    "official_url": "https://www.moma.org/"
   },
   {
     "name": "大都会艺术博物馆 The Met",
@@ -7658,7 +7699,8 @@
     "priority": 287,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10028"
+    "postal_code": "10028",
+    "official_url": "https://www.metmuseum.org/"
   },
   {
     "name": "美国自然历史博物馆 AMNH",
@@ -7689,7 +7731,8 @@
     "priority": 288,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10024"
+    "postal_code": "10024",
+    "official_url": "https://www.amnh.org/"
   },
   {
     "name": "布鲁克林博物馆 Brooklyn Museum",
@@ -7720,7 +7763,8 @@
     "priority": 289,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11238"
+    "postal_code": "11238",
+    "official_url": "https://www.brooklynmuseum.org/"
   },
   {
     "name": "布鲁克林植物园 Brooklyn Botanic Garden",
@@ -7751,7 +7795,8 @@
     "priority": 290,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11225"
+    "postal_code": "11225",
+    "official_url": "https://www.bbg.org/"
   },
   {
     "name": "Chelsea Market 切尔西市场",
@@ -7782,7 +7827,8 @@
     "priority": 291,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10011"
+    "postal_code": "10011",
+    "official_url": "https://www.chelseamarket.com/"
   },
   {
     "name": "Staten Island Ferry Whitehall Terminal 史泰登岛渡轮码头",
@@ -7813,7 +7859,8 @@
     "priority": 292,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10004"
+    "postal_code": "10004",
+    "official_url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"
   },
   {
     "name": "One World Observatory 世贸中心观景台",
@@ -7844,7 +7891,8 @@
     "priority": 293,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10007"
+    "postal_code": "10007",
+    "official_url": "https://www.oneworldobservatory.com/"
   },
   {
     "name": "法拉盛缅街地铁站 Flushing–Main Street",
@@ -7881,7 +7929,8 @@
     "priority": 294,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11355"
+    "postal_code": "11355",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "布鲁克林八大道地铁站 8 Av",
@@ -7916,7 +7965,8 @@
     "priority": 295,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "11220"
+    "postal_code": "11220",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "曼哈顿华埠 Canal Street 地铁站",
@@ -7951,7 +8001,8 @@
     "priority": 296,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10013"
+    "postal_code": "10013",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "曼哈顿华埠 Grand Street 地铁站",
@@ -7982,7 +8033,8 @@
     "priority": 297,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10002"
+    "postal_code": "10002",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "曼哈顿华埠 East Broadway 地铁站",
@@ -8013,7 +8065,8 @@
     "priority": 298,
     "updated_at": "2026-12-14",
     "sources": [],
-    "postal_code": "10002"
+    "postal_code": "10002",
+    "official_url": "https://www.mta.info/"
   },
   {
     "name": "DMV驾照题库",
@@ -11208,7 +11261,9 @@
     ],
     "status": "active",
     "priority": 423,
-    "updated_at": "2026-12-14"
+    "updated_at": "2026-12-14",
+    "official_url": "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/east-harbor-seafood-palace",
+    "official_label": "米其林指南 ↗"
   },
   {
     "id": "nj-costco-teterboro",

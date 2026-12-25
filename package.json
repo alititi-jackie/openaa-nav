@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "opencc-js": "1.0.5",
-    "pinyin-pro": "3.26.0",
+    "pinyin-pro": "3.29.5",
     "exceljs": "4.4.0",
     "us-atlas": "3.0.1",
     "topojson-client": "3.1.0",

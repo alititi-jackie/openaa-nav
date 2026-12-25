@@ -11,7 +11,7 @@
     "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
-    "opencc-js": "1.0.5",
+    "opencc-js": "1.4.2",
     "pinyin-pro": "3.26.0",
     "exceljs": "4.4.0",
     "us-atlas": "3.0.1",

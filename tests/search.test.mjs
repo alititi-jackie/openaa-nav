@@ -50,3 +50,13 @@ test('QA-002 abbreviation boundaries and phonetic concept isolation',()=>{
 });
 
 test('dictionary pinyin concepts use same scope as Chinese and initials',()=>{const ids=q=>all(q).map(r=>r.id).sort();for(const q of ['yinhang','yh','銀行'])assert.deepEqual(ids(q),ids('银行'),q);assert.deepEqual(ids('jiazhao'),ids('驾照'));assert.ok(all('weixin').some(r=>r.id==='wechat'));});
+
+test('fuzzy: concatenated, compound, typo and partial queries find entries',()=>{
+ const top=(q,id,n=3)=>assert.ok(all(q).slice(0,n).some(r=>r.id===id),q+' -> '+all(q).slice(0,n).map(r=>r.id));
+ top('Google地图','maps',1);top('google地图','maps',1);top('Apple地图','apps-苹果地图applemaps',1);
+ top('苹果导航','apps-苹果地图applemaps',1);top('导航地图','maps',2);top('导航','apps-苹果地图applemaps',5);
+ top('chase银行','bank-chase');top('uber打车','apps-优步uber',1);top('youtube视频','apps-youtube');
+ top('amazon购物','amazon');top('订机票','apps-expedia',5);top('酒店预订','apps-expedia',5);
+ top('dmv题库','main-dmv各州模拟考试',1);top('gogle','maps',5);top('appel maps','apps-苹果地图applemaps',5);
+ top('waz','apps-waze',1);
+});

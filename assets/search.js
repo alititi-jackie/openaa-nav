@@ -4,8 +4,32 @@ const norm=s=>String(s??'').normalize('NFKC').normalize('NFD').replace(/\p{M}/gu
 const short=t=>/^[a-z0-9]+$/.test(t)&&t.length<=3;
 const contains=(s,t)=>{if(!t)return false;if(short(t))return s.split(/[^a-z0-9]+/).includes(t);return s.includes(t)};
 function alternatives(q,dict){const n=norm(q);return [...new Set([n,...(dict.concepts||[]).filter(g=>g.some(x=>norm(x)===n)).flatMap(g=>g.map(norm))])].filter(Boolean)}
-function tokens(q,dict){const n=norm(q);if(!n)return [];if((dict.concepts||[]).some(g=>g.some(x=>norm(x)===n)))return [alternatives(n,dict)];const words=n.split(/\s+/).filter(Boolean),out=[];for(let i=0;i<words.length;){let end=words.length;for(;end>i+1;end--){const phrase=words.slice(i,end).join(' ');if((dict.concepts||[]).some(g=>g.some(x=>norm(x)===phrase)))break}out.push(alternatives(words.slice(i,end).join(' '),dict));i=end}return out}
-function match(entry,q,dict){const ts=tokens(q,dict);if(!ts.length)return 0;const full=norm(q);if(entry.names.includes(full))return 0;if(entry.aliases.includes(full))return 1;let score=0;for(const alts of ts){let best=Infinity;for(const t of alts){const direct=t===alts[0]?0:.25;if(entry.names.includes(t))best=Math.min(best,direct);if(entry.aliases.includes(t))best=Math.min(best,1+direct);if(entry.names.some(s=>s.startsWith(t)&&(!short(t))))best=Math.min(best,2+direct);if(entry.names.some(s=>contains(s,t)))best=Math.min(best,3+direct);if(entry.aliases.some(s=>contains(s,t)))best=Math.min(best,4+direct);if((entry.keywords||[]).some(s=>s===t))best=Math.min(best,2.5+direct);if((entry.keywords||[]).some(s=>contains(s,t)))best=Math.min(best,4.5+direct);if((entry.domains||[]).some(s=>contains(s,t)))best=Math.min(best,4.5+direct);if((entry.categories||[]).includes(t))best=Math.min(best,6+direct);if(entry.fields.some(s=>contains(s,t)))best=Math.min(best,5+direct);if(alts.length===1&&t===alts[0]&&entry.phonetic.some(s=>s===t||(!short(t)&&t.length>=4&&s.startsWith(t))))best=Math.min(best,7+direct)}if(!Number.isFinite(best))return -1;score+=best}return score/ts.length+2}
+const conceptSet=dict=>dict._conceptSet||(dict._conceptSet=new Set((dict.concepts||[]).flatMap(g=>g.map(norm))));
+function segmentCjk(run,dict){
+ const vocab=dict._vocabSet||(dict._vocabSet=new Set([...(dict.vocab||[]),...(dict.concepts||[]).flat()].map(norm).filter(t=>/^[\u3400-\u9fff]{2,}$/.test(t))));
+ const out=[];let i=0,unknown='';
+ const flush=()=>{if(!unknown)return;if(out.length&&unknown.length===1){unknown='';return}if(unknown.length<=2)out.push(unknown);else for(let j=0;j+1<unknown.length;j++)out.push(unknown.slice(j,j+2));unknown=''};
+ while(i<run.length){
+  let hit='';
+  for(let end=Math.min(run.length,i+8);end>i+1;end--){const t=run.slice(i,end);if(vocab.has(t)){hit=t;break}}
+  if(hit){flush();out.push(hit);i+=hit.length}else{unknown+=run[i];i++}
+ }
+ flush();return out.length?out:[run];
+}
+function segmentWord(word,dict){
+ if(conceptSet(dict).has(word)||/^[a-z0-9]+(?:\.[a-z0-9]+)+$/.test(word))return [word];
+ const runs=word.match(/[a-z0-9]+(?:['-][a-z0-9]+)*|[\u3400-\u9fff]+|[^a-z0-9\u3400-\u9fff]+/g)||[word];
+ const out=[];
+ for(const run of runs){
+  if(/^[\u3400-\u9fff]+$/.test(run))out.push(...segmentCjk(run,dict));
+  else if(/^[a-z0-9]/.test(run))out.push(run);
+ }
+ return out.length?out:[word];
+}
+function tokens(q,dict){const cache=dict._tokenCache||(dict._tokenCache=new Map());if(cache.has(q))return cache.get(q);const out=tokensUncached(q,dict);cache.set(q,out);return out}
+function tokensUncached(q,dict){const n=norm(q);if(!n)return [];if((dict.concepts||[]).some(g=>g.some(x=>norm(x)===n)))return [alternatives(n,dict)];const words=n.split(/\s+/).filter(Boolean),out=[];for(let i=0;i<words.length;){let end=words.length;for(;end>i+1;end--){const phrase=words.slice(i,end).join(' ');if((dict.concepts||[]).some(g=>g.some(x=>norm(x)===phrase)))break}if(end>i+1){out.push(alternatives(words.slice(i,end).join(' '),dict));i=end}else{for(const t of segmentWord(words[i],dict))out.push(alternatives(t,dict));i++}}return out}
+const edit1=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0,j=0,d=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++d>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}return d+(a.length-i)+(b.length-j)<=1};
+function match(entry,q,dict){const ts=tokens(q,dict);if(!ts.length)return 0;const full=norm(q),compact=full.replace(/\s+/g,'');if(entry.names.includes(full)||entry.names.some(s=>s.replace(/\s+/g,'')===compact))return 0;if(entry.aliases.includes(full)||entry.aliases.some(s=>s.replace(/\s+/g,'')===compact))return 1;let score=0,matched=0;for(const alts of ts){let best=Infinity;for(const t of alts){const direct=t===alts[0]?0:.25;if(entry.names.includes(t))best=Math.min(best,direct);if(entry.aliases.includes(t))best=Math.min(best,1+direct);if(entry.names.some(s=>s.split(/[^a-z0-9\u3400-\u9fff]+/).some(w=>w.startsWith(t)&&t.length>=3)))best=Math.min(best,2+direct);if(entry.names.some(s=>contains(s,t)))best=Math.min(best,3+direct);if(entry.aliases.some(s=>contains(s,t)))best=Math.min(best,4+direct);if((entry.keywords||[]).some(s=>s===t))best=Math.min(best,2.5+direct);if((entry.keywords||[]).some(s=>contains(s,t)))best=Math.min(best,4.5+direct);if((entry.domains||[]).some(s=>contains(s,t)))best=Math.min(best,4.5+direct);if((entry.categories||[]).includes(t))best=Math.min(best,6+direct);if(entry.fields.some(s=>contains(s,t)))best=Math.min(best,6.5+direct);if(alts.length===1&&t===alts[0]&&entry.phonetic.some(s=>s===t||(!short(t)&&t.length>=4&&s.startsWith(t))))best=Math.min(best,7+direct);if(t===alts[0]&&/^[a-z]{5,}$/.test(t)&&[...entry.names,...entry.aliases,...(entry.keywords||[]),...(entry.domains||[])].some(s=>s.split(/[^a-z]+/).some(w=>w.length>=5&&edit1(t,w))))best=Math.min(best,6+direct)}if(Number.isFinite(best)){matched++;score+=best}}if(!matched||matched/ts.length<.5)return -1;return score/matched+2+(ts.length-matched)*4}
 
 function parseRegion(q,dict){
  const n=norm(q),terms=[...(dict.regions||[])].sort((a,b)=>b.term.length-a.term.length);

@@ -60,3 +60,4 @@ test('fuzzy: concatenated, compound, typo and partial queries find entries',()=>
  top('dmv题库','main-dmv各州模拟考试',1);top('gogle','maps',5);top('appel maps','apps-苹果地图applemaps',5);
  top('waz','apps-waze',1);
 });
+test('nav.js accepts the generated search index schema version',()=>{const nav=fs.readFileSync('assets/nav.js','utf8');assert.ok(!nav.includes("schema_version!=='2.0'"),'stale exact schema check breaks online search');assert.match(nav,/schema_version/);assert.ok(new RegExp('^2\\.').test(idx.schema_version))});

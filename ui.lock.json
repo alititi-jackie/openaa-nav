@@ -1,7 +1,7 @@
 {
   "repository": "alititi-jackie/openaa-ui",
-  "commit": "cf8b88f5d239e1bea18afd741db2f33c71b789d1",
-  "version": "0.25.0",
+  "commit": "7b651b0ce743e799275fdd41c7b69e1ed9e2cfbc",
+  "version": "0.26.0",
   "files": [
     "tokens.css",
     "layout.css",
@@ -38,6 +38,7 @@
     "lightbox.css",
     "lightbox.js",
     "shell.mjs",
-    "about.json"
+    "about.json",
+    "privacy.json"
   ]
 }

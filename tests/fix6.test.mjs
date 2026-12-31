@@ -21,6 +21,6 @@ test('APP subcategories have no empty group on either store',()=>{
 });
 test('every NYC address card has an official/info link',()=>{
  const places=active.filter(r=>r.categories?.includes('纽约地址')&&Cards.isPlace(r));
- assert.equal(places.length,120);
+ assert.equal(places.length,129);
  for(const r of places)assert.match(Cards.render(r),/官方|米其林指南/,r.name);
 });

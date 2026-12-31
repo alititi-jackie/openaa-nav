@@ -12140,5 +12140,347 @@
     "status": "active",
     "priority": 450,
     "updated_at": "2026-12-14"
+  },
+  {
+    "name": "UNIQLO 优衣库第五大道旗舰店",
+    "address": "660 Fifth Ave, New York, NY 10103",
+    "description": "优衣库第五大道旗舰店，男女童装与基本款齐全；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=660%20Fifth%20Ave%2C%20New%20York%2C%20NY%2010103"
+    },
+    "official_url": "https://map.uniqlo.com/us/en/detail/102004",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "UNIQLO",
+      "优衣库",
+      "第五大道"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "660 Fifth Ave, New York, NY 10103",
+      "UNIQLO",
+      "优衣库",
+      "第五大道"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-uniqlo",
+    "status": "active",
+    "priority": 451,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://map.uniqlo.com/us/en/detail/102004"
+    ],
+    "postal_code": "10103"
+  },
+  {
+    "name": "Zara 第五大道旗舰店",
+    "address": "660 Fifth Ave, New York, NY 10103",
+    "description": "Zara第五大道旗舰店，男女童装时尚款；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=660%20Fifth%20Ave%2C%20New%20York%2C%20NY%2010103"
+    },
+    "official_url": "https://www.zara.com/us/en/stores-locator/zara-new-york-ny_ny_d_ny_5th-660-s1260",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Zara",
+      "飒拉",
+      "第五大道"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "660 Fifth Ave, New York, NY 10103",
+      "Zara",
+      "飒拉",
+      "第五大道"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-zara",
+    "status": "active",
+    "priority": 452,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.zara.com/us/en/stores-locator/zara-new-york-ny_ny_d_ny_5th-660-s1260"
+    ],
+    "postal_code": "10103"
+  },
+  {
+    "name": "H&M 时报广场旗舰店",
+    "address": "1472 Broadway, New York, NY 10036",
+    "description": "H&M时报广场旗舰店，平价男女童装；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=1472%20Broadway%2C%20New%20York%2C%20NY%2010036"
+    },
+    "official_url": "https://www.hm.com/om/store-locator/usa/new-york-city/4-times-square/",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "H&M",
+      "时报广场"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "1472 Broadway, New York, NY 10036",
+      "H&M",
+      "时报广场"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-hm",
+    "status": "active",
+    "priority": 453,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.hm.com/om/store-locator/usa/new-york-city/4-times-square/"
+    ],
+    "postal_code": "10036"
+  },
+  {
+    "name": "Gap 时报广场店",
+    "address": "1514 Broadway, New York, NY 10036",
+    "description": "Gap时报广场店，牛仔裤与全家休闲装；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=1514%20Broadway%2C%20New%20York%2C%20NY%2010036"
+    },
+    "official_url": "https://www.gap.com/stores/ny/newyork/gap-4132.html",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Gap",
+      "盖璞",
+      "时报广场"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "1514 Broadway, New York, NY 10036",
+      "Gap",
+      "盖璞",
+      "时报广场"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-gap",
+    "status": "active",
+    "priority": 454,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.gap.com/stores/ny/newyork/gap-4132.html"
+    ],
+    "postal_code": "10036"
+  },
+  {
+    "name": "Old Navy 法拉盛 Skyview 店",
+    "address": "40-24 College Point Blvd, Flushing, NY 11354",
+    "description": "Old Navy法拉盛Skyview店，全家平价衣服，华人社区方便；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=40-24%20College%20Point%20Blvd%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://oldnavy.gap.com/stores/ny/flushing/oldnavy-5274.html",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Old Navy",
+      "老海军",
+      "法拉盛",
+      "Skyview"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "40-24 College Point Blvd, Flushing, NY 11354",
+      "Old Navy",
+      "老海军",
+      "法拉盛",
+      "Skyview"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-old",
+    "status": "active",
+    "priority": 455,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://oldnavy.gap.com/stores/ny/flushing/oldnavy-5274.html"
+    ],
+    "postal_code": "11354"
+  },
+  {
+    "name": "TJ Maxx 第六大道店",
+    "address": "620 Sixth Ave, New York, NY 10011",
+    "description": "TJ Maxx第六大道折扣店，品牌衣服鞋包低价淘；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=620%20Sixth%20Ave%2C%20New%20York%2C%20NY%2010011"
+    },
+    "official_url": "https://tjmaxx.tjx.com/store/index.jsp",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "TJ Maxx",
+      "T.J.Maxx",
+      "折扣店"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "620 Sixth Ave, New York, NY 10011",
+      "TJ Maxx",
+      "T.J.Maxx",
+      "折扣店"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-tj",
+    "status": "active",
+    "priority": 456,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://tjmaxx.tjx.com/store/index.jsp"
+    ],
+    "postal_code": "10011"
+  },
+  {
+    "name": "Marshalls Houston 街店",
+    "address": "197 E Houston St, New York, NY 10002",
+    "description": "Marshalls Houston街折扣店，近唐人街，品牌衣服鞋包低价淘；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=197%20E%20Houston%20St%2C%20New%20York%2C%20NY%2010002"
+    },
+    "official_url": "https://www.marshalls.com/us/store/stores/New+York-NY-10002/1393/aboutstore",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Marshalls",
+      "折扣店",
+      "唐人街"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "197 E Houston St, New York, NY 10002",
+      "Marshalls",
+      "折扣店",
+      "唐人街"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-marshalls",
+    "status": "active",
+    "priority": 457,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.marshalls.com/us/store/stores/New+York-NY-10002/1393/aboutstore"
+    ],
+    "postal_code": "10002"
+  },
+  {
+    "name": "Ross Dress for Less 布鲁克林 Gateway 店",
+    "address": "410 Gateway Dr, Brooklyn, NY 11239",
+    "description": "Ross布鲁克林Gateway折扣店，品牌衣服家居低价淘；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=410%20Gateway%20Dr%2C%20Brooklyn%2C%20NY%2011239"
+    },
+    "official_url": "https://www.rossstores.com/store-locator/",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Ross",
+      "Ross Dress for Less",
+      "布鲁克林",
+      "折扣店"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "410 Gateway Dr, Brooklyn, NY 11239",
+      "Ross",
+      "Ross Dress for Less",
+      "布鲁克林",
+      "折扣店"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-ross",
+    "status": "active",
+    "priority": 458,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.rossstores.com/store-locator/"
+    ],
+    "postal_code": "11239"
+  },
+  {
+    "name": "Burlington 第六大道旗舰店",
+    "address": "620 Sixth Ave, New York, NY 10011",
+    "description": "Burlington第六大道旗舰折扣店，全家品牌衣服低价淘；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=620%20Sixth%20Ave%2C%20New%20York%2C%20NY%2010011"
+    },
+    "official_url": "https://www.burlington.com/stores/ny/new-york/235",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Burlington",
+      "折扣店"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "620 Sixth Ave, New York, NY 10011",
+      "Burlington",
+      "折扣店"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-clothing-burlington",
+    "status": "active",
+    "priority": 459,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.burlington.com/stores/ny/new-york/235"
+    ],
+    "postal_code": "10011"
   }
 ]

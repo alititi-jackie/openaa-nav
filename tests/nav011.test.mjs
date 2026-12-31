@@ -11,7 +11,7 @@ test('NAV-011 region filter off by default, no controls, region pages retained',
  const p=pages(rows,site);
  for(const h of Object.values(p)){assert.doesNotMatch(h,/id="area"|locate-region|查看当地导航/);assert.match(h,/data-region-filter="off"/)}
  assert.ok(p['region/nyc/index.html'].includes('纽约市导航'));
- assert.ok(p['search/index.html'].includes('438 项导航资料'));
+ assert.ok(p['search/index.html'].includes('447 项导航资料'));
 });
 test('NAV-011 APP exempt from region matching',()=>{
  const regionData=JSON.parse(fs.readFileSync('data/regions.json'));

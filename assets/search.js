@@ -44,7 +44,7 @@ function fuzzyWords(entry){let cache=fuzzyCache.get(entry);if(cache)return cache
 function approximate(entry,t){
  if(!/^[a-z]{4,}$|^[\u3400-\u9fff]{3,}$/.test(t))return false;
  const {words,phonetic}=fuzzyWords(entry);
- return words.some(w=>edit1(t,w))||(/^[a-z]{5,}$/.test(t)&&phonetic.some(w=>edit1(t,w)));
+ return words.some(w=>/^[a-z]{4}$/.test(t)?w.length===4&&[...t].filter((ch,i)=>ch!==w[i]).length===2&&edit1(t,w):edit1(t,w))||(/^[a-z]{5,}$/.test(t)&&phonetic.some(w=>edit1(t,w)));
 }
 function match(entry,q,dict,mode='full'){
  const ts=tokens(q,dict);if(!ts.length)return 0;
@@ -97,6 +97,7 @@ function regionOk(entry,region){
  return (region.text||[]).some(t=>hay.some(s=>contains(s,t)));
 }
 function find(rows,index,q,region,preferred){
+ if(/^(?:null|undefined)$/.test(norm(q)))return {approximate:false,current:[],other:[]};
  const entries=new Map(index.items.map(e=>[e.id,e]));
  const parsed=parseRegion(q,index.dictionary);
  const candidates=rows.filter(r=>entries.has(r.id)&&(!parsed||regionOk(entries.get(r.id),parsed.region)));

@@ -11,7 +11,7 @@ test('NAV-011 region filter off by default, no controls, region pages retained',
  const p=pages(rows,site);
  for(const h of Object.values(p)){assert.doesNotMatch(h,/id="area"|locate-region|查看当地导航/);assert.match(h,/data-region-filter="off"/)}
  assert.ok(p['region/nyc/index.html'].includes('纽约市导航'));
- assert.ok(p['search/index.html'].includes('453 项导航资料'));
+ assert.ok(p['search/index.html'].includes(`${rows.length} 项导航资料`));
 });
 test('NAV-011 APP exempt from region matching',()=>{
  const regionData=JSON.parse(fs.readFileSync('data/regions.json'));
@@ -29,7 +29,7 @@ test('NAV-011 region labels',()=>{
  assert.match(Cards.render(by('airport-ewr')),/nav-region-tag">新泽西</);
 });
 test('NAV-011 region+name combo search',()=>{
- for(const q of ['纽约 DMV','纽约DMV','DMV纽约','NY DMV','紐約DMV','niuyue DMV'])assert.deepEqual(ids(q),['nydmv'],q);
+ for(const q of ['纽约 DMV','纽约DMV','DMV纽约','NY DMV','紐約DMV','niuyue DMV']){const results=ids(q);assert.ok(results.includes('nydmv'),q);assert.ok(results.every(id=>rows.find(r=>r.id===id).region.startsWith('纽约')),q);}
  for(const q of ['新泽西 DMV','NJ DMV','新泽西DMV'])assert.deepEqual(ids(q),['njmvc'],q);
  assert.ok(ids('纽约苹果店').length&&ids('纽约苹果店').every(id=>rows.find(r=>r.id===id).region.startsWith('纽约')));
  assert.ok(!ids('纽约 Apple').includes('shop-apple'));

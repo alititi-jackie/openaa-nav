@@ -3,12 +3,12 @@ import {pages} from '../src/pages.mjs';
 import Groups from '../assets/groups.js';import Cards from '../assets/cards.js';
 const data=JSON.parse(fs.readFileSync('data/resources.json'));const site=JSON.parse(fs.readFileSync('site.config.json'));
 const active=data.filter(r=>r.status==='active');const p=pages(data,site);
-test('search type caliber matches channels: website 248 incl government, address 129',()=>{
+test('search type caliber matches channels: website 248 incl government, address 135',()=>{
  assert.equal(active.filter(r=>Groups.matchesType(r,'网站')).length,248);
  assert.equal(active.filter(r=>Groups.matchesType(r,'网站')&&r.categories?.includes('政府办事')).length,64);
- assert.equal(active.filter(r=>Groups.matchesType(r,'景点')).length,129);
+ assert.equal(active.filter(r=>Groups.matchesType(r,'景点')).length,135);
  assert.equal(active.filter(r=>Groups.matchesType(r,'景点')).length,active.filter(r=>Cards.isPlace(r)).length);
- assert.equal(active.filter(r=>Groups.matchesType(r,'商家')).length,84);
+ assert.equal(active.filter(r=>Groups.matchesType(r,'商家')).length,90);
  assert.equal(active.filter(r=>Groups.matchesType(r,'APP')).length,60);
  assert.equal(active.filter(r=>Groups.matchesType(r,'工具')).length,10);
  assert.equal(active.filter(r=>Groups.matchesType(r,'全部')).length,active.length);

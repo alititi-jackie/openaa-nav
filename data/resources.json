@@ -12482,5 +12482,252 @@
       "https://www.burlington.com/stores/ny/new-york/235"
     ],
     "postal_code": "10011"
+  },
+  {
+    "name": "The North Face 北面第五大道旗舰店",
+    "address": "511 Fifth Avenue, New York, NY 10017",
+    "description": "北面第五大道旗舰店，羽绒服、冲锋衣与户外装备齐全；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=511%20Fifth%20Avenue%2C%20New%20York%2C%20NY%2010017"
+    },
+    "official_url": "https://www.thenorthface.com/en-us/store-locator",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "The North Face",
+      "北面",
+      "第五大道"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "羽绒服",
+      "冲锋衣",
+      "户外",
+      "511 Fifth Avenue, New York, NY 10017",
+      "The North Face",
+      "北面",
+      "第五大道"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-outdoor-northface",
+    "status": "active",
+    "priority": 460,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.thenorthface.com/en-us/store-locator"
+    ],
+    "postal_code": "10017"
+  },
+  {
+    "name": "Arc'teryx 始祖鸟 SoHo 店",
+    "address": "580 Broadway, New York, NY 10012",
+    "description": "始祖鸟SoHo旗舰店，高端冲锋衣、羽绒服与户外装备；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=580%20Broadway%2C%20New%20York%2C%20NY%2010012"
+    },
+    "official_url": "https://stores.arcteryx.com/store/382272/arcteryx-soho",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Arc'teryx",
+      "始祖鸟",
+      "SoHo"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "羽绒服",
+      "冲锋衣",
+      "户外",
+      "580 Broadway, New York, NY 10012",
+      "Arc'teryx",
+      "始祖鸟",
+      "SoHo"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-outdoor-arcteryx",
+    "status": "active",
+    "priority": 461,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://stores.arcteryx.com/store/382272/arcteryx-soho"
+    ],
+    "postal_code": "10012"
+  },
+  {
+    "name": "Patagonia SoHo 店",
+    "address": "61-63 Crosby St, New York, NY 10012",
+    "description": "Patagonia SoHo店，户外羽绒服、冲锋衣与环保服装；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=61-63%20Crosby%20St%2C%20New%20York%2C%20NY%2010012"
+    },
+    "official_url": "https://www.patagonia.com/store-locator/",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Patagonia",
+      "巴塔哥尼亚",
+      "SoHo"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "羽绒服",
+      "冲锋衣",
+      "户外",
+      "61-63 Crosby St, New York, NY 10012",
+      "Patagonia",
+      "巴塔哥尼亚",
+      "SoHo"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-outdoor-patagonia",
+    "status": "active",
+    "priority": 462,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.patagonia.com/store-locator/"
+    ],
+    "postal_code": "10012"
+  },
+  {
+    "name": "Canada Goose 加拿大鹅 SoHo 店",
+    "address": "101 Wooster Street, New York, NY 10012",
+    "description": "加拿大鹅SoHo店，高端羽绒服与派克大衣；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=101%20Wooster%20Street%2C%20New%20York%2C%20NY%2010012"
+    },
+    "official_url": "https://www.canadagoose.com/us/en/find-a-store",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Canada Goose",
+      "加拿大鹅",
+      "SoHo"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "羽绒服",
+      "冲锋衣",
+      "户外",
+      "101 Wooster Street, New York, NY 10012",
+      "Canada Goose",
+      "加拿大鹅",
+      "SoHo"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-outdoor-canadagoose",
+    "status": "active",
+    "priority": 463,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.canadagoose.com/us/en/find-a-store"
+    ],
+    "postal_code": "10012"
+  },
+  {
+    "name": "Moncler Madison 店",
+    "address": "650 Madison Avenue, New York, NY 10022",
+    "description": "Moncler Madison大道店，高端羽绒服与冬季外套；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=650%20Madison%20Avenue%2C%20New%20York%2C%20NY%2010022"
+    },
+    "official_url": "https://www.moncler.com/en-us/stores",
+    "categories": [
+      "纽约地址",
+      "购物"
+    ],
+    "aliases": [
+      "Moncler",
+      "盟可睐",
+      "Madison"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "羽绒服",
+      "冲锋衣",
+      "户外",
+      "650 Madison Avenue, New York, NY 10022",
+      "Moncler",
+      "盟可睐",
+      "Madison"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "nyc-outdoor-moncler",
+    "status": "active",
+    "priority": 464,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.moncler.com/en-us/stores"
+    ],
+    "postal_code": "10022"
+  },
+  {
+    "name": "Columbia 哥伦比亚长岛 Roosevelt Field 店",
+    "address": "630 Old Country Road Suite 2041A, Garden City, NY 11530",
+    "description": "哥伦比亚长岛Roosevelt Field店，羽绒服、冲锋衣与户外鞋服；营业时间以官方门店页为准。",
+    "type": "商家",
+    "region": "纽约州",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=630%20Old%20Country%20Road%20Suite%202041A%2C%20Garden%20City%2C%20NY%2011530"
+    },
+    "official_url": "https://www.columbia.com/stores",
+    "categories": [
+      "购物"
+    ],
+    "aliases": [
+      "Columbia",
+      "哥伦比亚",
+      "长岛",
+      "Roosevelt Field"
+    ],
+    "keywords": [
+      "购物",
+      "衣服",
+      "服装",
+      "羽绒服",
+      "冲锋衣",
+      "户外",
+      "630 Old Country Road Suite 2041A, Garden City, NY 11530",
+      "Columbia",
+      "哥伦比亚",
+      "长岛",
+      "Roosevelt Field"
+    ],
+    "source": "2026-12-31 官方门店页核实",
+    "id": "ny-outdoor-columbia",
+    "status": "active",
+    "priority": 465,
+    "updated_at": "2026-12-31",
+    "sources": [
+      "https://www.columbia.com/stores"
+    ],
+    "postal_code": "11530"
   }
 ]

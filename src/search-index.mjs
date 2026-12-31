@@ -15,7 +15,7 @@ const brand=brands.find(b=>b.id===r.brand_id);const names=variants([r.name]),ali
 const categories=variants([r.type,...(r.categories||[])]),inherited=(r.categories||[]).includes('地图出行')?['地图','导航']:[] ,keywords=variants([...(r.keywords||[]),...inherited]).filter(k=>!categories.includes(k));
 const domains=variants([r.links?.web].map(u=>{try{const host=new URL(u).hostname;return /^(apps\.apple\.com|play\.google\.com|maps\.apple\.com)$/.test(host)||(/(^|\.)google\.com$/.test(host)&&r.address)?'':host}catch{return ''}}));
 const fields=variants([r.description,r.address,r.map_query,r.state,r.region]);
-const phonetic=uniq([r.name,r.description,...(r.aliases||[]),...(r.keywords||[])].filter(x=>/[\u3400-\u9fff]/.test(x)).flatMap(x=>{const s=t2s(x);return [pinyin(s,{toneType:'none',type:'array',nonZh:'removed'}).join(''),pinyin(s,{pattern:'first',toneType:'none',type:'array',nonZh:'removed'}).join('')]}));
+const phonetic=uniq([...names,...aliases,...keywords,r.description].filter(x=>typeof x==='string'&&/[\u3400-\u9fff]/.test(x)).flatMap(x=>{const s=t2s(x);return [s,...(s.match(/[\u3400-\u9fff]+/g)||[])].flatMap(t=>[pinyin(t,{toneType:'none',type:'array',nonZh:'removed'}).join(''),pinyin(t,{pattern:'first',toneType:'none',type:'array',nonZh:'removed'}).join('')])}));
 const stateName=regionData.find(x=>x.kind==='state'&&x.state===r.state)?.name;
 const actual=r.region==='全国'&&stateName?stateName:r.region;
 const regionNames=[...new Set([actual,stateName,...(r.service_regions||[])].filter(Boolean))];

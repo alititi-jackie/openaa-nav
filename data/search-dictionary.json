@@ -272,7 +272,10 @@
       "flight",
       "vuelo",
       "vuelos",
-      "jipiao"
+      "jipiao",
+      "订机票",
+      "买机票",
+      "机票预订"
     ],
     [
       "租房",
@@ -403,7 +406,13 @@
       "快遞",
       "shipping",
       "paquetería",
-      "kuaidi"
+      "kuaidi",
+      "寄快递",
+      "寄件",
+      "寄包裹",
+      "邮寄",
+      "send package",
+      "shipping"
     ],
     [
       "药房",
@@ -602,6 +611,84 @@
       "出行",
       "transportation",
       "chuxing"
+    ],
+    [
+      "停车缴费",
+      "停车付费",
+      "停车费",
+      "付停车费",
+      "交停车费",
+      "pay for parking",
+      "parking payment",
+      "tingchefei"
+    ],
+    [
+      "停车罚单",
+      "停车罚款",
+      "违停罚单",
+      "违停罚款",
+      "parking ticket",
+      "parking violation"
+    ],
+    [
+      "扫街",
+      "扫街时间",
+      "清扫街道",
+      "扫街停车",
+      "alternate side parking",
+      "street cleaning",
+      "asp"
+    ],
+    [
+      "地铁",
+      "地下铁",
+      "subway",
+      "metro",
+      "ditie"
+    ],
+    [
+      "修车",
+      "汽车维修",
+      "汽车修理",
+      "auto repair",
+      "car repair"
+    ],
+    [
+      "看医生",
+      "医生预约",
+      "预约医生",
+      "看病",
+      "doctor appointment"
+    ],
+    [
+      "找工作",
+      "求职",
+      "招工",
+      "招聘求职",
+      "job search"
+    ],
+    [
+      "羽绒服",
+      "羽绒衣",
+      "down jacket"
+    ],
+    [
+      "户外用品",
+      "户外装备",
+      "户外运动",
+      "outdoor gear"
+    ],
+    [
+      "购物中心",
+      "购物商场",
+      "商场",
+      "shopping mall"
+    ],
+    [
+      "奥莱",
+      "奥特莱斯",
+      "折扣店",
+      "outlet"
     ]
   ],
   "states": {

@@ -21,7 +21,9 @@
     "name": "Costco 好市多",
     "aliases": [
       "Costco",
-      "好市多"
+      "好市多",
+      "开市客",
+      "开市客超市"
     ]
   },
   {
@@ -30,7 +32,8 @@
     "aliases": [
       "Walmart",
       "沃尔玛",
-      "沃爾瑪"
+      "沃爾瑪",
+      "沃尔马"
     ]
   },
   {
@@ -65,7 +68,9 @@
     "aliases": [
       "Trader Joe's",
       "Trader Joe’s",
-      "缺德舅"
+      "缺德舅",
+      "乔氏超市",
+      "乔舅"
     ]
   },
   {
@@ -73,7 +78,10 @@
     "name": "New Balance 新百伦",
     "aliases": [
       "New Balance",
-      "新百伦"
+      "新百伦",
+      "纽百伦",
+      "NB",
+      "新平衡"
     ]
   },
   {
@@ -81,7 +89,8 @@
     "name": "Skechers 斯凯奇",
     "aliases": [
       "Skechers",
-      "斯凯奇"
+      "斯凯奇",
+      "斯凯其"
     ]
   },
   {
@@ -89,7 +98,8 @@
     "name": "ASICS 亚瑟士",
     "aliases": [
       "ASICS",
-      "亚瑟士"
+      "亚瑟士",
+      "爱世克斯"
     ]
   },
   {
@@ -97,7 +107,9 @@
     "name": "Timberland 添柏岚",
     "aliases": [
       "Timberland",
-      "添柏岚"
+      "添柏岚",
+      "天伯伦",
+      "踢不烂"
     ]
   },
   {
@@ -105,7 +117,8 @@
     "name": "Salomon 萨洛蒙",
     "aliases": [
       "Salomon",
-      "萨洛蒙"
+      "萨洛蒙",
+      "所罗门"
     ]
   },
   {
@@ -113,7 +126,8 @@
     "name": "Under Armour 安德玛",
     "aliases": [
       "Under Armour",
-      "安德玛"
+      "安德玛",
+      "UA"
     ]
   },
   {
@@ -144,7 +158,9 @@
     "name": "HOKA 霍伽",
     "aliases": [
       "HOKA",
-      "霍伽"
+      "霍伽",
+      "霍卡",
+      "厚底跑鞋"
     ]
   },
   {
@@ -187,7 +203,8 @@
     "name": "Levi's 李维斯",
     "aliases": [
       "Levi's",
-      "李维斯"
+      "李维斯",
+      "李维士"
     ]
   },
   {
@@ -217,7 +234,8 @@
     "name": "Gap 盖璞",
     "aliases": [
       "Gap",
-      "盖璞"
+      "盖璞",
+      "盖普"
     ]
   },
   {
@@ -247,7 +265,11 @@
     "name": "The North Face 北面",
     "aliases": [
       "The North Face",
-      "北面"
+      "北面",
+      "北脸",
+      "北面户外",
+      "乐斯菲斯",
+      "TNF"
     ]
   },
   {
@@ -255,7 +277,10 @@
     "name": "Arc'teryx 始祖鸟",
     "aliases": [
       "Arc'teryx",
-      "始祖鸟"
+      "始祖鸟",
+      "始祖鳥",
+      "始祖鸟户外",
+      "arcteryx"
     ]
   },
   {
@@ -271,7 +296,9 @@
     "name": "Canada Goose 加拿大鹅",
     "aliases": [
       "Canada Goose",
-      "加拿大鹅"
+      "加拿大鹅",
+      "大鹅",
+      "加拿大大鹅"
     ]
   },
   {
@@ -279,7 +306,9 @@
     "name": "Moncler 盟可睐",
     "aliases": [
       "Moncler",
-      "盟可睐"
+      "盟可睐",
+      "蒙口",
+      "蒙克莱"
     ]
   },
   {
@@ -287,7 +316,8 @@
     "name": "Columbia 哥伦比亚",
     "aliases": [
       "Columbia",
-      "哥伦比亚"
+      "哥伦比亚",
+      "哥伦比亚户外"
     ]
   },
   {
@@ -295,7 +325,8 @@
     "name": "Louis Vuitton 路易威登",
     "aliases": [
       "Louis Vuitton",
-      "路易威登"
+      "路易威登",
+      "LV"
     ]
   },
   {
@@ -311,7 +342,8 @@
     "name": "Burberry 博柏利",
     "aliases": [
       "Burberry",
-      "博柏利"
+      "博柏利",
+      "巴宝莉"
     ]
   },
   {
@@ -335,7 +367,8 @@
     "name": "Bottega Veneta 葆蝶家",
     "aliases": [
       "Bottega Veneta",
-      "葆蝶家"
+      "葆蝶家",
+      "BV"
     ]
   },
   {
@@ -343,7 +376,8 @@
     "name": "Saint Laurent 圣罗兰",
     "aliases": [
       "Saint Laurent",
-      "圣罗兰"
+      "圣罗兰",
+      "YSL"
     ]
   },
   {
@@ -365,7 +399,10 @@
     "id": "wholefoods",
     "name": "Whole Foods Market",
     "aliases": [
-      "Whole Foods Market"
+      "Whole Foods Market",
+      "全食超市",
+      "全食",
+      "全食品超市"
     ]
   },
   {
@@ -459,7 +496,9 @@
     "id": "microcenter",
     "name": "Micro Center",
     "aliases": [
-      "Micro Center"
+      "Micro Center",
+      "电脑城",
+      "电脑配件"
     ]
   },
   {
@@ -497,7 +536,8 @@
     "name": "Daiso 大创",
     "aliases": [
       "Daiso",
-      "大创"
+      "大创",
+      "大创百货"
     ]
   },
   {
@@ -662,7 +702,9 @@
     "aliases": [
       "TJ Maxx",
       "T.J. Maxx",
-      "TJMaxx"
+      "TJMaxx",
+      "TJMAXX",
+      "TJ MAXX"
     ]
   },
   {
@@ -694,7 +736,9 @@
     "name": "lululemon",
     "aliases": [
       "lululemon",
-      "露露乐蒙"
+      "露露乐蒙",
+      "露露",
+      "露露柠檬"
     ]
   },
   {
@@ -702,7 +746,8 @@
     "name": "Best Buy",
     "aliases": [
       "Best Buy",
-      "百思买"
+      "百思买",
+      "百思麦"
     ]
   },
   {
@@ -726,14 +771,16 @@
     "id": "ebay",
     "name": "eBay",
     "aliases": [
-      "eBay"
+      "eBay",
+      "易贝"
     ]
   },
   {
     "id": "shein",
     "name": "SHEIN",
     "aliases": [
-      "SHEIN"
+      "SHEIN",
+      "希音"
     ]
   },
   {
@@ -741,7 +788,9 @@
     "name": "Weee!",
     "aliases": [
       "Weee",
-      "Weee!"
+      "Weee!",
+      "美国亚洲超市",
+      "Weee 亚洲超市"
     ]
   },
   {
@@ -750,7 +799,8 @@
     "aliases": [
       "Sam's Club",
       "山姆",
-      "山姆会员店"
+      "山姆会员店",
+      "山姆超市"
     ]
   },
   {
@@ -765,7 +815,9 @@
     "name": "MTA 纽约公共交通",
     "aliases": [
       "MTA",
-      "纽约 MTA"
+      "纽约 MTA",
+      "纽约地铁",
+      "纽约公交"
     ]
   },
   {
@@ -773,7 +825,9 @@
     "name": "纽约停车罚单",
     "aliases": [
       "纽约停车罚单",
-      "NYC Pay or Dispute"
+      "NYC Pay or Dispute",
+      "停车罚款",
+      "停车罚单"
     ]
   },
   {
@@ -781,7 +835,9 @@
     "name": "Gemini",
     "aliases": [
       "Gemini",
-      "Google Gemini"
+      "Google Gemini",
+      "谷歌双子座",
+      "谷歌AI"
     ]
   },
   {
@@ -803,7 +859,8 @@
     "name": "DeepSeek",
     "aliases": [
       "DeepSeek",
-      "深度求索"
+      "深度求索",
+      "深度搜索"
     ]
   },
   {
@@ -811,7 +868,9 @@
     "name": "ParkNYC 纽约停车缴费",
     "aliases": [
       "ParkNYC",
-      "纽约停车缴费"
+      "纽约停车缴费",
+      "停车付费",
+      "纽约停车费"
     ]
   },
   {
@@ -827,7 +886,9 @@
     "name": "United Airlines 美联航",
     "aliases": [
       "United Airlines",
-      "美联航"
+      "美联航",
+      "联合航空",
+      "美国联合航空"
     ]
   },
   {
@@ -835,7 +896,8 @@
     "name": "Delta 达美航空",
     "aliases": [
       "Delta",
-      "达美航空"
+      "达美航空",
+      "达美"
     ]
   },
   {
@@ -843,14 +905,16 @@
     "name": "American Airlines 美国航空",
     "aliases": [
       "American Airlines",
-      "美国航空"
+      "美国航空",
+      "美航"
     ]
   },
   {
     "id": "target",
     "name": "Target",
     "aliases": [
-      "塔吉特"
+      "塔吉特",
+      "塔格特"
     ]
   },
   {
@@ -858,7 +922,9 @@
     "name": "Coach 蔻驰",
     "aliases": [
       "Coach",
-      "蔻驰"
+      "蔻驰",
+      "寇驰",
+      "COACH"
     ]
   },
   {
@@ -866,7 +932,8 @@
     "name": "Sephora 丝芙兰",
     "aliases": [
       "Sephora",
-      "丝芙兰"
+      "丝芙兰",
+      "丝佛兰"
     ]
   },
   {
@@ -874,7 +941,8 @@
     "name": "The Home Depot 家得宝",
     "aliases": [
       "Home Depot",
-      "家得宝"
+      "家得宝",
+      "家得堡"
     ]
   },
   {
@@ -882,7 +950,8 @@
     "name": "UPS 快递",
     "aliases": [
       "UPS",
-      "联合包裹"
+      "联合包裹",
+      "UPS寄件"
     ]
   },
   {
@@ -890,7 +959,8 @@
     "name": "FedEx 联邦快递",
     "aliases": [
       "FedEx",
-      "联邦快递"
+      "联邦快递",
+      "联邦速递"
     ]
   }
 ]

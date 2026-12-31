@@ -845,5 +845,52 @@
       "American Airlines",
       "美国航空"
     ]
+  },
+  {
+    "id": "target",
+    "name": "Target",
+    "aliases": [
+      "塔吉特"
+    ]
+  },
+  {
+    "id": "coach",
+    "name": "Coach 蔻驰",
+    "aliases": [
+      "Coach",
+      "蔻驰"
+    ]
+  },
+  {
+    "id": "sephora",
+    "name": "Sephora 丝芙兰",
+    "aliases": [
+      "Sephora",
+      "丝芙兰"
+    ]
+  },
+  {
+    "id": "homedepot",
+    "name": "The Home Depot 家得宝",
+    "aliases": [
+      "Home Depot",
+      "家得宝"
+    ]
+  },
+  {
+    "id": "ups",
+    "name": "UPS 快递",
+    "aliases": [
+      "UPS",
+      "联合包裹"
+    ]
+  },
+  {
+    "id": "fedex",
+    "name": "FedEx 联邦快递",
+    "aliases": [
+      "FedEx",
+      "联邦快递"
+    ]
   }
 ]

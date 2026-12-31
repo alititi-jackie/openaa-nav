@@ -230,7 +230,8 @@
       "购物"
     ],
     "aliases": [],
-    "description": "综合购物"
+    "description": "综合购物",
+    "brand_id": "target"
   },
   {
     "id": "costco",
@@ -499,7 +500,8 @@
       "购物"
     ],
     "aliases": [],
-    "description": "家装工具"
+    "description": "家装工具",
+    "brand_id": "homedepot"
   },
   {
     "id": "tools",
@@ -1704,7 +1706,8 @@
     "status": "active",
     "priority": 56,
     "updated_at": "2026-12-13",
-    "sources": []
+    "sources": [],
+    "brand_id": "target"
   },
   {
     "name": "好市多 Costco",
@@ -2256,7 +2259,8 @@
     "status": "active",
     "priority": 74,
     "updated_at": "2026-12-13",
-    "sources": []
+    "sources": [],
+    "brand_id": "ups"
   },
   {
     "name": "FedEx FedEx Mobile",
@@ -2286,7 +2290,8 @@
     "status": "active",
     "priority": 75,
     "updated_at": "2026-12-13",
-    "sources": []
+    "sources": [],
+    "brand_id": "fedex"
   },
   {
     "name": "Indeed 求职",
@@ -2980,7 +2985,8 @@
     "status": "active",
     "priority": 102,
     "updated_at": "2026-12-13",
-    "sources": []
+    "sources": [],
+    "brand_id": "coach"
   },
   {
     "name": "TJ Maxx",
@@ -3084,7 +3090,8 @@
     "status": "active",
     "priority": 106,
     "updated_at": "2026-12-13",
-    "sources": []
+    "sources": [],
+    "brand_id": "sephora"
   },
   {
     "name": "Ulta Beauty",
@@ -15164,7 +15171,8 @@
     "sources": [
       "https://www.ups.com/us/en/home"
     ],
-    "updated_at": "2026-12-31"
+    "updated_at": "2026-12-31",
+    "brand_id": "ups"
   },
   {
     "id": "expand-fedex",
@@ -15195,7 +15203,8 @@
     "sources": [
       "https://www.fedex.com/en-us/home.html"
     ],
-    "updated_at": "2026-12-31"
+    "updated_at": "2026-12-31",
+    "brand_id": "fedex"
   },
   {
     "id": "expand-dhl",
@@ -19063,5 +19072,934 @@
       "https://littleisland.org/getting-here/"
     ],
     "updated_at": "2026-12-31"
+  },
+  {
+    "id": "expand-place-uniqlo-skyview",
+    "name": "UNIQLO 优衣库 法拉盛 Skyview 店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=UNIQLO%20%E4%BC%98%E8%A1%A3%E5%BA%93%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/uniqlo/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "UNIQLO 优衣库",
+      "UNIQLO",
+      "优衣库",
+      "法拉盛 Skyview 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "UNIQLO",
+      "优衣库"
+    ],
+    "status": "active",
+    "priority": 660,
+    "source": "https://www.theshopsatskyviewny.com/stores/uniqlo/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/uniqlo/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "uniqlo",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-adidas-skyview",
+    "name": "adidas 阿迪达斯 法拉盛 Skyview 奥莱店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=adidas%20%E9%98%BF%E8%BF%AA%E8%BE%BE%E6%96%AF%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%A5%A5%E8%8E%B1%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/adidas-outlet/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "adidas 阿迪达斯",
+      "adidas",
+      "阿迪达斯",
+      "法拉盛 Skyview 奥莱店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 奥莱店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "adidas",
+      "阿迪达斯"
+    ],
+    "status": "active",
+    "priority": 661,
+    "source": "https://www.theshopsatskyviewny.com/stores/adidas-outlet/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/adidas-outlet/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "adidas",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-nike-skyview",
+    "name": "Nike 耐克 法拉盛 Skyview 清仓店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Nike%20%E8%80%90%E5%85%8B%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E6%B8%85%E4%BB%93%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Nike 耐克",
+      "Nike",
+      "耐克",
+      "法拉盛 Skyview 清仓店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 清仓店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "Nike",
+      "耐克"
+    ],
+    "status": "active",
+    "priority": 662,
+    "source": "https://www.theshopsatskyviewny.com/stores/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "nike",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-target-skyview",
+    "name": "Target 法拉盛 Skyview 店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Target%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/target/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Target",
+      "塔吉特",
+      "法拉盛 Skyview 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "塔吉特"
+    ],
+    "status": "active",
+    "priority": 663,
+    "source": "https://www.theshopsatskyviewny.com/stores/target/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/target/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "target",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-coach-skyview",
+    "name": "Coach 蔻驰 法拉盛 Skyview 店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Coach%20%E8%94%BB%E9%A9%B0%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/coach/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Coach 蔻驰",
+      "Coach",
+      "蔻驰",
+      "法拉盛 Skyview 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "Coach",
+      "蔻驰"
+    ],
+    "status": "active",
+    "priority": 664,
+    "source": "https://www.theshopsatskyviewny.com/stores/coach/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/coach/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "coach",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-sephora-skyview",
+    "name": "Sephora 丝芙兰 法拉盛 Skyview 店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Sephora%20%E4%B8%9D%E8%8A%99%E5%85%B0%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/sephora/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Sephora 丝芙兰",
+      "Sephora",
+      "丝芙兰",
+      "法拉盛 Skyview 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "Sephora",
+      "丝芙兰"
+    ],
+    "status": "active",
+    "priority": 665,
+    "source": "https://www.theshopsatskyviewny.com/stores/sephora/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/sephora/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "sephora",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-burlington-skyview",
+    "name": "Burlington 法拉盛 Skyview 店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Burlington%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/burlington/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Burlington",
+      "法拉盛 Skyview 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "Burlington"
+    ],
+    "status": "active",
+    "priority": 666,
+    "source": "https://www.theshopsatskyviewny.com/stores/burlington/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/burlington/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "burlington",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-marshalls-skyview",
+    "name": "Marshalls 法拉盛 Skyview 店",
+    "address": "40-24 College Point Boulevard, Flushing, NY 11354",
+    "description": "位于 Skyview 购物中心；所列为商场地址，具体店铺位置和营业时间以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Marshalls%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Skyview%20%E5%BA%97%2040-24%20College%20Point%20Boulevard%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://www.theshopsatskyviewny.com/stores/marshalls/",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Marshalls",
+      "法拉盛 Skyview 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛 Skyview 店",
+      "40-24 College Point Boulevard, Flushing, NY 11354",
+      "Marshalls"
+    ],
+    "status": "active",
+    "priority": 667,
+    "source": "https://www.theshopsatskyviewny.com/stores/marshalls/",
+    "sources": [
+      "https://www.theshopsatskyviewny.com/stores/marshalls/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "marshalls",
+    "official_label": "官方商场目录"
+  },
+  {
+    "id": "expand-place-adidas-fifth",
+    "name": "adidas 阿迪达斯 第五大道旗舰店",
+    "address": "565 5th Ave, New York, NY 10017",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=adidas%20%E9%98%BF%E8%BF%AA%E8%BE%BE%E6%96%AF%20%E7%AC%AC%E4%BA%94%E5%A4%A7%E9%81%93%E6%97%97%E8%88%B0%E5%BA%97%20565%205th%20Ave%2C%20New%20York%2C%20NY%2010017"
+    },
+    "official_url": "https://www.adidas.com/us/stores/united-states/new-york/565-5th-ave/9990021686",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "adidas 阿迪达斯",
+      "adidas",
+      "阿迪达斯",
+      "第五大道旗舰店"
+    ],
+    "keywords": [
+      "品牌店",
+      "第五大道旗舰店",
+      "565 5th Ave, New York, NY 10017",
+      "adidas",
+      "阿迪达斯"
+    ],
+    "status": "active",
+    "priority": 668,
+    "source": "https://www.adidas.com/us/stores/united-states/new-york/565-5th-ave/9990021686",
+    "sources": [
+      "https://www.adidas.com/us/stores/united-states/new-york/565-5th-ave/9990021686"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "10017",
+    "brand_id": "adidas"
+  },
+  {
+    "id": "expand-place-lululemon-fifth",
+    "name": "lululemon 第五大道店",
+    "address": "592 5th Avenue, New York, NY 10036",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=lululemon%20%E7%AC%AC%E4%BA%94%E5%A4%A7%E9%81%93%E5%BA%97%20592%205th%20Avenue%2C%20New%20York%2C%20NY%2010036"
+    },
+    "official_url": "https://shop.lululemon.com/stores/us/new-york/nyc-5th-ave",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "lululemon",
+      "露露乐蒙",
+      "第五大道店"
+    ],
+    "keywords": [
+      "品牌店",
+      "第五大道店",
+      "592 5th Avenue, New York, NY 10036",
+      "lululemon",
+      "露露乐蒙"
+    ],
+    "status": "active",
+    "priority": 669,
+    "source": "https://shop.lululemon.com/stores/us/new-york/nyc-5th-ave",
+    "sources": [
+      "https://shop.lululemon.com/stores/us/new-york/nyc-5th-ave"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "10036",
+    "brand_id": "lululemon"
+  },
+  {
+    "id": "expand-place-salomon-soho",
+    "name": "Salomon 萨洛蒙 SoHo 店",
+    "address": "169 Spring St, New York, NY 10012",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Salomon%20%E8%90%A8%E6%B4%9B%E8%92%99%20SoHo%20%E5%BA%97%20169%20Spring%20St%2C%20New%20York%2C%20NY%2010012"
+    },
+    "official_url": "https://stores.salomon.com/shop/392100/salomon-new-york",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Salomon 萨洛蒙",
+      "Salomon",
+      "萨洛蒙",
+      "SoHo 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "SoHo 店",
+      "169 Spring St, New York, NY 10012",
+      "Salomon",
+      "萨洛蒙"
+    ],
+    "status": "active",
+    "priority": 670,
+    "source": "https://stores.salomon.com/shop/392100/salomon-new-york",
+    "sources": [
+      "https://stores.salomon.com/shop/392100/salomon-new-york"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "10012",
+    "brand_id": "salomon"
+  },
+  {
+    "id": "expand-place-salomon-uws",
+    "name": "Salomon 萨洛蒙 上西区店",
+    "address": "270 Columbus Ave, New York, NY 10023",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Salomon%20%E8%90%A8%E6%B4%9B%E8%92%99%20%E4%B8%8A%E8%A5%BF%E5%8C%BA%E5%BA%97%20270%20Columbus%20Ave%2C%20New%20York%2C%20NY%2010023"
+    },
+    "official_url": "https://stores.salomon.com/shop/480039/salomon-new-york-upper-west-side",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Salomon 萨洛蒙",
+      "Salomon",
+      "萨洛蒙",
+      "上西区店"
+    ],
+    "keywords": [
+      "品牌店",
+      "上西区店",
+      "270 Columbus Ave, New York, NY 10023",
+      "Salomon",
+      "萨洛蒙"
+    ],
+    "status": "active",
+    "priority": 671,
+    "source": "https://stores.salomon.com/shop/480039/salomon-new-york-upper-west-side",
+    "sources": [
+      "https://stores.salomon.com/shop/480039/salomon-new-york-upper-west-side"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "10023",
+    "brand_id": "salomon"
+  },
+  {
+    "id": "expand-place-microcenter-flushing",
+    "name": "Micro Center 法拉盛店",
+    "address": "71-43 Kissena Blvd, Queens, NY 11367",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Micro%20Center%20%E6%B3%95%E6%8B%89%E7%9B%9B%E5%BA%97%2071-43%20Kissena%20Blvd%2C%20Queens%2C%20NY%2011367"
+    },
+    "official_url": "https://www.microcenter.com/site/stores/flushing.aspx?storeid=145",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Micro Center",
+      "法拉盛店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛店",
+      "71-43 Kissena Blvd, Queens, NY 11367",
+      "Micro Center"
+    ],
+    "status": "active",
+    "priority": 672,
+    "source": "https://www.microcenter.com/site/stores/flushing.aspx?storeid=145",
+    "sources": [
+      "https://www.microcenter.com/site/stores/flushing.aspx?storeid=145"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11367",
+    "brand_id": "microcenter"
+  },
+  {
+    "id": "expand-place-lidl-fifth",
+    "name": "Lidl 布鲁克林第五大道店",
+    "address": "110 5th Ave, Brooklyn, NY 11217",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Lidl%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%E7%AC%AC%E4%BA%94%E5%A4%A7%E9%81%93%E5%BA%97%20110%205th%20Ave%2C%20Brooklyn%2C%20NY%2011217"
+    },
+    "official_url": "https://www.lidl.com/s/en-US/stores/brooklyn/5th-ave-110/",
+    "categories": [
+      "纽约地址",
+      "超市"
+    ],
+    "aliases": [
+      "Lidl",
+      "布鲁克林第五大道店"
+    ],
+    "keywords": [
+      "超市",
+      "布鲁克林第五大道店",
+      "110 5th Ave, Brooklyn, NY 11217",
+      "Lidl"
+    ],
+    "status": "active",
+    "priority": 673,
+    "source": "https://www.lidl.com/s/en-US/stores/brooklyn/5th-ave-110/",
+    "sources": [
+      "https://www.lidl.com/s/en-US/stores/brooklyn/5th-ave-110/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11217",
+    "brand_id": "lidl"
+  },
+  {
+    "id": "expand-place-lidl-fulton",
+    "name": "Lidl 布鲁克林 Fulton 街店",
+    "address": "490 Fulton St, Brooklyn, NY 11201",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Lidl%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%20Fulton%20%E8%A1%97%E5%BA%97%20490%20Fulton%20St%2C%20Brooklyn%2C%20NY%2011201"
+    },
+    "official_url": "https://www.lidl.com/s/en-US/stores/brooklyn/fulton-st-490/",
+    "categories": [
+      "纽约地址",
+      "超市"
+    ],
+    "aliases": [
+      "Lidl",
+      "布鲁克林 Fulton 街店"
+    ],
+    "keywords": [
+      "超市",
+      "布鲁克林 Fulton 街店",
+      "490 Fulton St, Brooklyn, NY 11201",
+      "Lidl"
+    ],
+    "status": "active",
+    "priority": 674,
+    "source": "https://www.lidl.com/s/en-US/stores/brooklyn/fulton-st-490/",
+    "sources": [
+      "https://www.lidl.com/s/en-US/stores/brooklyn/fulton-st-490/"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11201",
+    "brand_id": "lidl"
+  },
+  {
+    "id": "expand-place-homedepot-flushing",
+    "name": "The Home Depot 家得宝 法拉盛店",
+    "address": "131-35 Avery Ave, Flushing, NY 11355",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=The%20Home%20Depot%20%E5%AE%B6%E5%BE%97%E5%AE%9D%20%E6%B3%95%E6%8B%89%E7%9B%9B%E5%BA%97%20131-35%20Avery%20Ave%2C%20Flushing%2C%20NY%2011355"
+    },
+    "official_url": "https://www.homedepot.com/l/Flushing/NY/Flushing/11355/1214",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "The Home Depot 家得宝",
+      "Home Depot",
+      "家得宝",
+      "法拉盛店"
+    ],
+    "keywords": [
+      "品牌店",
+      "法拉盛店",
+      "131-35 Avery Ave, Flushing, NY 11355",
+      "Home Depot",
+      "家得宝"
+    ],
+    "status": "active",
+    "priority": 675,
+    "source": "https://www.homedepot.com/l/Flushing/NY/Flushing/11355/1214",
+    "sources": [
+      "https://www.homedepot.com/l/Flushing/NY/Flushing/11355/1214"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11355",
+    "brand_id": "homedepot"
+  },
+  {
+    "id": "expand-place-wholefoods-brooklyn",
+    "name": "Whole Foods Market 布鲁克林第三大道店",
+    "address": "214 3rd St, Brooklyn, NY 11215",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Whole%20Foods%20Market%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%E7%AC%AC%E4%B8%89%E5%A4%A7%E9%81%93%E5%BA%97%20214%203rd%20St%2C%20Brooklyn%2C%20NY%2011215"
+    },
+    "official_url": "https://www.wholefoodsmarket.com/stores/thirdand3rd",
+    "categories": [
+      "纽约地址",
+      "超市"
+    ],
+    "aliases": [
+      "Whole Foods Market",
+      "布鲁克林第三大道店"
+    ],
+    "keywords": [
+      "超市",
+      "布鲁克林第三大道店",
+      "214 3rd St, Brooklyn, NY 11215",
+      "Whole Foods Market"
+    ],
+    "status": "active",
+    "priority": 676,
+    "source": "https://www.wholefoodsmarket.com/stores/thirdand3rd",
+    "sources": [
+      "https://www.wholefoodsmarket.com/stores/thirdand3rd"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11215",
+    "brand_id": "wholefoods"
+  },
+  {
+    "id": "expand-place-wegmans-astor",
+    "name": "Wegmans Astor Place 店",
+    "address": "770 Broadway, New York, NY 10003",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Wegmans%20Astor%20Place%20%E5%BA%97%20770%20Broadway%2C%20New%20York%2C%20NY%2010003"
+    },
+    "official_url": "https://www.wegmans.com/stores/astor-place-ny",
+    "categories": [
+      "纽约地址",
+      "超市"
+    ],
+    "aliases": [
+      "Wegmans",
+      "Astor Place 店"
+    ],
+    "keywords": [
+      "超市",
+      "Astor Place 店",
+      "770 Broadway, New York, NY 10003",
+      "Wegmans"
+    ],
+    "status": "active",
+    "priority": 677,
+    "source": "https://www.wegmans.com/stores/astor-place-ny",
+    "sources": [
+      "https://www.wegmans.com/stores/astor-place-ny"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "10003",
+    "brand_id": "wegmans"
+  },
+  {
+    "id": "expand-place-harborfreight-hamilton",
+    "name": "Harbor Freight 布鲁克林 Hamilton 店",
+    "address": "435 Hamilton Ave, Brooklyn, NY 11232",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Harbor%20Freight%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%20Hamilton%20%E5%BA%97%20435%20Hamilton%20Ave%2C%20Brooklyn%2C%20NY%2011232"
+    },
+    "official_url": "https://www.harborfreight.com/storelocator/435-hamilton-ave-brooklyn-ny-11232?number=403",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Harbor Freight",
+      "布鲁克林 Hamilton 店"
+    ],
+    "keywords": [
+      "品牌店",
+      "布鲁克林 Hamilton 店",
+      "435 Hamilton Ave, Brooklyn, NY 11232",
+      "Harbor Freight"
+    ],
+    "status": "active",
+    "priority": 678,
+    "source": "https://www.harborfreight.com/storelocator/435-hamilton-ave-brooklyn-ny-11232?number=403",
+    "sources": [
+      "https://www.harborfreight.com/storelocator/435-hamilton-ave-brooklyn-ny-11232?number=403"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11232",
+    "brand_id": "harborfreight"
+  },
+  {
+    "id": "expand-place-harborfreight-avenueu",
+    "name": "Harbor Freight 布鲁克林 U 大道店",
+    "address": "2927 Avenue U, Brooklyn, NY 11229",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Harbor%20Freight%20%E5%B8%83%E9%B2%81%E5%85%8B%E6%9E%97%20U%20%E5%A4%A7%E9%81%93%E5%BA%97%202927%20Avenue%20U%2C%20Brooklyn%2C%20NY%2011229"
+    },
+    "official_url": "https://www.harborfreight.com/storelocator/store-directory/new-york/brooklyn",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Harbor Freight",
+      "布鲁克林 U 大道店"
+    ],
+    "keywords": [
+      "品牌店",
+      "布鲁克林 U 大道店",
+      "2927 Avenue U, Brooklyn, NY 11229",
+      "Harbor Freight"
+    ],
+    "status": "active",
+    "priority": 679,
+    "source": "https://www.harborfreight.com/storelocator/store-directory/new-york/brooklyn",
+    "sources": [
+      "https://www.harborfreight.com/storelocator/store-directory/new-york/brooklyn"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11229",
+    "brand_id": "harborfreight"
+  },
+  {
+    "id": "expand-place-primark-herald",
+    "name": "Primark 先驱广场店",
+    "address": "150 W 34th St, New York, NY 10001",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=Primark%20%E5%85%88%E9%A9%B1%E5%B9%BF%E5%9C%BA%E5%BA%97%20150%20W%2034th%20St%2C%20New%20York%2C%20NY%2010001"
+    },
+    "official_url": "https://www.primark.com/en-us/stores/new-york-ny/150-w-34th-st",
+    "categories": [
+      "纽约地址",
+      "品牌店"
+    ],
+    "aliases": [
+      "Primark",
+      "先驱广场店"
+    ],
+    "keywords": [
+      "品牌店",
+      "先驱广场店",
+      "150 W 34th St, New York, NY 10001",
+      "Primark"
+    ],
+    "status": "active",
+    "priority": 680,
+    "source": "https://www.primark.com/en-us/stores/new-york-ny/150-w-34th-st",
+    "sources": [
+      "https://www.primark.com/en-us/stores/new-york-ny/150-w-34th-st"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "10001",
+    "brand_id": "primark"
+  },
+  {
+    "id": "expand-place-ups-farrington",
+    "name": "UPS 快递 The UPS Store 法拉盛 Farrington 店",
+    "address": "35-11B Farrington St, Flushing, NY 11354",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=UPS%20%E5%BF%AB%E9%80%92%20The%20UPS%20Store%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Farrington%20%E5%BA%97%2035-11B%20Farrington%20St%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://locations.theupsstore.com/ny/flushing/35-11b-farrington-st",
+    "categories": [
+      "纽约地址",
+      "生活服务",
+      "实用"
+    ],
+    "aliases": [
+      "UPS 快递",
+      "UPS",
+      "联合包裹",
+      "The UPS Store 法拉盛 Farrington 店"
+    ],
+    "keywords": [
+      "生活服务",
+      "The UPS Store 法拉盛 Farrington 店",
+      "35-11B Farrington St, Flushing, NY 11354",
+      "UPS",
+      "联合包裹"
+    ],
+    "status": "active",
+    "priority": 681,
+    "source": "https://locations.theupsstore.com/ny/flushing/35-11b-farrington-st",
+    "sources": [
+      "https://locations.theupsstore.com/ny/flushing/35-11b-farrington-st"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "ups"
+  },
+  {
+    "id": "expand-place-ups-francis",
+    "name": "UPS 快递 The UPS Store 法拉盛 Francis Lewis 店",
+    "address": "2605 Francis Lewis Blvd, Flushing, NY 11358",
+    "description": "实体门店；营业时间请查看官方页面。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=UPS%20%E5%BF%AB%E9%80%92%20The%20UPS%20Store%20%E6%B3%95%E6%8B%89%E7%9B%9B%20Francis%20Lewis%20%E5%BA%97%202605%20Francis%20Lewis%20Blvd%2C%20Flushing%2C%20NY%2011358"
+    },
+    "official_url": "https://locations.theupsstore.com/ny/flushing/2605-francis-lewis-blvd",
+    "categories": [
+      "纽约地址",
+      "生活服务",
+      "实用"
+    ],
+    "aliases": [
+      "UPS 快递",
+      "UPS",
+      "联合包裹",
+      "The UPS Store 法拉盛 Francis Lewis 店"
+    ],
+    "keywords": [
+      "生活服务",
+      "The UPS Store 法拉盛 Francis Lewis 店",
+      "2605 Francis Lewis Blvd, Flushing, NY 11358",
+      "UPS",
+      "联合包裹"
+    ],
+    "status": "active",
+    "priority": 682,
+    "source": "https://locations.theupsstore.com/ny/flushing/2605-francis-lewis-blvd",
+    "sources": [
+      "https://locations.theupsstore.com/ny/flushing/2605-francis-lewis-blvd"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11358",
+    "brand_id": "ups"
+  },
+  {
+    "id": "expand-place-fedex-shipspace",
+    "name": "FedEx 联邦快递 授权寄件点 Shipspace",
+    "address": "13201 Roosevelt Ave, Flushing, NY 11354",
+    "description": "FedEx 授权寄件合作点，并非 FedEx Office；服务范围以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=FedEx%20%E8%81%94%E9%82%A6%E5%BF%AB%E9%80%92%20%E6%8E%88%E6%9D%83%E5%AF%84%E4%BB%B6%E7%82%B9%20Shipspace%2013201%20Roosevelt%20Ave%2C%20Flushing%2C%20NY%2011354"
+    },
+    "official_url": "https://local.fedex.com/en-us/ny/flushing/00g1w",
+    "categories": [
+      "纽约地址",
+      "生活服务",
+      "实用"
+    ],
+    "aliases": [
+      "FedEx 联邦快递",
+      "FedEx",
+      "联邦快递",
+      "授权寄件点 Shipspace"
+    ],
+    "keywords": [
+      "生活服务",
+      "授权寄件点 Shipspace",
+      "13201 Roosevelt Ave, Flushing, NY 11354",
+      "FedEx",
+      "联邦快递"
+    ],
+    "status": "active",
+    "priority": 683,
+    "source": "https://local.fedex.com/en-us/ny/flushing/00g1w",
+    "sources": [
+      "https://local.fedex.com/en-us/ny/flushing/00g1w"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11354",
+    "brand_id": "fedex"
+  },
+  {
+    "id": "expand-place-fedex-joy",
+    "name": "FedEx 联邦快递 授权寄件点 Joy Global Express",
+    "address": "15909 Northern Blvd, Flushing, NY 11358",
+    "description": "FedEx 授权寄件合作点，并非 FedEx Office；服务范围以官方目录为准。",
+    "type": "商家",
+    "region": "纽约市",
+    "links": {
+      "web": "https://www.google.com/maps/search/?api=1&query=FedEx%20%E8%81%94%E9%82%A6%E5%BF%AB%E9%80%92%20%E6%8E%88%E6%9D%83%E5%AF%84%E4%BB%B6%E7%82%B9%20Joy%20Global%20Express%2015909%20Northern%20Blvd%2C%20Flushing%2C%20NY%2011358"
+    },
+    "official_url": "https://local.fedex.com/en-us/ny/flushing",
+    "categories": [
+      "纽约地址",
+      "生活服务",
+      "实用"
+    ],
+    "aliases": [
+      "FedEx 联邦快递",
+      "FedEx",
+      "联邦快递",
+      "授权寄件点 Joy Global Express"
+    ],
+    "keywords": [
+      "生活服务",
+      "授权寄件点 Joy Global Express",
+      "15909 Northern Blvd, Flushing, NY 11358",
+      "FedEx",
+      "联邦快递"
+    ],
+    "status": "active",
+    "priority": 684,
+    "source": "https://local.fedex.com/en-us/ny/flushing",
+    "sources": [
+      "https://local.fedex.com/en-us/ny/flushing"
+    ],
+    "updated_at": "2026-12-31",
+    "postal_code": "11358",
+    "brand_id": "fedex"
   }
 ]

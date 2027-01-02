@@ -15,3 +15,13 @@ test('generated pages have strict CSP with matching inline hashes',()=>{
  assert.match(fs.readFileSync('scripts/sync-openaa-ui.mjs','utf8'),/Invalid UI file path/);
  assert.match(fs.readFileSync('.github/dependabot.yml','utf8'),/github-actions/);
 });
+
+test('analytics is restricted to approved script and receiver on normal pages',()=>{
+ for(const f of ['index.html','search/index.html','privacy/index.html']){
+  const h=fs.readFileSync(f,'utf8');
+  assert.equal(h.split('src="https://openaa.com/analytics/tracker.js"').length-1,1,f);
+  assert.match(h,/script-src [^;]*https:\/\/openaa\.com\/analytics\/tracker\.js;/,f);
+  assert.match(h,/connect-src 'self' https:\/\/openaa\.com\/api\/analytics\/page-view;/,f);
+ }
+ assert.match(fs.readFileSync('privacy/index.html','utf8'),/网站访问统计/);
+});

@@ -40,5 +40,6 @@
     "shell.mjs",
     "about.json",
     "privacy.json"
-  ]
+  ],
+  "privacyCommit": "4b3e63fcea580cd19aa519b025e6a854a591e895"
 }

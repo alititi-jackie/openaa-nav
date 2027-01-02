@@ -1,966 +1,1056 @@
 [
-  {
-    "id": "apple",
-    "name": "Apple 苹果",
-    "aliases": [
-      "Apple",
-      "苹果",
-      "蘋果"
-    ]
-  },
-  {
-    "id": "samsung",
-    "name": "Samsung 三星",
-    "aliases": [
-      "Samsung",
-      "三星"
-    ]
-  },
-  {
-    "id": "costco",
-    "name": "Costco 好市多",
-    "aliases": [
-      "Costco",
-      "好市多",
-      "开市客",
-      "开市客超市"
-    ]
-  },
-  {
-    "id": "walmart",
-    "name": "Walmart 沃尔玛",
-    "aliases": [
-      "Walmart",
-      "沃尔玛",
-      "沃爾瑪",
-      "沃尔马"
-    ]
-  },
-  {
-    "id": "wechat",
-    "name": "微信 WeChat",
-    "aliases": [
-      "微信",
-      "WeChat"
-    ]
-  },
-  {
-    "id": "hmart",
-    "name": "H Mart 韩亚龙超市",
-    "aliases": [
-      "H Mart",
-      "韩亚龙",
-      "韩国超市"
-    ]
-  },
-  {
-    "id": "nanxiang",
-    "name": "南翔小笼包 Nan Xiang Xiao Long Bao",
-    "aliases": [
-      "南翔小笼包",
-      "Nan Xiang Xiao Long Bao",
-      "Nan Xiang"
-    ]
-  },
-  {
-    "id": "traderjoes",
-    "name": "Trader Joe’s 超市",
-    "aliases": [
-      "Trader Joe's",
-      "Trader Joe’s",
-      "缺德舅",
-      "乔氏超市",
-      "乔舅"
-    ]
-  },
-  {
-    "id": "newbalance",
-    "name": "New Balance 新百伦",
-    "aliases": [
-      "New Balance",
-      "新百伦",
-      "纽百伦",
-      "NB",
-      "新平衡"
-    ]
-  },
-  {
-    "id": "skechers",
-    "name": "Skechers 斯凯奇",
-    "aliases": [
-      "Skechers",
-      "斯凯奇",
-      "斯凯其"
-    ]
-  },
-  {
-    "id": "asics",
-    "name": "ASICS 亚瑟士",
-    "aliases": [
-      "ASICS",
-      "亚瑟士",
-      "爱世克斯"
-    ]
-  },
-  {
-    "id": "timberland",
-    "name": "Timberland 添柏岚",
-    "aliases": [
-      "Timberland",
-      "添柏岚",
-      "天伯伦",
-      "踢不烂"
-    ]
-  },
-  {
-    "id": "salomon",
-    "name": "Salomon 萨洛蒙",
-    "aliases": [
-      "Salomon",
-      "萨洛蒙",
-      "所罗门"
-    ]
-  },
-  {
-    "id": "underarmour",
-    "name": "Under Armour 安德玛",
-    "aliases": [
-      "Under Armour",
-      "安德玛",
-      "UA"
-    ]
-  },
-  {
-    "id": "rei",
-    "name": "REI 户外用品",
-    "aliases": [
-      "REI",
-      "户外用品"
-    ]
-  },
-  {
-    "id": "puma",
-    "name": "PUMA 彪马",
-    "aliases": [
-      "PUMA",
-      "彪马"
-    ]
-  },
-  {
-    "id": "ugg",
-    "name": "UGG",
-    "aliases": [
-      "UGG"
-    ]
-  },
-  {
-    "id": "hoka",
-    "name": "HOKA 霍伽",
-    "aliases": [
-      "HOKA",
-      "霍伽",
-      "霍卡",
-      "厚底跑鞋"
-    ]
-  },
-  {
-    "id": "primark",
-    "name": "Primark",
-    "aliases": [
-      "Primark"
-    ]
-  },
-  {
-    "id": "nordstromrack",
-    "name": "Nordstrom Rack",
-    "aliases": [
-      "Nordstrom Rack"
-    ]
-  },
-  {
-    "id": "dsw",
-    "name": "DSW",
-    "aliases": [
-      "DSW"
-    ]
-  },
-  {
-    "id": "sierra",
-    "name": "Sierra",
-    "aliases": [
-      "Sierra"
-    ]
-  },
-  {
-    "id": "jcrew",
-    "name": "J.Crew",
-    "aliases": [
-      "J.Crew"
-    ]
-  },
-  {
-    "id": "levis",
-    "name": "Levi's 李维斯",
-    "aliases": [
-      "Levi's",
-      "李维斯",
-      "李维士"
-    ]
-  },
-  {
-    "id": "bananarepublic",
-    "name": "Banana Republic",
-    "aliases": [
-      "Banana Republic"
-    ]
-  },
-  {
-    "id": "aeropostale",
-    "name": "Aéropostale",
-    "aliases": [
-      "Aéropostale"
-    ]
-  },
-  {
-    "id": "crocs",
-    "name": "Crocs 卡骆驰",
-    "aliases": [
-      "Crocs",
-      "卡骆驰"
-    ]
-  },
-  {
-    "id": "gap",
-    "name": "Gap 盖璞",
-    "aliases": [
-      "Gap",
-      "盖璞",
-      "盖普"
-    ]
-  },
-  {
-    "id": "oldnavy",
-    "name": "Old Navy 老海军",
-    "aliases": [
-      "Old Navy",
-      "老海军"
-    ]
-  },
-  {
-    "id": "marshalls",
-    "name": "Marshalls",
-    "aliases": [
-      "Marshalls"
-    ]
-  },
-  {
-    "id": "burlington",
-    "name": "Burlington",
-    "aliases": [
-      "Burlington"
-    ]
-  },
-  {
-    "id": "northface",
-    "name": "The North Face 北面",
-    "aliases": [
-      "The North Face",
-      "北面",
-      "北脸",
-      "北面户外",
-      "乐斯菲斯",
-      "TNF"
-    ]
-  },
-  {
-    "id": "arcteryx",
-    "name": "Arc'teryx 始祖鸟",
-    "aliases": [
-      "Arc'teryx",
-      "始祖鸟",
-      "始祖鳥",
-      "始祖鸟户外",
-      "arcteryx"
-    ]
-  },
-  {
-    "id": "patagonia",
-    "name": "Patagonia 巴塔哥尼亚",
-    "aliases": [
-      "Patagonia",
-      "巴塔哥尼亚"
-    ]
-  },
-  {
-    "id": "canadagoose",
-    "name": "Canada Goose 加拿大鹅",
-    "aliases": [
-      "Canada Goose",
-      "加拿大鹅",
-      "大鹅",
-      "加拿大大鹅"
-    ]
-  },
-  {
-    "id": "moncler",
-    "name": "Moncler 盟可睐",
-    "aliases": [
-      "Moncler",
-      "盟可睐",
-      "蒙口",
-      "蒙克莱"
-    ]
-  },
-  {
-    "id": "columbia",
-    "name": "Columbia 哥伦比亚",
-    "aliases": [
-      "Columbia",
-      "哥伦比亚",
-      "哥伦比亚户外"
-    ]
-  },
-  {
-    "id": "louisvuitton",
-    "name": "Louis Vuitton 路易威登",
-    "aliases": [
-      "Louis Vuitton",
-      "路易威登",
-      "LV"
-    ]
-  },
-  {
-    "id": "dior",
-    "name": "Dior 迪奥",
-    "aliases": [
-      "Dior",
-      "迪奥"
-    ]
-  },
-  {
-    "id": "burberry",
-    "name": "Burberry 博柏利",
-    "aliases": [
-      "Burberry",
-      "博柏利",
-      "巴宝莉"
-    ]
-  },
-  {
-    "id": "fendi",
-    "name": "Fendi 芬迪",
-    "aliases": [
-      "Fendi",
-      "芬迪"
-    ]
-  },
-  {
-    "id": "balenciaga",
-    "name": "Balenciaga 巴黎世家",
-    "aliases": [
-      "Balenciaga",
-      "巴黎世家"
-    ]
-  },
-  {
-    "id": "bottega",
-    "name": "Bottega Veneta 葆蝶家",
-    "aliases": [
-      "Bottega Veneta",
-      "葆蝶家",
-      "BV"
-    ]
-  },
-  {
-    "id": "saintlaurent",
-    "name": "Saint Laurent 圣罗兰",
-    "aliases": [
-      "Saint Laurent",
-      "圣罗兰",
-      "YSL"
-    ]
-  },
-  {
-    "id": "rolex",
-    "name": "Rolex 劳力士",
-    "aliases": [
-      "Rolex",
-      "劳力士"
-    ]
-  },
-  {
-    "id": "lidl",
-    "name": "Lidl",
-    "aliases": [
-      "Lidl"
-    ]
-  },
-  {
-    "id": "wholefoods",
-    "name": "Whole Foods Market",
-    "aliases": [
-      "Whole Foods Market",
-      "全食超市",
-      "全食",
-      "全食品超市"
-    ]
-  },
-  {
-    "id": "stopshop",
-    "name": "Stop & Shop",
-    "aliases": [
-      "Stop & Shop"
-    ]
-  },
-  {
-    "id": "wegmans",
-    "name": "Wegmans",
-    "aliases": [
-      "Wegmans"
-    ]
-  },
-  {
-    "id": "gwsupermarket",
-    "name": "长城超市 GW Supermarket",
-    "aliases": [
-      "GW Supermarket",
-      "长城超市"
-    ]
-  },
-  {
-    "id": "mitsuwa",
-    "name": "Mitsuwa 日本超市",
-    "aliases": [
-      "Mitsuwa",
-      "日本超市"
-    ]
-  },
-  {
-    "id": "harborfreight",
-    "name": "Harbor Freight",
-    "aliases": [
-      "Harbor Freight"
-    ]
-  },
-  {
-    "id": "acehardware",
-    "name": "Ace Hardware",
-    "aliases": [
-      "Ace Hardware"
-    ]
-  },
-  {
-    "id": "autozone",
-    "name": "AutoZone 汽车配件",
-    "aliases": [
-      "AutoZone",
-      "汽车配件"
-    ]
-  },
-  {
-    "id": "advanceauto",
-    "name": "Advance Auto Parts",
-    "aliases": [
-      "Advance Auto Parts"
-    ]
-  },
-  {
-    "id": "oreilly",
-    "name": "O'Reilly Auto Parts",
-    "aliases": [
-      "O'Reilly Auto Parts"
-    ]
-  },
-  {
-    "id": "dollartree",
-    "name": "Dollar Tree",
-    "aliases": [
-      "Dollar Tree"
-    ]
-  },
-  {
-    "id": "familydollar",
-    "name": "Family Dollar",
-    "aliases": [
-      "Family Dollar"
-    ]
-  },
-  {
-    "id": "fivebelow",
-    "name": "Five Below",
-    "aliases": [
-      "Five Below"
-    ]
-  },
-  {
-    "id": "microcenter",
-    "name": "Micro Center",
-    "aliases": [
-      "Micro Center",
-      "电脑城",
-      "电脑配件"
-    ]
-  },
-  {
-    "id": "staples",
-    "name": "Staples",
-    "aliases": [
-      "Staples"
-    ]
-  },
-  {
-    "id": "officedepot",
-    "name": "Office Depot",
-    "aliases": [
-      "Office Depot"
-    ]
-  },
-  {
-    "id": "miniso",
-    "name": "MINISO 名创优品",
-    "aliases": [
-      "MINISO",
-      "名创优品"
-    ]
-  },
-  {
-    "id": "muji",
-    "name": "MUJI 无印良品",
-    "aliases": [
-      "MUJI",
-      "无印良品"
-    ]
-  },
-  {
-    "id": "daiso",
-    "name": "Daiso 大创",
-    "aliases": [
-      "Daiso",
-      "大创",
-      "大创百货"
-    ]
-  },
-  {
-    "id": "westernunion",
-    "name": "Western Union 西联汇款",
-    "aliases": [
-      "Western Union",
-      "西联汇款"
-    ]
-  },
-  {
-    "id": "moneygram",
-    "name": "MoneyGram 速汇金",
-    "aliases": [
-      "MoneyGram",
-      "速汇金"
-    ]
-  },
-  {
-    "id": "remitly",
-    "name": "Remitly 国际汇款",
-    "aliases": [
-      "Remitly",
-      "国际汇款"
-    ]
-  },
-  {
-    "id": "offerup",
-    "name": "OfferUp 二手交易",
-    "aliases": [
-      "OfferUp",
-      "二手交易"
-    ]
-  },
-  {
-    "id": "mercari",
-    "name": "Mercari 二手交易",
-    "aliases": [
-      "Mercari",
-      "二手交易"
-    ]
-  },
-  {
-    "id": "poshmark",
-    "name": "Poshmark 二手服饰",
-    "aliases": [
-      "Poshmark",
-      "二手服饰"
-    ]
-  },
-  {
-    "id": "mcdonalds",
-    "name": "McDonald's 麦当劳",
-    "aliases": [
-      "McDonald's",
-      "麦当劳"
-    ]
-  },
-  {
-    "id": "kfc",
-    "name": "KFC 肯德基",
-    "aliases": [
-      "KFC",
-      "肯德基"
-    ]
-  },
-  {
-    "id": "burgerking",
-    "name": "Burger King 汉堡王",
-    "aliases": [
-      "Burger King",
-      "汉堡王"
-    ]
-  },
-  {
-    "id": "wendys",
-    "name": "Wendy's",
-    "aliases": [
-      "Wendy's"
-    ]
-  },
-  {
-    "id": "popeyes",
-    "name": "Popeyes",
-    "aliases": [
-      "Popeyes"
-    ]
-  },
-  {
-    "id": "chickfila",
-    "name": "Chick-fil-A",
-    "aliases": [
-      "Chick-fil-A"
-    ]
-  },
-  {
-    "id": "starbucks",
-    "name": "Starbucks 星巴克",
-    "aliases": [
-      "Starbucks",
-      "星巴克"
-    ]
-  },
-  {
-    "id": "dunkin",
-    "name": "Dunkin'",
-    "aliases": [
-      "Dunkin'"
-    ]
-  },
-  {
-    "id": "bonchon",
-    "name": "Bonchon 韩国炸鸡",
-    "aliases": [
-      "Bonchon",
-      "韩国炸鸡"
-    ]
-  },
-  {
-    "id": "jollibee",
-    "name": "Jollibee 快乐蜂",
-    "aliases": [
-      "Jollibee",
-      "快乐蜂"
-    ]
-  },
-  {
-    "id": "kura",
-    "name": "Kura Sushi 回转寿司",
-    "aliases": [
-      "Kura Sushi",
-      "回转寿司"
-    ]
-  },
-  {
-    "id": "uniqlo",
-    "name": "UNIQLO 优衣库",
-    "aliases": [
-      "UNIQLO",
-      "优衣库"
-    ]
-  },
-  {
-    "id": "zara",
-    "name": "Zara 飒拉",
-    "aliases": [
-      "Zara",
-      "飒拉"
-    ]
-  },
-  {
-    "id": "hm",
-    "name": "H&M",
-    "aliases": [
-      "H&M",
-      "HM"
-    ]
-  },
-  {
-    "id": "tjmaxx",
-    "name": "T.J. Maxx",
-    "aliases": [
-      "TJ Maxx",
-      "T.J. Maxx",
-      "TJMaxx",
-      "TJMAXX",
-      "TJ MAXX"
-    ]
-  },
-  {
-    "id": "ross",
-    "name": "Ross Dress for Less",
-    "aliases": [
-      "Ross",
-      "Ross Dress for Less"
-    ]
-  },
-  {
-    "id": "nike",
-    "name": "Nike 耐克",
-    "aliases": [
-      "Nike",
-      "耐克"
-    ]
-  },
-  {
-    "id": "adidas",
-    "name": "adidas 阿迪达斯",
-    "aliases": [
-      "adidas",
-      "阿迪达斯"
-    ]
-  },
-  {
-    "id": "lululemon",
-    "name": "lululemon",
-    "aliases": [
-      "lululemon",
-      "露露乐蒙",
-      "露露",
-      "露露柠檬"
-    ]
-  },
-  {
-    "id": "bestbuy",
-    "name": "Best Buy",
-    "aliases": [
-      "Best Buy",
-      "百思买",
-      "百思麦"
-    ]
-  },
-  {
-    "id": "ikea",
-    "name": "IKEA 宜家",
-    "aliases": [
-      "IKEA",
-      "宜家"
-    ]
-  },
-  {
-    "id": "ranch",
-    "name": "99 Ranch 大华超市",
-    "aliases": [
-      "99 Ranch",
-      "大华超市",
-      "大华99"
-    ]
-  },
-  {
-    "id": "ebay",
-    "name": "eBay",
-    "aliases": [
-      "eBay",
-      "易贝"
-    ]
-  },
-  {
-    "id": "shein",
-    "name": "SHEIN",
-    "aliases": [
-      "SHEIN",
-      "希音"
-    ]
-  },
-  {
-    "id": "weee",
-    "name": "Weee!",
-    "aliases": [
-      "Weee",
-      "Weee!",
-      "美国亚洲超市",
-      "Weee 亚洲超市"
-    ]
-  },
-  {
-    "id": "sams",
-    "name": "Sam's Club 山姆会员店",
-    "aliases": [
-      "Sam's Club",
-      "山姆",
-      "山姆会员店",
-      "山姆超市"
-    ]
-  },
-  {
-    "id": "cvs",
-    "name": "CVS",
-    "aliases": [
-      "CVS"
-    ]
-  },
-  {
-    "id": "mta",
-    "name": "MTA 纽约公共交通",
-    "aliases": [
-      "MTA",
-      "纽约 MTA",
-      "纽约地铁",
-      "纽约公交"
-    ]
-  },
-  {
-    "id": "nycpay",
-    "name": "纽约停车罚单",
-    "aliases": [
-      "纽约停车罚单",
-      "NYC Pay or Dispute",
-      "停车罚款",
-      "停车罚单"
-    ]
-  },
-  {
-    "id": "gemini",
-    "name": "Gemini",
-    "aliases": [
-      "Gemini",
-      "Google Gemini",
-      "谷歌双子座",
-      "谷歌AI"
-    ]
-  },
-  {
-    "id": "claude",
-    "name": "Claude",
-    "aliases": [
-      "Claude"
-    ]
-  },
-  {
-    "id": "perplexity",
-    "name": "Perplexity",
-    "aliases": [
-      "Perplexity"
-    ]
-  },
-  {
-    "id": "deepseek",
-    "name": "DeepSeek",
-    "aliases": [
-      "DeepSeek",
-      "深度求索",
-      "深度搜索"
-    ]
-  },
-  {
-    "id": "parknyc",
-    "name": "ParkNYC 纽约停车缴费",
-    "aliases": [
-      "ParkNYC",
-      "纽约停车缴费",
-      "停车付费",
-      "纽约停车费"
-    ]
-  },
-  {
-    "id": "booking",
-    "name": "Booking.com 酒店",
-    "aliases": [
-      "Booking.com",
-      "酒店"
-    ]
-  },
-  {
-    "id": "united",
-    "name": "United Airlines 美联航",
-    "aliases": [
-      "United Airlines",
-      "美联航",
-      "联合航空",
-      "美国联合航空"
-    ]
-  },
-  {
-    "id": "delta",
-    "name": "Delta 达美航空",
-    "aliases": [
-      "Delta",
-      "达美航空",
-      "达美"
-    ]
-  },
-  {
-    "id": "americanair",
-    "name": "American Airlines 美国航空",
-    "aliases": [
-      "American Airlines",
-      "美国航空",
-      "美航"
-    ]
-  },
-  {
-    "id": "target",
-    "name": "Target",
-    "aliases": [
-      "塔吉特",
-      "塔格特"
-    ]
-  },
-  {
-    "id": "coach",
-    "name": "Coach 蔻驰",
-    "aliases": [
-      "Coach",
-      "蔻驰",
-      "寇驰",
-      "COACH"
-    ]
-  },
-  {
-    "id": "sephora",
-    "name": "Sephora 丝芙兰",
-    "aliases": [
-      "Sephora",
-      "丝芙兰",
-      "丝佛兰"
-    ]
-  },
-  {
-    "id": "homedepot",
-    "name": "The Home Depot 家得宝",
-    "aliases": [
-      "Home Depot",
-      "家得宝",
-      "家得堡"
-    ]
-  },
-  {
-    "id": "ups",
-    "name": "UPS 快递",
-    "aliases": [
-      "UPS",
-      "联合包裹",
-      "UPS寄件"
-    ]
-  },
-  {
-    "id": "fedex",
-    "name": "FedEx 联邦快递",
-    "aliases": [
-      "FedEx",
-      "联邦快递",
-      "联邦速递"
-    ]
-  }
+ {
+  "id": "apple",
+  "name": "Apple 苹果",
+  "aliases": [
+   "Apple",
+   "苹果",
+   "蘋果"
+  ]
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung 三星",
+  "aliases": [
+   "Samsung",
+   "三星"
+  ]
+ },
+ {
+  "id": "costco",
+  "name": "Costco 好市多",
+  "aliases": [
+   "Costco",
+   "好市多",
+   "开市客",
+   "开市客超市"
+  ]
+ },
+ {
+  "id": "walmart",
+  "name": "Walmart 沃尔玛",
+  "aliases": [
+   "Walmart",
+   "沃尔玛",
+   "沃爾瑪",
+   "沃尔马"
+  ]
+ },
+ {
+  "id": "wechat",
+  "name": "微信 WeChat",
+  "aliases": [
+   "微信",
+   "WeChat"
+  ]
+ },
+ {
+  "id": "hmart",
+  "name": "H Mart 韩亚龙超市",
+  "aliases": [
+   "H Mart",
+   "韩亚龙",
+   "韩国超市"
+  ]
+ },
+ {
+  "id": "nanxiang",
+  "name": "南翔小笼包 Nan Xiang Xiao Long Bao",
+  "aliases": [
+   "南翔小笼包",
+   "Nan Xiang Xiao Long Bao",
+   "Nan Xiang"
+  ]
+ },
+ {
+  "id": "traderjoes",
+  "name": "Trader Joe’s 超市",
+  "aliases": [
+   "Trader Joe's",
+   "Trader Joe’s",
+   "缺德舅",
+   "乔氏超市",
+   "乔舅"
+  ]
+ },
+ {
+  "id": "newbalance",
+  "name": "New Balance 新百伦",
+  "aliases": [
+   "New Balance",
+   "新百伦",
+   "纽百伦",
+   "NB",
+   "新平衡"
+  ]
+ },
+ {
+  "id": "skechers",
+  "name": "Skechers 斯凯奇",
+  "aliases": [
+   "Skechers",
+   "斯凯奇",
+   "斯凯其"
+  ]
+ },
+ {
+  "id": "asics",
+  "name": "ASICS 亚瑟士",
+  "aliases": [
+   "ASICS",
+   "亚瑟士",
+   "爱世克斯"
+  ]
+ },
+ {
+  "id": "timberland",
+  "name": "Timberland 添柏岚",
+  "aliases": [
+   "Timberland",
+   "添柏岚",
+   "天伯伦",
+   "踢不烂"
+  ]
+ },
+ {
+  "id": "salomon",
+  "name": "Salomon 萨洛蒙",
+  "aliases": [
+   "Salomon",
+   "萨洛蒙",
+   "所罗门"
+  ]
+ },
+ {
+  "id": "underarmour",
+  "name": "Under Armour 安德玛",
+  "aliases": [
+   "Under Armour",
+   "安德玛",
+   "UA"
+  ]
+ },
+ {
+  "id": "rei",
+  "name": "REI 户外用品",
+  "aliases": [
+   "REI",
+   "户外用品"
+  ]
+ },
+ {
+  "id": "puma",
+  "name": "PUMA 彪马",
+  "aliases": [
+   "PUMA",
+   "彪马"
+  ]
+ },
+ {
+  "id": "ugg",
+  "name": "UGG",
+  "aliases": [
+   "UGG"
+  ]
+ },
+ {
+  "id": "hoka",
+  "name": "HOKA 霍伽",
+  "aliases": [
+   "HOKA",
+   "霍伽",
+   "霍卡",
+   "厚底跑鞋"
+  ]
+ },
+ {
+  "id": "primark",
+  "name": "Primark",
+  "aliases": [
+   "Primark"
+  ]
+ },
+ {
+  "id": "nordstromrack",
+  "name": "Nordstrom Rack",
+  "aliases": [
+   "Nordstrom Rack"
+  ]
+ },
+ {
+  "id": "dsw",
+  "name": "DSW",
+  "aliases": [
+   "DSW"
+  ]
+ },
+ {
+  "id": "sierra",
+  "name": "Sierra",
+  "aliases": [
+   "Sierra"
+  ]
+ },
+ {
+  "id": "jcrew",
+  "name": "J.Crew",
+  "aliases": [
+   "J.Crew"
+  ]
+ },
+ {
+  "id": "levis",
+  "name": "Levi's 李维斯",
+  "aliases": [
+   "Levi's",
+   "李维斯",
+   "李维士"
+  ]
+ },
+ {
+  "id": "bananarepublic",
+  "name": "Banana Republic",
+  "aliases": [
+   "Banana Republic"
+  ]
+ },
+ {
+  "id": "aeropostale",
+  "name": "Aéropostale",
+  "aliases": [
+   "Aéropostale"
+  ]
+ },
+ {
+  "id": "crocs",
+  "name": "Crocs 卡骆驰",
+  "aliases": [
+   "Crocs",
+   "卡骆驰"
+  ]
+ },
+ {
+  "id": "gap",
+  "name": "Gap 盖璞",
+  "aliases": [
+   "Gap",
+   "盖璞",
+   "盖普"
+  ]
+ },
+ {
+  "id": "oldnavy",
+  "name": "Old Navy 老海军",
+  "aliases": [
+   "Old Navy",
+   "老海军"
+  ]
+ },
+ {
+  "id": "marshalls",
+  "name": "Marshalls",
+  "aliases": [
+   "Marshalls"
+  ]
+ },
+ {
+  "id": "burlington",
+  "name": "Burlington",
+  "aliases": [
+   "Burlington"
+  ]
+ },
+ {
+  "id": "northface",
+  "name": "The North Face 北面",
+  "aliases": [
+   "The North Face",
+   "北面",
+   "北脸",
+   "北面户外",
+   "乐斯菲斯",
+   "TNF"
+  ]
+ },
+ {
+  "id": "arcteryx",
+  "name": "Arc'teryx 始祖鸟",
+  "aliases": [
+   "Arc'teryx",
+   "始祖鸟",
+   "始祖鳥",
+   "始祖鸟户外",
+   "arcteryx"
+  ]
+ },
+ {
+  "id": "patagonia",
+  "name": "Patagonia 巴塔哥尼亚",
+  "aliases": [
+   "Patagonia",
+   "巴塔哥尼亚"
+  ]
+ },
+ {
+  "id": "canadagoose",
+  "name": "Canada Goose 加拿大鹅",
+  "aliases": [
+   "Canada Goose",
+   "加拿大鹅",
+   "大鹅",
+   "加拿大大鹅"
+  ]
+ },
+ {
+  "id": "moncler",
+  "name": "Moncler 盟可睐",
+  "aliases": [
+   "Moncler",
+   "盟可睐",
+   "蒙口",
+   "蒙克莱"
+  ]
+ },
+ {
+  "id": "columbia",
+  "name": "Columbia 哥伦比亚",
+  "aliases": [
+   "Columbia",
+   "哥伦比亚",
+   "哥伦比亚户外"
+  ]
+ },
+ {
+  "id": "louisvuitton",
+  "name": "Louis Vuitton 路易威登",
+  "aliases": [
+   "Louis Vuitton",
+   "路易威登",
+   "LV"
+  ]
+ },
+ {
+  "id": "dior",
+  "name": "Dior 迪奥",
+  "aliases": [
+   "Dior",
+   "迪奥"
+  ]
+ },
+ {
+  "id": "burberry",
+  "name": "Burberry 博柏利",
+  "aliases": [
+   "Burberry",
+   "博柏利",
+   "巴宝莉"
+  ]
+ },
+ {
+  "id": "fendi",
+  "name": "Fendi 芬迪",
+  "aliases": [
+   "Fendi",
+   "芬迪"
+  ]
+ },
+ {
+  "id": "balenciaga",
+  "name": "Balenciaga 巴黎世家",
+  "aliases": [
+   "Balenciaga",
+   "巴黎世家"
+  ]
+ },
+ {
+  "id": "bottega",
+  "name": "Bottega Veneta 葆蝶家",
+  "aliases": [
+   "Bottega Veneta",
+   "葆蝶家",
+   "BV"
+  ]
+ },
+ {
+  "id": "saintlaurent",
+  "name": "Saint Laurent 圣罗兰",
+  "aliases": [
+   "Saint Laurent",
+   "圣罗兰",
+   "YSL"
+  ]
+ },
+ {
+  "id": "rolex",
+  "name": "Rolex 劳力士",
+  "aliases": [
+   "Rolex",
+   "劳力士"
+  ]
+ },
+ {
+  "id": "lidl",
+  "name": "Lidl",
+  "aliases": [
+   "Lidl"
+  ]
+ },
+ {
+  "id": "wholefoods",
+  "name": "Whole Foods Market",
+  "aliases": [
+   "Whole Foods Market",
+   "全食超市",
+   "全食",
+   "全食品超市"
+  ]
+ },
+ {
+  "id": "stopshop",
+  "name": "Stop & Shop",
+  "aliases": [
+   "Stop & Shop"
+  ]
+ },
+ {
+  "id": "wegmans",
+  "name": "Wegmans",
+  "aliases": [
+   "Wegmans"
+  ]
+ },
+ {
+  "id": "gwsupermarket",
+  "name": "长城超市 GW Supermarket",
+  "aliases": [
+   "GW Supermarket",
+   "长城超市"
+  ]
+ },
+ {
+  "id": "mitsuwa",
+  "name": "Mitsuwa 日本超市",
+  "aliases": [
+   "Mitsuwa",
+   "日本超市"
+  ]
+ },
+ {
+  "id": "harborfreight",
+  "name": "Harbor Freight",
+  "aliases": [
+   "Harbor Freight"
+  ]
+ },
+ {
+  "id": "acehardware",
+  "name": "Ace Hardware",
+  "aliases": [
+   "Ace Hardware"
+  ]
+ },
+ {
+  "id": "autozone",
+  "name": "AutoZone 汽车配件",
+  "aliases": [
+   "AutoZone",
+   "汽车配件"
+  ]
+ },
+ {
+  "id": "advanceauto",
+  "name": "Advance Auto Parts",
+  "aliases": [
+   "Advance Auto Parts"
+  ]
+ },
+ {
+  "id": "oreilly",
+  "name": "O'Reilly Auto Parts",
+  "aliases": [
+   "O'Reilly Auto Parts"
+  ]
+ },
+ {
+  "id": "dollartree",
+  "name": "Dollar Tree",
+  "aliases": [
+   "Dollar Tree"
+  ]
+ },
+ {
+  "id": "familydollar",
+  "name": "Family Dollar",
+  "aliases": [
+   "Family Dollar"
+  ]
+ },
+ {
+  "id": "fivebelow",
+  "name": "Five Below",
+  "aliases": [
+   "Five Below"
+  ]
+ },
+ {
+  "id": "microcenter",
+  "name": "Micro Center",
+  "aliases": [
+   "Micro Center",
+   "电脑城",
+   "电脑配件"
+  ]
+ },
+ {
+  "id": "staples",
+  "name": "Staples",
+  "aliases": [
+   "Staples"
+  ]
+ },
+ {
+  "id": "officedepot",
+  "name": "Office Depot",
+  "aliases": [
+   "Office Depot"
+  ]
+ },
+ {
+  "id": "miniso",
+  "name": "MINISO 名创优品",
+  "aliases": [
+   "MINISO",
+   "名创优品"
+  ]
+ },
+ {
+  "id": "muji",
+  "name": "MUJI 无印良品",
+  "aliases": [
+   "MUJI",
+   "无印良品"
+  ]
+ },
+ {
+  "id": "daiso",
+  "name": "Daiso 大创",
+  "aliases": [
+   "Daiso",
+   "大创",
+   "大创百货"
+  ]
+ },
+ {
+  "id": "westernunion",
+  "name": "Western Union 西联汇款",
+  "aliases": [
+   "Western Union",
+   "西联汇款"
+  ]
+ },
+ {
+  "id": "moneygram",
+  "name": "MoneyGram 速汇金",
+  "aliases": [
+   "MoneyGram",
+   "速汇金"
+  ]
+ },
+ {
+  "id": "remitly",
+  "name": "Remitly 国际汇款",
+  "aliases": [
+   "Remitly",
+   "国际汇款"
+  ]
+ },
+ {
+  "id": "offerup",
+  "name": "OfferUp 二手交易",
+  "aliases": [
+   "OfferUp",
+   "二手交易"
+  ]
+ },
+ {
+  "id": "mercari",
+  "name": "Mercari 二手交易",
+  "aliases": [
+   "Mercari",
+   "二手交易"
+  ]
+ },
+ {
+  "id": "poshmark",
+  "name": "Poshmark 二手服饰",
+  "aliases": [
+   "Poshmark",
+   "二手服饰"
+  ]
+ },
+ {
+  "id": "mcdonalds",
+  "name": "McDonald's 麦当劳",
+  "aliases": [
+   "McDonald's",
+   "麦当劳"
+  ]
+ },
+ {
+  "id": "kfc",
+  "name": "KFC 肯德基",
+  "aliases": [
+   "KFC",
+   "肯德基"
+  ]
+ },
+ {
+  "id": "burgerking",
+  "name": "Burger King 汉堡王",
+  "aliases": [
+   "Burger King",
+   "汉堡王"
+  ]
+ },
+ {
+  "id": "wendys",
+  "name": "Wendy's",
+  "aliases": [
+   "Wendy's"
+  ]
+ },
+ {
+  "id": "popeyes",
+  "name": "Popeyes",
+  "aliases": [
+   "Popeyes"
+  ]
+ },
+ {
+  "id": "chickfila",
+  "name": "Chick-fil-A",
+  "aliases": [
+   "Chick-fil-A"
+  ]
+ },
+ {
+  "id": "starbucks",
+  "name": "Starbucks 星巴克",
+  "aliases": [
+   "Starbucks",
+   "星巴克"
+  ]
+ },
+ {
+  "id": "dunkin",
+  "name": "Dunkin'",
+  "aliases": [
+   "Dunkin'"
+  ]
+ },
+ {
+  "id": "bonchon",
+  "name": "Bonchon 韩国炸鸡",
+  "aliases": [
+   "Bonchon",
+   "韩国炸鸡"
+  ]
+ },
+ {
+  "id": "jollibee",
+  "name": "Jollibee 快乐蜂",
+  "aliases": [
+   "Jollibee",
+   "快乐蜂"
+  ]
+ },
+ {
+  "id": "kura",
+  "name": "Kura Sushi 回转寿司",
+  "aliases": [
+   "Kura Sushi",
+   "回转寿司"
+  ]
+ },
+ {
+  "id": "uniqlo",
+  "name": "UNIQLO 优衣库",
+  "aliases": [
+   "UNIQLO",
+   "优衣库"
+  ]
+ },
+ {
+  "id": "zara",
+  "name": "Zara 飒拉",
+  "aliases": [
+   "Zara",
+   "飒拉"
+  ]
+ },
+ {
+  "id": "hm",
+  "name": "H&M",
+  "aliases": [
+   "H&M",
+   "HM"
+  ]
+ },
+ {
+  "id": "tjmaxx",
+  "name": "T.J. Maxx",
+  "aliases": [
+   "TJ Maxx",
+   "T.J. Maxx",
+   "TJMaxx",
+   "TJMAXX",
+   "TJ MAXX"
+  ]
+ },
+ {
+  "id": "ross",
+  "name": "Ross Dress for Less",
+  "aliases": [
+   "Ross",
+   "Ross Dress for Less"
+  ]
+ },
+ {
+  "id": "nike",
+  "name": "Nike 耐克",
+  "aliases": [
+   "Nike",
+   "耐克"
+  ]
+ },
+ {
+  "id": "adidas",
+  "name": "adidas 阿迪达斯",
+  "aliases": [
+   "adidas",
+   "阿迪达斯"
+  ]
+ },
+ {
+  "id": "lululemon",
+  "name": "lululemon",
+  "aliases": [
+   "lululemon",
+   "露露乐蒙",
+   "露露",
+   "露露柠檬"
+  ]
+ },
+ {
+  "id": "bestbuy",
+  "name": "Best Buy",
+  "aliases": [
+   "Best Buy",
+   "百思买",
+   "百思麦"
+  ]
+ },
+ {
+  "id": "ikea",
+  "name": "IKEA 宜家",
+  "aliases": [
+   "IKEA",
+   "宜家"
+  ]
+ },
+ {
+  "id": "ranch",
+  "name": "99 Ranch 大华超市",
+  "aliases": [
+   "99 Ranch",
+   "大华超市",
+   "大华99"
+  ]
+ },
+ {
+  "id": "ebay",
+  "name": "eBay",
+  "aliases": [
+   "eBay",
+   "易贝"
+  ]
+ },
+ {
+  "id": "shein",
+  "name": "SHEIN",
+  "aliases": [
+   "SHEIN",
+   "希音"
+  ]
+ },
+ {
+  "id": "weee",
+  "name": "Weee!",
+  "aliases": [
+   "Weee",
+   "Weee!",
+   "美国亚洲超市",
+   "Weee 亚洲超市"
+  ]
+ },
+ {
+  "id": "sams",
+  "name": "Sam's Club 山姆会员店",
+  "aliases": [
+   "Sam's Club",
+   "山姆",
+   "山姆会员店",
+   "山姆超市"
+  ]
+ },
+ {
+  "id": "cvs",
+  "name": "CVS",
+  "aliases": [
+   "CVS"
+  ]
+ },
+ {
+  "id": "mta",
+  "name": "MTA 纽约公共交通",
+  "aliases": [
+   "MTA",
+   "纽约 MTA",
+   "纽约地铁",
+   "纽约公交"
+  ]
+ },
+ {
+  "id": "nycpay",
+  "name": "纽约停车罚单",
+  "aliases": [
+   "纽约停车罚单",
+   "NYC Pay or Dispute",
+   "停车罚款",
+   "停车罚单"
+  ]
+ },
+ {
+  "id": "gemini",
+  "name": "Gemini",
+  "aliases": [
+   "Gemini",
+   "Google Gemini",
+   "谷歌双子座",
+   "谷歌AI"
+  ]
+ },
+ {
+  "id": "claude",
+  "name": "Claude",
+  "aliases": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "aliases": [
+   "Perplexity"
+  ]
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "aliases": [
+   "DeepSeek",
+   "深度求索",
+   "深度搜索"
+  ]
+ },
+ {
+  "id": "parknyc",
+  "name": "ParkNYC 纽约停车缴费",
+  "aliases": [
+   "ParkNYC",
+   "纽约停车缴费",
+   "停车付费",
+   "纽约停车费"
+  ]
+ },
+ {
+  "id": "booking",
+  "name": "Booking.com 酒店",
+  "aliases": [
+   "Booking.com",
+   "酒店"
+  ]
+ },
+ {
+  "id": "united",
+  "name": "United Airlines 美联航",
+  "aliases": [
+   "United Airlines",
+   "美联航",
+   "联合航空",
+   "美国联合航空"
+  ]
+ },
+ {
+  "id": "delta",
+  "name": "Delta 达美航空",
+  "aliases": [
+   "Delta",
+   "达美航空",
+   "达美"
+  ]
+ },
+ {
+  "id": "americanair",
+  "name": "American Airlines 美国航空",
+  "aliases": [
+   "American Airlines",
+   "美国航空",
+   "美航"
+  ]
+ },
+ {
+  "id": "target",
+  "name": "Target",
+  "aliases": [
+   "塔吉特",
+   "塔格特"
+  ]
+ },
+ {
+  "id": "coach",
+  "name": "Coach 蔻驰",
+  "aliases": [
+   "Coach",
+   "蔻驰",
+   "寇驰",
+   "COACH"
+  ]
+ },
+ {
+  "id": "sephora",
+  "name": "Sephora 丝芙兰",
+  "aliases": [
+   "Sephora",
+   "丝芙兰",
+   "丝佛兰"
+  ]
+ },
+ {
+  "id": "homedepot",
+  "name": "The Home Depot 家得宝",
+  "aliases": [
+   "Home Depot",
+   "家得宝",
+   "家得堡"
+  ]
+ },
+ {
+  "id": "ups",
+  "name": "UPS 快递",
+  "aliases": [
+   "UPS",
+   "联合包裹",
+   "UPS寄件"
+  ]
+ },
+ {
+  "id": "fedex",
+  "name": "FedEx 联邦快递",
+  "aliases": [
+   "FedEx",
+   "联邦快递",
+   "联邦速递"
+  ]
+ },
+ {
+  "id": "aritzia",
+  "name": "Aritzia",
+  "aliases": [
+   "Aritzia"
+  ]
+ },
+ {
+  "id": "alo-yoga",
+  "name": "Alo Yoga",
+  "aliases": [
+   "Alo Yoga",
+   "Alo"
+  ]
+ },
+ {
+  "id": "cos",
+  "name": "COS",
+  "aliases": [
+   "COS"
+  ]
+ },
+ {
+  "id": "abercrombie",
+  "name": "Abercrombie & Fitch",
+  "aliases": [
+   "Abercrombie",
+   "小麋鹿"
+  ]
+ },
+ {
+  "id": "victorias-secret",
+  "name": "Victoria's Secret",
+  "aliases": [
+   "Victoria's Secret",
+   "维密"
+  ]
+ },
+ {
+  "id": "michael-kors",
+  "name": "Michael Kors",
+  "aliases": [
+   "Michael Kors",
+   "MK"
+  ]
+ },
+ {
+  "id": "kate-spade",
+  "name": "Kate Spade",
+  "aliases": [
+   "Kate Spade"
+  ]
+ },
+ {
+  "id": "tory-burch",
+  "name": "Tory Burch",
+  "aliases": [
+   "Tory Burch"
+  ]
+ },
+ {
+  "id": "longchamp",
+  "name": "Longchamp",
+  "aliases": [
+   "Longchamp",
+   "珑骧"
+  ]
+ },
+ {
+  "id": "brandy-melville",
+  "name": "Brandy Melville",
+  "aliases": [
+   "Brandy Melville",
+   "BM"
+  ]
+ },
+ {
+  "id": "urban-outfitters",
+  "name": "Urban Outfitters",
+  "aliases": [
+   "Urban Outfitters"
+  ]
+ },
+ {
+  "id": "skims",
+  "name": "SKIMS",
+  "aliases": [
+   "SKIMS"
+  ]
+ }
 ]
